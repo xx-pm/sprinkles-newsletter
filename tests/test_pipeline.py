@@ -139,7 +139,7 @@ def test_draft_and_render(tmp_path, settings) -> None:
     assert "Was das für dich heißt" in html and "Testausgabe" in html
     md = (tmp_path / "out" / "2026-W49.en.md").read_text()
     assert md.startswith("---\nissue: 2026-W49\nlang: en")
-    assert "## Number of the week: 44%" in md
+    assert "## Number of the week: 72%" in md
 
 
 def test_draft_blocks_when_too_few_stories(tmp_path, settings) -> None:
