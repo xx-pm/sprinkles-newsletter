@@ -25,6 +25,18 @@ The spec, the decisions, and the roadmap live in the owner's private `pm-os` rep
 
 Not built yet: review in Notion (M3) and the signup form on the website (M5). Until M3, the owner reviews the review copy in the inbox and approves the issue in Brevo.
 
+## Weekly review
+
+The owner approves every issue (review mode `required`). A weekly calendar event, Thursday 15:00 Berlin, holds the steps.
+
+1. Around 14:15 on Thursday, the review copies "[Review] Sprinkles ✨ · KW …" (DE and EN) arrive at the test list.
+2. Read each story: does a typical reader's company have to decide or check something? Do the figures hold?
+3. To drop or fix a story, edit the draft campaigns `Sprinkles <issue> de` and `Sprinkles <issue> en` in Brevo. Always both languages.
+4. Schedule both drafts in Brevo for Friday 08:00 Europe/Berlin. Unscheduled drafts are never sent.
+5. No review copy: check the "Draft" run under Actions.
+
+Subscribers join only through the double opt-in form on pm-michalik.de. Never import or add addresses by hand.
+
 ## Setup
 
 Requires [uv](https://docs.astral.sh/uv/).
