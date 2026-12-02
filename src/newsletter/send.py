@@ -7,7 +7,7 @@ Per language, two campaigns:
   goes out unless the owner stops it.
 
 Every campaign has a fixed name per issue and language, so a rerun never creates or sends
-a second one.
+a second one. (Campaign tags would be nicer but need a paid Brevo plan.)
 """
 
 from __future__ import annotations
@@ -99,7 +99,6 @@ def payload(
         "htmlContent": html,
         "recipients": {"listIds": [list_id]},
         "mirrorActive": True,
-        "tag": f"sprinkles-{issue.key}-{lang}",
     }
 
 
