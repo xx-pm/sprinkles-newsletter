@@ -12,6 +12,12 @@ The spec, the decisions, and the roadmap live in the owner's private `pm-os` rep
 | Draft | `newsletter draft` | Thursday, 13:00 UTC | Scores all items of the week, groups them into stories, picks the best per area, fetches the article texts, writes each story in German and English, and checks it. Then picks a number of the week and writes subject lines. |
 | Render | part of `draft`, or `newsletter render <issue.json>` | | Writes Markdown, an HTML email, and plain text per language to `data/issues/<week>/`. |
 
+**Two models.** A fast, cheap model (Claude Haiku 5.5) scores the several hundred items of a week. A strong model (Claude Opus 5.5) picks the stories, writes them, and checks them. The mapping per step is in [`config/settings.yaml`](config/settings.yaml). The run report lists calls and tokens per model.
+
+**No web search.** The pipeline reads RSS feeds and fetches the article pages itself (httpx and trafilatura). The model only sees texts the pipeline hands it, so a gateway without server tools works.
+
+**Style.** The writing steps (`write`, `number`, `subjects`) get [`prompts/style.md`](prompts/style.md), a digest of the owner's copywriting playbook in `pm-os` (`knowledge/branding/copywriting.md`). Update it when the playbook changes.
+
 **Checks before a story gets in.** Every figure in the text must appear in the source texts (German and English number formats are matched). Then a second model pass compares all claims with the sources. A story that fails is dropped and the next candidate takes its place. If an area ends up with fewer than `min_per_area` stories, the issue is blocked, nothing is rendered, and the workflow fails so GitHub notifies the owner.
 
 **Where things are stored.** Code lives on `main`. Collected items and issues live on the separate branch `data`, which the workflows check out into `data/`. Each draft run also shows the German issue on the Actions run page and uploads the files as an artifact.
@@ -44,8 +50,8 @@ uv run ruff check . && uv run ruff format --check .
 | File | Content |
 | --- | --- |
 | [`config/sources.yaml`](config/sources.yaml) | Feeds with language, area, keyword filter, and how far the article can be read (`full`, `teaser`, `hint`). |
-| [`config/settings.yaml`](config/settings.yaml) | Model, stories per area, thresholds, brand names, blocklist, boilerplate markers. |
-| [`prompts/`](prompts/) | Audience definition and the instructions for each model step: `score`, `select`, `write`, `number`, `check`, `subjects`. |
+| [`config/settings.yaml`](config/settings.yaml) | Models and which step uses which, stories per area, thresholds, brand names, blocklist, boilerplate markers. |
+| [`prompts/`](prompts/) | Audience definition, style guide, and the instructions for each model step: `score`, `select`, `write`, `number`, `check`, `subjects`. |
 | [`templates/`](templates/) | Markdown, HTML email, and plain-text templates. |
 
 ## Secrets and variables (GitHub → Settings → Secrets and variables → Actions)
@@ -54,6 +60,7 @@ uv run ruff check . && uv run ruff format --check .
 | --- | --- | --- | --- |
 | `ANTHROPIC_API_KEY` | Secret | Yes | Key for the Anthropic API or the gateway. |
 | `ANTHROPIC_BASE_URL` | Secret | No | Base URL of an LLM gateway that speaks the Anthropic Messages format. Leave unset for the Anthropic API. |
-| `NEWSLETTER_MODEL` | Variable | No | Model name, if the gateway uses a different one than `claude-opus-5-5`. |
+| `NEWSLETTER_MODEL_FAST` | Variable | No | Name of the fast model, if the gateway uses a different one than `claude-haiku-5-5`. |
+| `NEWSLETTER_MODEL_STRONG` | Variable | No | Name of the strong model, if the gateway uses a different one than `claude-opus-5-5`. |
 
 If the gateway does not support structured outputs (`output_config.format`), set `structured_outputs: false` in `config/settings.yaml`. The pipeline then asks for JSON in the prompt and validates it.

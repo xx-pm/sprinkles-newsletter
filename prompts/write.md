@@ -9,10 +9,6 @@ Each language version has three parts:
 - `what`: what happened, two or three short sentences, with the most important figure if there is one. Name who reported it if the source is a report about someone else's statement (for example "Laut Financial Times …").
 - `meaning`: one or two sentences on what it means for the reader. Concrete and practical: a decision, a check, a next step. Do not invent facts here either; this is advice, not news.
 
-Style for both languages:
-- Short sentences, one thought each, verbs instead of noun piles. No superlatives, no hype words ("game changer", "revolution", "bahnbrechend"), no exclamation marks.
-- German: address the reader as "du" (respectful, never chummy). Use "KI", not "AI". German typography: „Anführungszeichen“, decimal comma, a narrow space before % and € (for example "72 %"), en dash with spaces for a break.
-- English: address the reader as "you". US spelling. "72%" without a space.
-- The English version is written from the sources, not translated word for word from the German one.
+{style}
 
 Return `source_ids`: the ids of the source texts that support the item.

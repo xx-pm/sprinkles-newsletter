@@ -34,12 +34,19 @@ class Usage:
     input_tokens: int = 0
     output_tokens: int = 0
     by_step: dict[str, int] = field(default_factory=dict)
+    by_model: dict[str, dict[str, int]] = field(default_factory=dict)
 
-    def add(self, step: str, response: anthropic.types.Message) -> None:
+    def add(self, step: str, model: str, response: anthropic.types.Message) -> None:
         self.calls += 1
         self.input_tokens += response.usage.input_tokens
         self.output_tokens += response.usage.output_tokens
         self.by_step[step] = self.by_step.get(step, 0) + 1
+        totals = self.by_model.setdefault(
+            model, {"calls": 0, "input_tokens": 0, "output_tokens": 0}
+        )
+        totals["calls"] += 1
+        totals["input_tokens"] += response.usage.input_tokens
+        totals["output_tokens"] += response.usage.output_tokens
 
 
 def extract_json(text: str) -> str:
@@ -56,7 +63,6 @@ def extract_json(text: str) -> str:
 class LLM:
     def __init__(self, settings: Settings, client: anthropic.Anthropic | None = None) -> None:
         self.settings = settings
-        self.model = settings.effective_model
         self.client = client or anthropic.Anthropic(max_retries=4, timeout=300)
         self.usage = Usage()
 
@@ -69,17 +75,18 @@ class LLM:
         effort: Effort = "medium",
         max_tokens: int = 16000,
     ) -> T:
+        model = self.settings.model_for(step)
         messages = [{"role": "user", "content": prompt}]
         if self.settings.structured_outputs:
             response = self.client.messages.parse(
-                model=self.model,
+                model=model,
                 max_tokens=max_tokens,
                 system=system,
                 messages=messages,
                 output_format=schema,
                 output_config={"effort": effort},
             )
-            self.usage.add(step, response)
+            self.usage.add(step, model, response)
             self._check_stop(step, response)
             if response.parsed_output is None:
                 raise LLMError(f"{step}: no parsed output")
@@ -87,13 +94,13 @@ class LLM:
 
         schema_hint = json.dumps(schema.model_json_schema(), ensure_ascii=False)
         response = self.client.messages.create(
-            model=self.model,
+            model=model,
             max_tokens=max_tokens,
             system=f"{system}\n\nAnswer with one JSON object only, matching this JSON schema:\n{schema_hint}",
             messages=messages,
             output_config={"effort": effort},
         )
-        self.usage.add(step, response)
+        self.usage.add(step, model, response)
         self._check_stop(step, response)
         text = "".join(b.text for b in response.content if b.type == "text")
         try:

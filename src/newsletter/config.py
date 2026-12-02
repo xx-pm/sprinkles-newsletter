@@ -16,6 +16,7 @@ TEMPLATES_DIR = REPO_ROOT / "templates"
 
 Lang = Literal["de", "en"]
 Access = Literal["full", "teaser", "hint"]
+ModelRole = Literal["fast", "strong"]
 
 
 class Source(BaseModel):
@@ -35,7 +36,8 @@ class Brand(BaseModel):
 
 
 class Settings(BaseModel):
-    model: str
+    models: dict[ModelRole, str]
+    steps: dict[str, ModelRole] = {}
     structured_outputs: bool = True
     window_days: int = 7
     per_area: int = 3
@@ -48,10 +50,14 @@ class Settings(BaseModel):
     blocklist: list[str] = []
     boilerplate_markers: list[str] = []
 
-    @property
-    def effective_model(self) -> str:
-        # Gateways may expose the model under another name.
-        return os.environ.get("NEWSLETTER_MODEL") or self.model
+    def model_for(self, step: str) -> str:
+        """Model for one pipeline step; steps not listed in `steps` use the strong model.
+
+        NEWSLETTER_MODEL_FAST and NEWSLETTER_MODEL_STRONG override the names, for gateways
+        that expose the models under other names.
+        """
+        role = self.steps.get(step, "strong")
+        return os.environ.get(f"NEWSLETTER_MODEL_{role.upper()}") or self.models[role]
 
 
 def load_settings(path: Path | None = None) -> Settings:

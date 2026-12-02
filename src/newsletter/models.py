@@ -126,4 +126,4 @@ class Issue(BaseModel):
     business: list[IssueItem]
     tech: list[IssueItem]
     number: IssueNumber | None = None
-    stats: dict[str, int | float | str] = {}
+    stats: dict[str, int | float | str | dict[str, str]] = {}

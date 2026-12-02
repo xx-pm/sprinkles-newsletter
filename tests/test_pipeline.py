@@ -53,8 +53,6 @@ def article_html(key: str) -> str:
 
 
 class FakeLLM:
-    model = "fake-model"
-
     def __init__(self) -> None:
         self.usage = Usage()
 

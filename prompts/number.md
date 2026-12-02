@@ -6,5 +6,7 @@ Pick one figure from the source texts below: a strong, recent number about AI ad
 
 Return:
 - `figure_de` and `figure_en`: the figure alone, for example "44 %" and "44%".
-- `text_de` and `text_en`: one to three short sentences that start right after the figure and explain it, including who measured it and when, if the source says so. German with "du" if you address the reader, decimal comma, narrow space before %. English with "you", "44%".
+- `text_de` and `text_en`: one to three short sentences that start right after the figure and explain it, including who measured it and when, if the source says so.
 - `source_ids`: the ids of the supporting source texts.
+
+{style}

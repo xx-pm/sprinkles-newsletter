@@ -87,7 +87,7 @@ def cmd_render(args: argparse.Namespace) -> int:
 
 def drop_empty_env() -> None:
     # GitHub Actions passes unset secrets as empty strings; the SDK would use them as is.
-    for name in ("ANTHROPIC_BASE_URL", "NEWSLETTER_MODEL"):
+    for name in ("ANTHROPIC_BASE_URL", "NEWSLETTER_MODEL_FAST", "NEWSLETTER_MODEL_STRONG"):
         if os.environ.get(name) == "":
             del os.environ[name]
 

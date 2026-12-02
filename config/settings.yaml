@@ -1,5 +1,16 @@
 # Pipeline settings. Secrets never go here; see .env.example.
-model: claude-opus-5-5          # override with NEWSLETTER_MODEL, for example when a gateway uses other names
+# Two models: a cheap one for the bulk work and a strong one for judgment and writing.
+# Override the names with NEWSLETTER_MODEL_FAST / NEWSLETTER_MODEL_STRONG, for example for a gateway.
+models:
+  fast: claude-haiku-5-5
+  strong: claude-opus-5-5
+steps:                          # which model each step uses; unlisted steps use strong
+  score: fast                   # rate every collected item (hundreds per week)
+  select: strong                # cluster and pick the stories (one call, decides the issue)
+  write: strong                 # write each story in German and English
+  number: strong                # number of the week
+  check: strong                 # compare written claims with the sources
+  subjects: strong              # subject lines and preheaders (most-read text, one small call)
 structured_outputs: true        # set false if the LLM gateway rejects output_config
 window_days: 7                  # items older than this are ignored when drafting
 per_area: 3                     # stories per area in an issue

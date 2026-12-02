@@ -47,7 +47,11 @@ class IssueBlocked(RuntimeError):
 
 
 def prompt(name: str, **values: str) -> str:
-    text = load_prompt(name).replace("{audience}", load_prompt("audience"))
+    text = (
+        load_prompt(name)
+        .replace("{audience}", load_prompt("audience"))
+        .replace("{style}", load_prompt("style"))
+    )
     for key, value in values.items():
         text = text.replace("{" + key + "}", value)
     return text
@@ -248,7 +252,7 @@ class Drafter:
         lines += [f"- {s.de.headline} / {s.en.headline}" for s in [*business, *tech]]
         return self.llm.structured(
             "subjects",
-            load_prompt("subjects"),
+            prompt("subjects"),
             "\n".join(lines),
             Subjects,
             effort="low",
@@ -292,7 +296,10 @@ class Drafter:
                 "items": len(items),
                 "sources": len({i.source for i in items}),
                 "scored": len(scores),
-                "model": self.llm.model,
+                "models": {
+                    step: self.settings.model_for(step)
+                    for step in ("score", "select", "write", "number", "check", "subjects")
+                },
                 "llm_calls": self.llm.usage.calls,
                 "input_tokens": self.llm.usage.input_tokens,
                 "output_tokens": self.llm.usage.output_tokens,
