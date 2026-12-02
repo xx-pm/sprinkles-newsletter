@@ -90,12 +90,18 @@ def test_review_copies_go_out_and_real_campaigns_wait_as_drafts(
                          by_name["Sprinkles 2026-W49 en review"]["id"]]  # fmt: skip
 
 
-def test_test_mode_sends_only_review_copies(settings: Settings, issue_dir: Path) -> None:
+def test_test_mode_sends_only_review_copies_on_every_run(
+    settings: Settings, issue_dir: Path
+) -> None:
     fake = FakeBrevo()
     run(fake, settings, issue_dir, test=True)
-    assert [c["name"] for c in fake.campaigns] == [
-        "Sprinkles 2026-W49 de review", "Sprinkles 2026-W49 en review"
-    ]  # fmt: skip
+    names = [c["name"] for c in fake.campaigns]
+    assert names[0].startswith("Sprinkles 2026-W49 de review test ")
+    assert names[1].startswith("Sprinkles 2026-W49 en review test ")
+    test_list = {"listIds": [settings.email.lists["test"]]}
+    assert all(c["recipients"] == test_list for c in fake.campaigns)
+    run(fake, settings, issue_dir, test=True)
+    assert len(fake.sent) == 4  # a second test run sends again
 
 
 def test_rerun_creates_and_sends_nothing_twice(settings: Settings, issue_dir: Path) -> None:

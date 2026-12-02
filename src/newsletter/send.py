@@ -107,16 +107,20 @@ def send_issue(
 ) -> list[str]:
     """Create the campaigns for one issue. Returns a line per campaign for the run log.
 
-    With `test`, only the review copies go out; no subscriber campaign is created.
+    With `test`, only the review copies go out, each run with a fresh campaign name so that
+    repeated tests always arrive; no subscriber campaign is created.
     """
     lines = []
+    run_stamp = datetime.now(UTC).strftime("%Y-%m-%d %H:%M:%S")
     for lang in ("de", "en"):
         html = (issue_dir / f"{issue.key}.{lang}.html").read_text(encoding="utf-8")
         if UNSUBSCRIBE not in html:
             raise SendError(f"{lang}: the email has no unsubscribe link")
 
         review = payload(issue, settings, lang, html, settings.email.lists["test"], True)
-        existing = brevo.find_campaign(str(review["name"]))
+        if test:
+            review["name"] = f"{review['name']} test {run_stamp}"
+        existing = None if test else brevo.find_campaign(str(review["name"]))
         if existing:
             lines.append(
                 f"{lang}: review copy exists already (campaign {existing}), not sent again"
