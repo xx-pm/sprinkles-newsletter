@@ -1,0 +1,191 @@
+{
+  "key": "2026-W49",
+  "week": 49,
+  "send_date": "2026-12-04",
+  "period_start": "2026-11-25",
+  "period_end": "2026-12-02",
+  "subject_de": "KI-tl;dr · KW 49: EU-Verbot für KI-Nacktbildgeneratoren gilt",
+  "subject_en": "AI tl;dr · CW 49: EU ban on AI nudification apps now applies",
+  "preheader_de": "Außerdem: KI-Lagebild von Telekom und Rheinmetall, EZB zu KI-Investitionen, Amazons offenes Coding-Modell",
+  "preheader_en": "Also: Telekom and Rheinmetall’s AI threat platform, ECB on AI investment, Amazon’s open-weight coding model",
+  "take_de": "",
+  "take_en": "",
+  "business": [
+    {
+      "area": "business",
+      "de": {
+        "headline": "EU-Verbot für KI-Nacktbildgeneratoren gilt seit 2.12.2026",
+        "what": "Seit 2.12.2026 verbietet der AI Act KI-Systeme, die nicht einvernehmliche intime Bilder erkennbarer Personen oder Missbrauchsdarstellungen von Kindern erzeugen. Bei Verstößen drohen bis zu 35 Mio. € oder 7 % des weltweiten Jahresumsatzes. Die EU-Kommission hat dazu Leitlinien im Entwurf veröffentlicht und nimmt Feedback bis 8.1.2027 an.",
+        "meaning": "Bietest du Bild- oder Videogeneratoren an oder setzt du sie ein, prüfe deine Schutzmaßnahmen gegen solche Inhalte. Die Leitlinien beschreiben die Pflichten von Anbietern und Betreibern – bis 8.1.2027 kannst du sie kommentieren."
+      },
+      "en": {
+        "headline": "EU ban on AI nudification apps now applies",
+        "what": "Since December 2, 2026, the AI Act bans AI systems that generate non-consensual intimate images of identifiable people or child sexual abuse material. Fines reach €35M or 7% of worldwide annual turnover. The European Commission published draft guidelines and takes feedback until January 8, 2027.",
+        "meaning": "If you offer or deploy image or video generators, check your safeguards against this kind of content. The draft guidelines spell out duties for providers and deployers—you can comment until January 8, 2027."
+      },
+      "sources": [
+        {
+          "name": "EU-Kommission",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+          "lang": "en"
+        },
+        {
+          "name": "EU-Kommission",
+          "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+          "lang": "en"
+        }
+      ]
+    },
+    {
+      "area": "business",
+      "de": {
+        "headline": "Telekom und Rheinmetall planen KI-Lagebild für KRITIS-Betreiber",
+        "what": "Die Deutsche Telekom und Rheinmetall entwickeln eine Plattform namens „Multi Threat Protection“. Sie soll Betreiber kritischer Infrastruktur vor Sabotage, Cyberangriffen und Drohnen schützen. Laut Wirtschaftswoche führt die KI-gestützte Plattform auf einer deutschen Cloud Satellitenbilder, Mobilfunk-, Radar-, Drohnen- und Kameradaten zu einem Lagebild zusammen. Der Vertrieb an die Industrie soll laut Rheinmetall-Digitalchef Timo Haas Ende des ersten Quartals nächsten Jahres starten.",
+        "meaning": "Betreibst du Strom-, Gas-, Wasser-, Hafen- oder Klinikstandorte, setz das Angebot auf die Liste für deine nächste Sicherheitsplanung. Frag früh nach, welche Daten die Plattform über deine Anlagen verarbeitet und wie sie an dein bestehendes Security-Monitoring andockt."
+      },
+      "en": {
+        "headline": "Telekom and Rheinmetall plan AI threat platform for critical sites",
+        "what": "Deutsche Telekom and Rheinmetall are building “Multi Threat Protection,” a platform for critical infrastructure operators. It's meant to guard against sabotage, cyberattacks, and drones. According to Wirtschaftswoche, the AI-based platform runs on German cloud infrastructure and merges satellite images with mobile network, radar, drone, and camera data into one threat picture. Rheinmetall digital chief Timo Haas says commercial access opens at the end of Q1 next year.",
+        "meaning": "If you run power, gas, water, port, or hospital sites, add this offer to your next security planning cycle. Ask early which data about your facilities the platform processes and how it connects to your existing security monitoring."
+      },
+      "sources": [
+        {
+          "name": "CIO",
+          "url": "https://www.cio.de/article/3666548/telekom-und-rheinmetall-planen-schutzplattform.html",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "area": "business",
+      "de": {
+        "headline": "EZB: Euroraum nutzt KI wie die USA, investiert aber deutlich weniger",
+        "what": "Laut einem Blogbeitrag von EZB-Ökonomen nutzen 44 % der Beschäftigten im Euroraum KI mindestens wöchentlich, rund 18 % täglich. Das liegt etwa auf US-Niveau. Die Unternehmensinvestitionen wachsen von 2021 bis Ende 2027 aber nur um etwa 12 %, in den USA um rund 40 %.",
+        "meaning": "Lizenzen allein bringen laut den Autoren keine breite Produktivität. Plane Budget für Daten, Rechenleistung, Weiterbildung und angepasste Abläufe ein. Miss in Pilots, wie viel Zeit das Prüfen von KI-Ergebnissen kostet – das ist der häufigste Grund, warum Beschäftigte mit KI nicht mehr schaffen."
+      },
+      "en": {
+        "headline": "ECB: Eurozone uses AI as much as the US but invests far less",
+        "what": "In a blog post, ECB economists report that 44% of eurozone workers use AI at work at least weekly and about 18% daily—roughly on par with the US. But business investment grows only about 12% from 2021 to end-2027, versus around 40% in the US.",
+        "meaning": "The authors say productivity gains need investment in data, compute, training, and reworked workflows—not just tool access. Track how much time your teams spend checking AI output, the top reason workers don't get more done with AI."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "tech": [
+    {
+      "area": "tech",
+      "de": {
+        "headline": "Amazon Ergo: offenes Coding-Modell auch für eigene Server",
+        "what": "Amazon hat mit Ergo sein erstes Open-Weights-Modell vorgestellt, gebaut für Coding und Agenten. Laut Amazon erreicht es 74,2 % auf DeepSWE und liegt knapp hinter Kimi K3.1 Pro. In Amazons internen Praxistests liegen aktuelle geschlossene Modelle wie Opus 5.5 und GPT-6 Astra aber deutlich vorn.",
+        "meaning": "Die Gewichte laufen lokal über vLLM oder SGLang, auf Bedrock kostet Ergo 1 bzw. 3 US-Dollar pro Million Ein- und Ausgabe-Token. Interne Nutzung ist kostenlos erlaubt – teste Ergo an echten Aufgaben aus deinem Code, bevor du Coding-Agenten auf eigene Infrastruktur verlagerst."
+      },
+      "en": {
+        "headline": "Amazon releases Ergo, an open-weight coding model you can self-host",
+        "what": "Amazon has launched Ergo, its first open-weight model, built for coding and agents. Amazon says it scores 74.2% on DeepSWE, just behind Kimi K3.1 Pro. In Amazon’s own real-world tests, current closed models like Opus 5.5 and GPT-6 Astra stay well ahead.",
+        "meaning": "You can run the weights locally via vLLM or SGLang, or use Bedrock at $1/$3 per million input/output tokens. Internal use is free under the license, so benchmark Ergo on your own codebase before moving coding agents onto your infrastructure."
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle",
+          "lang": "de"
+        },
+        {
+          "name": "Golem",
+          "url": "https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "area": "tech",
+      "de": {
+        "headline": "Anthropic-KI greift Post-Quanten-Kryptografie an – ohne akute Gefahr",
+        "what": "Anthropic hat vier theoretische Fachaufsätze veröffentlicht, die unveröffentlichte Claude-Modelle gefunden haben. Sie greifen die Grundlagen von ML-KEM und ML-DSA an. NIST hat diese Verfahren standardisiert, das BSI empfiehlt sie. Laut der 21-köpfigen Cryptography Incident Review Group bräuchte der Angriff weit mehr als 2 hoch 1.000 Rechenschritte auf einem Quantencomputer. RSA ist nicht betroffen.",
+        "meaning": "Setz den Umstieg auf Post-Quanten-Verfahren fort und kombiniere mehrere Verfahren. Das raten Anthropic und die Prüfgruppe übereinstimmend. Prüf außerdem, ob deine Systeme einzelne Verfahren schnell austauschen können – KIT-Kryptograf Jörn Müller-Quade fordert schon jetzt Notfallpläne."
+      },
+      "en": {
+        "headline": "Anthropic's Claude finds post-quantum crypto attack, no real threat",
+        "what": "Anthropic published four theoretical papers on attacks against ML-KEM and ML-DSA. Unreleased Claude models found the attacks. NIST standardized both schemes, and Germany's BSI recommends them. The 21-member Cryptography Incident Review Group says the attack needs far more than 2^1,000 quantum computing steps—it calls the effort “galactic.” RSA isn't affected.",
+        "meaning": "Keep your post-quantum migration going and combine multiple schemes, as Anthropic and the review group both advise. Check that your systems can swap out a single algorithm quickly. KIT cryptographer Jörn Müller-Quade says contingency plans are needed now."
+      },
+      "sources": [
+        {
+          "name": "CIO",
+          "url": "https://www.cio.de/article/4255600/anthropic-ki-attackiert-verschluesselung-warum-entwarnung-truegt.html",
+          "lang": "de"
+        },
+        {
+          "name": "Computerwoche",
+          "url": "https://www.computerwoche.de/article/4255592/die-allgemeine-ki-verunsicherung-und-was-dagegen-hilft.html",
+          "lang": "de"
+        }
+      ]
+    },
+    {
+      "area": "tech",
+      "de": {
+        "headline": "Search Console zeigt jetzt Klicks aus Googles KI-Suche",
+        "what": "Google erweitert die Search Console um vier Funktionen für KI-Suche und Markenübersichten. Seitenbetreiber sehen ab sofort Klicks, Impressionen und durchschnittliche Klickrate für AI Overviews, AI Mode und Discover. Neue Property-Gruppen bündeln Websites, Social-Media- und Videokanäle einer Marke an einem Ort.",
+        "meaning": "Lass dein Marketing-Team prüfen, wie viel Traffic die KI-Suche tatsächlich auf eure Seiten bringt. Mit diesen Zahlen kannst du Budgets für Content und SEO begründen statt schätzen."
+      },
+      "en": {
+        "headline": "Search Console now shows clicks from Google’s AI search",
+        "what": "Google is adding four AI search features to Search Console. Site owners now see clicks, impressions and average click-through rates for AI Overviews, AI Mode and Discover. New property groups bundle a brand’s websites, social accounts and video channels in one view.",
+        "meaning": "Have your marketing team check how much traffic AI search actually sends to your sites. Use that data to justify content and SEO budgets instead of guessing."
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/google-gibt-website-betreibern-detailliertere-einblick-in-ki-generierten-suchverkehr",
+          "lang": "de"
+        }
+      ]
+    }
+  ],
+  "number": {
+    "figure_de": "44 %",
+    "figure_en": "44%",
+    "text_de": "der Beschäftigten im Euroraum nutzen KI mindestens einmal pro Woche bei der Arbeit. Das zeigt eine EZB-Umfrage vom August 2026 – ähnlich viel wie in den USA. Die Unternehmensinvestitionen steigen laut einer Schätzung von 2021 bis Ende 2027 aber nur um etwa 12 %, in den USA um rund 40 %.",
+    "text_en": "of workers in the euro area use AI at work at least once a week, according to an ECB survey from August 2026—about the same share as in the US. But business investment is estimated to grow only about 12% from 2021 to the end of 2027, versus roughly 40% in the US.",
+    "sources": [
+      {
+        "name": "heise",
+        "url": "https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html",
+        "lang": "de"
+      }
+    ]
+  },
+  "stats": {
+    "items": 264,
+    "sources": 25,
+    "scored": 264,
+    "models": {
+      "score": "claude-haiku-5-5",
+      "select": "claude-opus-5-5",
+      "write": "claude-opus-5-5",
+      "number": "claude-opus-5-5",
+      "check": "claude-opus-5-5",
+      "subjects": "claude-opus-5-5"
+    },
+    "llm_calls": 21,
+    "input_tokens": 119622,
+    "output_tokens": 28413
+  }
+}

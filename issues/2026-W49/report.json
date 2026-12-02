@@ -1,0 +1,29 @@
+{
+  "dropped": [],
+  "notes": [],
+  "usage": {
+    "calls": 21,
+    "input_tokens": 119622,
+    "output_tokens": 28413,
+    "by_step": {
+      "score": 5,
+      "select": 1,
+      "write": 6,
+      "check": 7,
+      "number": 1,
+      "subjects": 1
+    },
+    "by_model": {
+      "claude-haiku-5-5": {
+        "calls": 5,
+        "input_tokens": 47834,
+        "output_tokens": 14897
+      },
+      "claude-opus-5-5": {
+        "calls": 16,
+        "input_tokens": 71788,
+        "output_tokens": 13516
+      }
+    }
+  }
+}

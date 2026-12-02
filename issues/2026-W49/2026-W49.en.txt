@@ -1,0 +1,50 @@
+AI tl;dr · CW 49
+December 4, 2026
+
+BUSINESS AND MARKET
+
+EU ban on AI nudification apps now applies
+What happened: Since December 2, 2026, the AI Act bans AI systems that generate non-consensual intimate images of identifiable people or child sexual abuse material. Fines reach €35M or 7% of worldwide annual turnover. The European Commission published draft guidelines and takes feedback until January 8, 2027.
+What it means for you: If you offer or deploy image or video generators, check your safeguards against this kind of content. The draft guidelines spell out duties for providers and deployers—you can comment until January 8, 2027.
+- EU-Kommission: https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply
+- EU-Kommission: https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate
+
+Telekom and Rheinmetall plan AI threat platform for critical sites
+What happened: Deutsche Telekom and Rheinmetall are building “Multi Threat Protection,” a platform for critical infrastructure operators. It's meant to guard against sabotage, cyberattacks, and drones. According to Wirtschaftswoche, the AI-based platform runs on German cloud infrastructure and merges satellite images with mobile network, radar, drone, and camera data into one threat picture. Rheinmetall digital chief Timo Haas says commercial access opens at the end of Q1 next year.
+What it means for you: If you run power, gas, water, port, or hospital sites, add this offer to your next security planning cycle. Ask early which data about your facilities the platform processes and how it connects to your existing security monitoring.
+- CIO: https://www.cio.de/article/3666548/telekom-und-rheinmetall-planen-schutzplattform.html
+
+ECB: Eurozone uses AI as much as the US but invests far less
+What happened: In a blog post, ECB economists report that 44% of eurozone workers use AI at work at least weekly and about 18% daily—roughly on par with the US. But business investment grows only about 12% from 2021 to end-2027, versus around 40% in the US.
+What it means for you: The authors say productivity gains need investment in data, compute, training, and reworked workflows—not just tool access. Track how much time your teams spend checking AI output, the top reason workers don't get more done with AI.
+- heise: https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html
+
+TECHNOLOGY AND TOOLS
+
+Amazon releases Ergo, an open-weight coding model you can self-host
+What happened: Amazon has launched Ergo, its first open-weight model, built for coding and agents. Amazon says it scores 74.2% on DeepSWE, just behind Kimi K3.1 Pro. In Amazon’s own real-world tests, current closed models like Opus 5.5 and GPT-6 Astra stay well ahead.
+What it means for you: You can run the weights locally via vLLM or SGLang, or use Bedrock at $1/$3 per million input/output tokens. Internal use is free under the license, so benchmark Ergo on your own codebase before moving coding agents onto your infrastructure.
+- The Decoder: https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million
+- The Decoder: https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle
+- Golem: https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html
+
+Anthropic's Claude finds post-quantum crypto attack, no real threat
+What happened: Anthropic published four theoretical papers on attacks against ML-KEM and ML-DSA. Unreleased Claude models found the attacks. NIST standardized both schemes, and Germany's BSI recommends them. The 21-member Cryptography Incident Review Group says the attack needs far more than 2^1,000 quantum computing steps—it calls the effort “galactic.” RSA isn't affected.
+What it means for you: Keep your post-quantum migration going and combine multiple schemes, as Anthropic and the review group both advise. Check that your systems can swap out a single algorithm quickly. KIT cryptographer Jörn Müller-Quade says contingency plans are needed now.
+- CIO: https://www.cio.de/article/4255600/anthropic-ki-attackiert-verschluesselung-warum-entwarnung-truegt.html
+- Computerwoche: https://www.computerwoche.de/article/4255592/die-allgemeine-ki-verunsicherung-und-was-dagegen-hilft.html
+
+Search Console now shows clicks from Google’s AI search
+What happened: Google is adding four AI search features to Search Console. Site owners now see clicks, impressions and average click-through rates for AI Overviews, AI Mode and Discover. New property groups bundle a brand’s websites, social accounts and video channels in one view.
+What it means for you: Have your marketing team check how much traffic AI search actually sends to your sites. Use that data to justify content and SEO budgets instead of guessing.
+- The Decoder: https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them
+- The Decoder: https://the-decoder.de/google-gibt-website-betreibern-detailliertere-einblick-in-ki-generierten-suchverkehr
+
+NUMBER OF THE WEEK: 44%
+of workers in the euro area use AI at work at least once a week, according to an ECB survey from August 2026—about the same share as in the US. But business investment is estimated to grow only about 12% from 2021 to the end of 2027, versus roughly 40% in the US.
+- heise: https://www.heise.de/news/Euroraum-nutzt-KI-aehnlich-haeufig-wie-die-USA-investiert-aber-weniger-11542246.html
+
+--
+Collected from 25 sources with 264 AI news items from the last seven days, selected and written with AI, every figure checked against the article text.
+Imprint: https://pm-michalik.de/imprint
+Unsubscribe: {{ unsubscribe_url }}
