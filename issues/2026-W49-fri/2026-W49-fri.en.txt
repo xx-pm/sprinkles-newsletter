@@ -1,0 +1,92 @@
+Kontext · CW 49 · Week’s tl;dr
+December 4, 2026 · 5-minute read
+
+🏢 MARKET AND COMPANIES
+
+SAP weighs cutting another 10,000 jobs, Bloomberg reports (4 minute read)
+SAP is considering cutting another 10,000 jobs, according to Bloomberg—about nine percent of its workforce. Product organization and engineering would be among the affected areas. Unlike the 2024 restructuring, analysts say this round is about cost: AI is meant to permanently replace staff. SAP didn’t comment directly and says no decisions on further measures have been made.
+→ For you: Before any 2027 contract renewal, ask SAP in writing which committed services depend on affected teams—and which metrics will show that service levels hold.
+- Computerwoche: https://www.computerwoche.de/article/4254023/was-saps-zweiter-stellenabbau-binnen-zwei-jahren-fur-cios-bedeutet.html
+
+OpenAI cuts funding target and still struggles to find investors (2 minute read)
+OpenAI is struggling to close its current funding round, the Financial Times reports. It has cut its goal from $30B at a valuation of at least $1.4T to up to $20B at $1.25T—and extended the deadline. Investors question its projected revenue figures and compare it with Anthropic, now worth $1.4T after its IPO. Per the FT, OpenAI's third-quarter operating loss alone exceeded all of Anthropic's operating losses since its founding.
+→ For you: If your AI applications depend heavily on OpenAI, check how quickly you could switch to other models, and watch pricing and term clauses when you renew contracts.
+- heise: https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html
+- Handelsblatt: https://www.handelsblatt.com/technik/ki/chatgpt-investoren-zoegern-wohl-openai-mit-mehr-kapital-zu-versorgen/100274012.html
+
+☁️ SOVEREIGN CLOUD AND AI
+
+AWS brings Anthropic's Claude into customer data centers (2 minute read)
+AWS and Anthropic announced at re:Invent that enterprises can run Claude in their own data centers for the first time. It runs on AWS AI Factories, a managed private cloud with Trainium chips or Nvidia GPUs. Customers provide power and space; AWS runs the rest. AWS says new Nitro v7 hardware isolates workloads so neither AWS nor Anthropic can access prompts, outputs, or file uploads.
+→ For you: If data residency or regulation kept Claude off your list, compare it again with open-weight models on your own hardware—and have legal and security check whether AWS-managed operations meet your sovereignty requirements.
+- TechCrunch: https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time
+
+Kearney: Europe's cloud gap is coordination, not money (7 minute read)
+Consultancy Kearney says Europe should split data center work by region: AI inference and sovereign cloud in Germany, AI training near cheap green power in the Nordics and the south. AWS, Microsoft Azure and Google hold 70% of Europe's cloud market. European providers fell from 29% share in 2017 to 15% in 2022 and have stalled since. Kearney says local subsidiaries and EU regions of US hyperscalers change little—the CLOUD Act opens access to data wherever keys and operators sit.
+→ For you: Sort your workloads: anything that must run in Germany for latency or compliance needs a real sovereignty check, because a US provider's EU region alone doesn't settle the CLOUD Act question.
+- CloudComputing-Insider: https://www.cloudcomputing-insider.de/europa-braucht-arbeitsteilung-bei-datacenter-ausbau-a-a5fc8c79337163623867cb10f47704ca
+
+⚖️ REGULATION AND SECURITY
+
+Canada reports suspected AI-assisted attacks on government networks (1 minute read)
+Canada's government says it detected unauthorized activity in its networks over recent weeks. The office of its chief information officer attributes it to attackers apparently using AI-assisted tools. One target was NEXCOL, the export control portal, which has been back online since November 28. The Canadian Centre for Cyber Security says these tools chain and automate attack phases and find vulnerabilities faster.
+→ For you: Check how fast your team patches internet-facing systems—automated attackers shrink that window, and Canada says similar incidents are hitting organizations worldwide.
+- heise: https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html
+- CIO: https://www.cio.de/article/4255042/ki-cyberangriffe-hacker-infiltrieren-kanadas-regierungsnetze.html
+
+Incident response firms turn away attack victims, Reuters reports (2 minute read)
+Some cybersecurity firms are turning away hacked companies because successful attacks have surged, according to a non-representative Reuters survey of 16 firms. Israel’s Sygnia turned down as many requests on October 29 alone as it had from January to June. Kroll saw cases rise 72% year over year, Rapid7 41%, and GuidePoint got five times as many calls from existing clients. Freely available agentic AI tools are seen as the driver—they help attackers run more attacks, faster.
+→ For you: Check your incident response retainer—does your provider guarantee response times and capacity when many clients call at once, and do you have a fallback?
+- heise: https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html
+
+🛠️ TECHNOLOGY AND TOOLS
+
+Anthropic delays pre-training of its next model by six weeks (3 minute read)
+Anthropic is pushing back pre-training of its next model by at least six weeks, from November to January. CEO Dario Amodei announced it in a paper titled “We Must Pace the Frontier, Part 2.” The time goes into securing model weights and improving alignment. Amodei also says AI-assisted scanning found and fixed more than 18,000 security issues in Anthropic’s own systems.
+→ For you: Build Claude-based projects on today’s models instead of waiting for the next one—and ask your security team whether you already use AI-assisted vulnerability scanning.
+- heise: https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html
+- Handelsblatt: https://www.handelsblatt.com/technik/ki-anthropic-verschiebt-neues-ki-modell-wegen-sicherheitsbedenken/100273842.html
+
+Amazon releases Ergo, its first open-weight model for agents (3 minute read)
+Amazon has released Ergo, its first in-house open-weight model, built for coding and long-running agent tasks. It has 1.1 trillion parameters and a 1-million-token context window. You can run the weights on your own infrastructure via SGLang or vLLM, or use Bedrock at $1 per million input and $3 per million output tokens. Amazon pitches it as a way to keep prompts and data away from proprietary model makers—though per The Decoder, current closed top models still lead clearly in Amazon’s internal real-world tests.
+→ For you: If coding-agent prompts need to stay in-house, pilot Ergo on your own hardware—and check the effort first, since the model is optimized for Amazon’s own chips.
+- TechCrunch: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust
+- Golem: https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html
+- The Decoder: https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million
+- The Decoder: https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle
+
+🧭 LEADERSHIP AND CAREER
+
+Seven ways CIOs blow their AI budget (6 minute read)
+CIO.de lists seven common mistakes that send AI budgets out of control. They include strategies without measurable business outcomes, missing governance, frontier models for every task, and agents running without cost monitoring. According to Databricks, 77% of companies juggle several model families—with fluctuating prices and little budget visibility. NinjaTech AI CEO Babak Pahlavan warns a single agent can burn a month’s token quota in one afternoon.
+→ For you: Set AI budgets per team and workflow, test them against existing business metrics, and monitor agent runtime and model choice before a few pilots turn into thousands of instances.
+- CIO: https://www.cio.de/article/4250572/sieben-todsichere-wege-das-ki-budget-zu-sprengen.html
+
+🔢 NUMBER OF THE WEEK: 26%
+of DACH companies using or planning AI, SAP Joule, or autonomous SAP agents have defined governance rules and actually enforce them. Another 37% have rules that are only partly in place. That's from the “SAP S/4HANA 2027” study by CIO and Computerwoche, which surveyed 306 companies in September 2026.
+- Computerwoche: https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html
+
+⚡ QUICK LINKS
+
+Google plans to turn Search into a personal AI agent (2 minute read)
+An internal roadmap has Search sending emails, shopping, and calling businesses from 2027—drawing on Workspace, Drive, and users’ subscriptions.
+https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses
+
+Dutch defense ministry signs up for SAP Sovereign Cloud (3 minute read)
+SAP will run a sovereign cloud for the ministry from January 1, 2028—part of a multi-cloud plan to cut reliance on single vendors.
+https://news.sap.com/germany/2026/12/niederlaendisches-verteidigungsministerium-sap-sovereign-cloud
+
+Mistral releases an open embedding model for images, video, and text (2 minute read)
+Clipstral is Apache 2.0 and runs on a single H100—worth a look if you want multimodal search on your own servers.
+https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size
+
+Map where the hours go before you pick AI tools (5 minute read)
+An agency analyzed tens of thousands of time entries, replaced its CRM and HR software, and routes every AI call through one central gateway.
+https://www.computerwoche.de/article/4249526/erst-die-stunden-dann-die-werkzeuge.html
+
+--
+Questions or tips? Just reply to this email.
+Was Kontext forwarded to you? Sign up here: https://pm-michalik.de/newsletter
+Collected from 33 sources with 386 AI news items, selected and written with AI, every figure checked against the article text.
+Imprint: https://pm-michalik.de/imprint
+Unsubscribe: {{ unsubscribe }}

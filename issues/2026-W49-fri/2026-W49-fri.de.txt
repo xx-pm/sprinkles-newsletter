@@ -1,0 +1,92 @@
+Kontext · KW 49 · Wochen-tl;dr
+4. Dezember 2026 · 5 Minuten Lesezeit
+
+🏢 MARKT & UNTERNEHMEN
+
+SAP erwägt laut Bloomberg Abbau von weiteren 10.000 Stellen (4 Min. Lesezeit)
+SAP erwägt laut Bloomberg, weitere 10.000 Stellen zu streichen – rund neun Prozent der Belegschaft. Betroffen wären unter anderem die Produktorganisation und die Entwicklung. Anders als beim Umbau 2024 geht es laut Analysten diesmal vor allem um Kosten: KI soll Personal dauerhaft ersetzen. SAP kommentiert den Bericht nicht direkt und sagt, über weitere Maßnahmen sei noch nicht entschieden.
+→ Für dich: Frag SAP vor jeder Vertragsverlängerung für 2027 schriftlich, welche zugesagten Leistungen von betroffenen Teams abhängen – und mit welchen Kennzahlen SAP das Serviceniveau belegt.
+- Computerwoche: https://www.computerwoche.de/article/4254023/was-saps-zweiter-stellenabbau-binnen-zwei-jahren-fur-cios-bedeutet.html
+
+OpenAI senkt Finanzierungsziel und findet trotzdem zu wenig Geldgeber (2 Min. Lesezeit)
+Laut Financial Times kommt OpenAI mit seiner laufenden Finanzierungsrunde nicht voran. Statt 30 Mrd. US-Dollar bei mindestens 1,4 Bio. US-Dollar Bewertung sucht das Unternehmen nur noch bis zu 20 Mrd. bei 1,25 Bio. – und hat die Frist verlängert. Investoren kritisieren hochgerechnete Umsatzzahlen und vergleichen mit Anthropic, das nach dem Börsengang 1,4 Bio. US-Dollar wert ist. OpenAIs operativer Verlust im dritten Quartal lag laut FT über allen operativen Verlusten Anthropics seit der Gründung.
+→ Für dich: Wenn deine KI-Anwendungen stark an OpenAI hängen, prüf jetzt, wie schnell du auf andere Modelle wechseln kannst, und achte bei Vertragsverlängerungen auf Preis- und Laufzeitklauseln.
+- heise: https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html
+- Handelsblatt: https://www.handelsblatt.com/technik/ki/chatgpt-investoren-zoegern-wohl-openai-mit-mehr-kapital-zu-versorgen/100274012.html
+
+☁️ SOUVERÄNE CLOUD & KI
+
+AWS bringt Claude von Anthropic ins eigene Rechenzentrum (2 Min. Lesezeit)
+AWS und Anthropic haben auf der re:Invent angekündigt: Unternehmen können Claude erstmals im eigenen Rechenzentrum betreiben. Das läuft über AWS AI Factories, eine von AWS verwaltete Private Cloud mit Trainium-Chips oder Nvidia-GPUs. Der Kunde stellt Strom und Fläche, AWS betreibt den Rest. Laut AWS schottet die neue Hardware Nitro v7 die Workloads ab – weder AWS noch Anthropic sehen Prompts, Ausgaben oder hochgeladene Dateien.
+→ Für dich: Wenn du Claude bisher wegen Datenhaltung oder Regulierung ausgeschlossen hast, lohnt ein neuer Vergleich mit Open-Weight-Modellen auf eigener Hardware – kläre dabei mit Recht und Security, ob ein von AWS verwalteter Betrieb deine Anforderungen an Souveränität erfüllt.
+- TechCrunch: https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time
+
+Kearney: Europa fehlt beim Cloud-Ausbau Koordination, nicht Geld (7 Min. Lesezeit)
+Die Strategieberatung Kearney rät Europa zu einer Arbeitsteilung beim Ausbau von Rechenzentren: KI-Inferenz und souveräne Cloud nach Deutschland, KI-Training zum günstigen Grünstrom im Norden und Süden. AWS, Microsoft Azure und Google halten 70 % des europäischen Cloud-Markts. Der Anteil europäischer Anbieter fiel von 29 % (2017) auf 15 % (2022) und stagniert seitdem. Lokale Töchter und EU-Regionen der US-Hyperscaler ändern laut Kearney wenig – der Cloud Act öffne Zugriff auf Daten, egal wo Schlüssel und Betreiber sitzen.
+→ Für dich: Sortiere deine Workloads: Was latenzkritisch oder regulatorisch in Deutschland laufen muss, braucht eine echte Souveränitätsprüfung – eine EU-Region eines US-Anbieters beantwortet die Cloud-Act-Frage allein nicht.
+- CloudComputing-Insider: https://www.cloudcomputing-insider.de/europa-braucht-arbeitsteilung-bei-datacenter-ausbau-a-a5fc8c79337163623867cb10f47704ca
+
+⚖️ REGULIERUNG & SICHERHEIT
+
+Kanada meldet mutmaßlich KI-gestützte Angriffe auf Regierungsnetze (1 Min. Lesezeit)
+Kanadas Regierung hat in den vergangenen Wochen unbefugte Aktivitäten in ihren Netzwerken festgestellt. Laut dem Büro des IT-Beauftragten setzen die Angreifer offenbar KI-gestützte Tools ein. Getroffen wurde etwa das Exportkontroll-Portal NEXCOL, das seit dem 28. November wieder läuft. Das Canadian Centre for Cyber Security warnt: Solche Tools verknüpfen mehrere Angriffsphasen, automatisieren sie und finden Schwachstellen schneller.
+→ Für dich: Prüf, wie schnell dein Team Schwachstellen in öffentlich erreichbaren Systemen patcht – automatisierte Angreifer verkürzen das Zeitfenster, und Kanada meldet ähnliche Vorfälle weltweit.
+- heise: https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html
+- CIO: https://www.cio.de/article/4255042/ki-cyberangriffe-hacker-infiltrieren-kanadas-regierungsnetze.html
+
+Incident Response am Limit: Sicherheitsfirmen weisen Opfer ab (2 Min. Lesezeit)
+Erste Cybersicherheitsfirmen müssen angegriffene Unternehmen abweisen, berichtet Reuters nach einer nicht repräsentativen Umfrage unter 16 Anbietern. Die israelische Firma Sygnia lehnte allein am 29. Oktober so viele Anfragen ab wie zuvor von Januar bis Juni. Kroll zählt 72 % mehr Fälle als im Vorjahr, Rapid7 41 %, GuidePoint fünfmal so viele Anrufe von Bestandskunden. Als Treiber gelten frei verfügbare agentische KI-Werkzeuge, mit denen Angreifer schneller mehr Angriffe durchziehen.
+→ Für dich: Prüf deinen Incident-Response-Vertrag: Garantiert dein Dienstleister Reaktionszeiten und Kapazität, auch wenn viele Kunden gleichzeitig anrufen – und gibt es einen Plan B?
+- heise: https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html
+
+🛠️ TECHNIK & TOOLS
+
+Anthropic verschiebt Training des nächsten Modells um sechs Wochen (3 Min. Lesezeit)
+Anthropic verschiebt den Start des Pre-Trainings für sein nächstes Modell um mindestens sechs Wochen, von November auf Januar. CEO Dario Amodei kündigt das im Papier „We Must Pace the Frontier, Part 2“ an. Die Zeit soll in den Schutz der Modellgewichte und in besseres Alignment fließen. Laut Amodei hat Anthropic mit KI-gestützter Suche zudem über 18.000 Sicherheitsprobleme in eigenen Systemen gefunden und behoben.
+→ Für dich: Plane Claude-basierte Projekte mit den heutigen Modellen, statt auf ein neues zu warten – und frag dein Security-Team, ob ihr KI-gestützte Schwachstellensuche schon einsetzt.
+- heise: https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html
+- Handelsblatt: https://www.handelsblatt.com/technik/ki-anthropic-verschiebt-neues-ki-modell-wegen-sicherheitsbedenken/100273842.html
+
+Amazon veröffentlicht Ergo, sein erstes Open-Weights-Modell (3 Min. Lesezeit)
+Amazon hat Ergo vorgestellt, sein erstes selbst entwickeltes Open-Weights-Modell für Coding und lang laufende Agent-Aufgaben. Es hat 1,1 Billionen Parameter und 1 Mio. Token Kontext. Die Gewichte laufen über SGLang oder vLLM auf eigener Infrastruktur, auf Bedrock kostet Ergo 1 bzw. 3 US-Dollar pro Million Ein- und Ausgabe-Token. Amazon wirbt damit, Prompts und Daten vor proprietären Modellanbietern zu schützen – laut The Decoder liegen aktuelle geschlossene Spitzenmodelle in Amazons internen Praxistests aber deutlich vorn.
+→ Für dich: Wenn Prompts für Coding-Agents im Haus bleiben sollen, teste Ergo im Eigenbetrieb – und prüfe den Aufwand, denn das Modell ist auf Amazons eigene Chips optimiert.
+- TechCrunch: https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust
+- Golem: https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html
+- The Decoder: https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million
+- The Decoder: https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle
+
+🧭 FÜHRUNG & KARRIERE
+
+Sieben Fehler, mit denen CIOs ihr KI-Budget sprengen (6 Min. Lesezeit)
+CIO.de beschreibt sieben typische Versäumnisse, durch die KI-Budgets aus dem Ruder laufen. Dazu zählen Ziele ohne messbare Geschäftsergebnisse, fehlende Governance, freie Modellwahl für jeden Fall und Agenten ohne Kosten-Monitoring. Laut Databricks nutzen 77 % der Unternehmen mehrere Modellfamilien – mit schwankenden Tarifen und wenig Budgettransparenz. Ein einzelner Agent kann laut NinjaTech-AI-CEO Babak Pahlavan an einem Nachmittag das Monatskontingent verbrennen.
+→ Für dich: Leg KI-Budgets pro Team und Workflow fest, prüf sie gegen bestehende Geschäftskennzahlen und überwach Laufzeit und Modellwahl deiner Agenten, bevor aus Piloten Tausende Instanzen werden.
+- CIO: https://www.cio.de/article/4250572/sieben-todsichere-wege-das-ki-budget-zu-sprengen.html
+
+🔢 ZAHL DER WOCHE: 26 %
+der DACH-Unternehmen, die KI, SAP Joule oder autonome SAP-Agenten nutzen oder planen, haben Governance-Regeln definiert und setzen sie auch um. Weitere 37 % haben Regeln, setzen sie aber erst zum Teil um. Das zeigt die Studie „SAP S/4HANA 2027“ von CIO und Computerwoche mit 306 Unternehmen, erhoben im September 2026.
+- Computerwoche: https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html
+
+⚡ QUICK LINKS
+
+Google will die Suche zum persönlichen KI-Agenten umbauen (2 Min. Lesezeit)
+Laut internem Strategiepapier soll die Suche ab 2027 E-Mails senden, einkaufen und Firmen anrufen – mit Zugriff auf Workspace, Drive und Abos.
+https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses
+
+Niederländisches Verteidigungsministerium nutzt SAP Sovereign Cloud (3 Min. Lesezeit)
+SAP betreibt ab 1.1.2028 eine souveräne Cloud für das Ministerium – als Teil einer Multi-Cloud-Strategie, die Abhängigkeit von einzelnen Anbietern senken soll.
+https://news.sap.com/germany/2026/12/niederlaendisches-verteidigungsministerium-sap-sovereign-cloud
+
+Mistral veröffentlicht offenes Embedding-Modell für Bild, Video und Text (2 Min. Lesezeit)
+Clipstral läuft auf einer einzelnen H100 unter Apache 2.0 – interessant für multimodale Suche auf eigenen Servern statt über US-APIs.
+https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size
+
+KI-Projekte: Erst Zeitbuchungen auswerten, dann Werkzeuge bauen (5 Min. Lesezeit)
+Eine Agentur wertete Zehntausende Zeitbuchungen aus, ersetzte so CRM und Personalsoftware und leitet jeden KI-Aufruf über eine zentrale Schaltstelle.
+https://www.computerwoche.de/article/4249526/erst-die-stunden-dann-die-werkzeuge.html
+
+--
+Fragen oder Hinweise? Antworte einfach auf diese Mail.
+Wurde dir Kontext weitergeleitet? Hier anmelden: https://pm-michalik.de/newsletter
+Gesammelt aus 33 Quellen mit 386 KI-Meldungen, ausgewählt und geschrieben mit KI, jede Zahl gegen den Artikeltext geprüft.
+Impressum: https://pm-michalik.de/imprint
+Abmelden: {{ unsubscribe }}

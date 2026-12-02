@@ -1,0 +1,39 @@
+{
+  "dropped": [
+    "Trump droht US-Konzernen mit Strafsteuer für Rechenzentren im Ausland: The claim that the threat bears directly on Europe's dependence on US cloud providers ('Das Thema berührt direkt die Frage…' / 'feeds straight into the debate…') is not in the source. The source gives only the headline 'Trump droht Strafsteuer für Rechenzentren im Ausland an'; the rest is consent boilerplate. Nothing in it mentions Europe or US cloud providers, so this link is the writer's own interpretation.",
+    "BSI: Offensive agentische KI verschärft die Bedrohungslage: English 'what': Plattner's quote says 'we' (wir) may have to prepare for an avalanche of new cyberattacks. Saying 'companies may face' an avalanche narrows who she said is affected, which slightly distorts the quote.",
+    "Firmen in der KI-Falle: Mehr Tools, mehr Arbeit, weniger Produktivität: German headline 'Jeder Fünfte wird durch KI weniger produktiv' states a measured productivity loss as fact. The source only says one in five respondents report that their productivity dropped, which is self-reported. The English headline handles this correctly with 'say'.; The 'meaning' section in both languages says the claim that a license alone mostly creates learning effort comes from the study ('laut Studie' / 'per the study'). The source attributes this view to the professors' own stance ('so das Credo der Wirtschaftsinformatiker'), not to a study finding.",
+    "quick link Kommentar: Wie souverän kann amerikanische Software sein?: The argument is attributed to 'heise' ('heise erklärt' / 'argues heise'), but the source is a signed opinion piece ('Kommentar') by Harald Weiss ('meint Harald Weiss'), not a position of the publication. The German 'erklärt' also presents the author's opinion as established explanation.",
+    "quick link Microsofts Code Red nach Ausfällen bei Exchange Online und Windows 365: figure 365 not found in sources",
+    "quick link Microsoft baut auf der Ignite sein Frontier-Ökosystem für KI-Agenten aus: Volkswagen figure: the source says Volkswagen is equipping 'more than 330,000' employees with Copilot. The item drops 'more than' and states exactly 330,000 (DE: '330.000 Nutzern'; EN: '330,000 employees').; Agent 365 in the headline: the source does not present Agent 365 itself as a new Ignite 2026 launch. It names only Agent 365 Business Analytics and Agent 365 policies as new. Saying Microsoft 'adds'/'bringt' Agent 365 alongside Copilot Workspaces and Autopilot is not supported.",
+    "quick link Wildberger erwartet KI-Wachstumsschub und schwierigeren Berufseinstieg: The English line says Wildberger thinks 'companies adopt AI too slowly'. He actually says 'we' (Germany) are too slow in using the technology for value creation, and that this is not only the state's task but 'concerns all areas'. Pinning the slowness on companies distorts his statement.",
+    "quick link EZB: Euroraum nutzt KI so häufig wie die USA, investiert aber weniger: The English headline says the eurozone 'invests far less'. The source compares expected growth in overall business investment from 2021 to end-2027 (about 40% in the US vs about 12% in the eurozone). It gives no comparison of investment levels, so 'far less' overstates and reframes the finding."
+  ],
+  "notes": [],
+  "usage": {
+    "calls": 52,
+    "input_tokens": 302270,
+    "output_tokens": 52488,
+    "by_step": {
+      "score": 7,
+      "select": 1,
+      "write": 12,
+      "check": 21,
+      "quick": 9,
+      "number": 1,
+      "subjects": 1
+    },
+    "by_model": {
+      "claude-haiku-5-5": {
+        "calls": 7,
+        "input_tokens": 72510,
+        "output_tokens": 21975
+      },
+      "claude-opus-5-5": {
+        "calls": 45,
+        "input_tokens": 229760,
+        "output_tokens": 30513
+      }
+    }
+  }
+}
