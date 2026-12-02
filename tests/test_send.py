@@ -21,16 +21,16 @@ if TYPE_CHECKING:
 def make_issue() -> Issue:
     text = WrittenText(headline="Schlagzeile", what="Es passierte.", meaning="Prüfe das.")
     item = IssueItem(
-        area="business",
+        section="market",
         de=text,
         en=text,
         sources=[SourceRef(name="heise", url="https://x.de", lang="de")],
     )
     return Issue(
-        key="2026-W49", week=49, send_date="2026-12-04", period_start="2026-11-26",
-        period_end="2026-12-03", subject_de="Sprinkles ✨ · KW 49: Test",
-        subject_en="Sprinkles ✨ · CW 49: Test", preheader_de="Außerdem: Test",
-        preheader_en="Also: Test", business=[item], tech=[item],
+        key="2026-W49-fri", edition="friday", week=49, send_date="2026-12-04",
+        period_start="2026-11-26", period_end="2026-12-03", subject_de="KW 49: Test 🤖",
+        subject_en="CW 49: Test 🤖", preheader_de="Es passierte.", preheader_en="It happened.",
+        stories=[item, item],
     )  # fmt: skip
 
 
@@ -75,19 +75,20 @@ def test_review_copies_go_out_and_real_campaigns_wait_as_drafts(
     run(fake, settings, issue_dir)
     by_name = {c["name"]: c for c in fake.campaigns}
     assert set(by_name) == {
-        "Sprinkles 2026-W49 de review", "Sprinkles 2026-W49 en review",
-        "Sprinkles 2026-W49 de", "Sprinkles 2026-W49 en",
+        "Sprinkles 2026-W49-fri de review", "Sprinkles 2026-W49-fri en review",
+        "Sprinkles 2026-W49-fri de", "Sprinkles 2026-W49-fri en",
     }  # fmt: skip
-    review = by_name["Sprinkles 2026-W49 de review"]
+    review = by_name["Sprinkles 2026-W49-fri de review"]
     assert review["recipients"] == {"listIds": [settings.email.lists["test"]]}
-    assert review["subject"].startswith("[Review] Sprinkles")
+    assert review["subject"] == "[Review] KW 49: Test 🤖"
+    assert review["sender"]["name"] == "Philipp | Sprinkles ✨"
     assert "{{ unsubscribe }}" in review["htmlContent"]
-    assert by_name["Sprinkles 2026-W49 en"]["recipients"] == {
+    assert by_name["Sprinkles 2026-W49-fri en"]["recipients"] == {
         "listIds": [settings.email.lists["en"]]
     }
-    assert "scheduledAt" not in by_name["Sprinkles 2026-W49 de"]  # review: required
-    assert fake.sent == [by_name["Sprinkles 2026-W49 de review"]["id"],
-                         by_name["Sprinkles 2026-W49 en review"]["id"]]  # fmt: skip
+    assert "scheduledAt" not in by_name["Sprinkles 2026-W49-fri de"]  # review: required
+    assert fake.sent == [by_name["Sprinkles 2026-W49-fri de review"]["id"],
+                         by_name["Sprinkles 2026-W49-fri en review"]["id"]]  # fmt: skip
 
 
 def test_test_mode_sends_only_review_copies_on_every_run(
@@ -96,8 +97,8 @@ def test_test_mode_sends_only_review_copies_on_every_run(
     fake = FakeBrevo()
     run(fake, settings, issue_dir, test=True)
     names = [c["name"] for c in fake.campaigns]
-    assert names[0].startswith("Sprinkles 2026-W49 de review test ")
-    assert names[1].startswith("Sprinkles 2026-W49 en review test ")
+    assert names[0].startswith("Sprinkles 2026-W49-fri de review test ")
+    assert names[1].startswith("Sprinkles 2026-W49-fri en review test ")
     test_list = {"listIds": [settings.email.lists["test"]]}
     assert all(c["recipients"] == test_list for c in fake.campaigns)
     run(fake, settings, issue_dir, test=True)
@@ -113,7 +114,7 @@ def test_rerun_creates_and_sends_nothing_twice(settings: Settings, issue_dir: Pa
     assert fake.sent == sent
 
 
-def test_veto_mode_schedules_for_friday_morning_in_berlin(
+def test_veto_mode_schedules_for_the_send_morning_in_berlin(
     settings: Settings, issue_dir: Path
 ) -> None:
     settings = settings.model_copy(
@@ -121,13 +122,13 @@ def test_veto_mode_schedules_for_friday_morning_in_berlin(
     )
     fake = FakeBrevo()
     run(fake, settings, issue_dir)
-    real = next(c for c in fake.campaigns if c["name"] == "Sprinkles 2026-W49 de")
-    assert real["scheduledAt"] == "2026-12-04T07:00:00.000Z"  # 08:00 CET
-    assert scheduled_at("2026-07-03", "08:00") == "2026-07-03T06:00:00.000Z"  # 08:00 CEST
+    real = next(c for c in fake.campaigns if c["name"] == "Sprinkles 2026-W49-fri de")
+    assert real["scheduledAt"] == "2026-12-04T06:00:00.000Z"  # 07:00 CET
+    assert scheduled_at("2026-07-03", "07:00") == "2026-07-03T05:00:00.000Z"  # 07:00 CEST
 
 
 def test_email_without_unsubscribe_link_is_refused(settings: Settings, issue_dir: Path) -> None:
-    path = issue_dir / "2026-W49.de.html"
+    path = issue_dir / "2026-W49-fri.de.html"
     path.write_text(path.read_text().replace("{{ unsubscribe }}", "#"))
     with pytest.raises(SendError, match="unsubscribe"):
         run(FakeBrevo(), settings, issue_dir)

@@ -34,6 +34,7 @@ class ArticleText:
     url: str
     text: str
     full: bool  # False when only the feed teaser is available
+    words: int = 0  # length of the whole article, before truncation; 0 without full text
 
 
 def strip_boilerplate(text: str, markers: list[str]) -> str:
@@ -66,4 +67,10 @@ def fetch_article(item: Item, settings: Settings, client: httpx.Client) -> Artic
     text = strip_boilerplate(text, settings.boilerplate_markers)
     if len(text) < MIN_ARTICLE_CHARS or WALL_MARKERS.search(text[:1500]):
         return ArticleText(item=item, url=final_url, text=item.summary, full=False)
-    return ArticleText(item=item, url=final_url, text=text[: settings.max_article_chars], full=True)
+    return ArticleText(
+        item=item,
+        url=final_url,
+        text=text[: settings.max_article_chars],
+        full=True,
+        words=len(text.split()),
+    )

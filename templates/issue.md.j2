@@ -1,6 +1,7 @@
 {% from "_macros.j2" import source_line %}
 ---
 issue: {{ issue.key }}
+edition: {{ issue.edition }}
 lang: {{ lang }}
 translationKey: {{ issue.key }}
 send_date: {{ issue.send_date }}
@@ -9,30 +10,38 @@ subject: {{ subject | tojson }}
 preheader: {{ preheader | tojson }}
 ---
 
-# {{ name }} · {{ l.week }} {{ issue.week }}
+# {{ name }} · {{ l.week }} {{ issue.week }} · {{ edition }}
 
-*{% if test %}{{ "Testausgabe" if lang == "de" else "Test issue" }} · {% endif %}{{ issue.send_date | date(lang) }} · {{ l.read_time }}*
+*{% if test %}{{ "Testausgabe" if lang == "de" else "Test issue" }} · {% endif %}{{ issue.send_date | date(lang) }} · {{ read_time }}*
 {% if take %}
 
 ## {{ l.take }}
 
 {{ take }}
 {% endif %}
-{% for area in ("business", "tech") %}
+{% for title, items in sections %}
 
-## {{ l[area] }}
-{% for item in issue[area] %}
+## {{ title }}
+{% for item in items %}
 {% set t = item[lang] %}
 
-### {{ t.headline }}
+### {{ t.headline }}{{ label(item) }}
 
-**{{ l.what }}:** {{ t.what }}
+{{ t.what }}
 
-**{{ l.meaning }}:** {{ t.meaning }}
+→ **{{ l.for_you }}:** {{ t.meaning }}
 
 {{ source_line(item.sources, l, lang) }}
 {% endfor %}
 {% endfor %}
+{% if issue.calendar %}
+
+## {{ l.calendar }}
+{% for entry in issue.calendar %}
+
+- **{{ entry.date | short_date(lang) }}** [{{ entry["title_" ~ lang] }}]({{ entry.source }}) – {{ entry["why_" ~ lang] }}
+{% endfor %}
+{% endif %}
 {% if issue.number %}
 
 ## {{ l.number }}: {{ issue.number["figure_" ~ lang] }}
@@ -41,8 +50,20 @@ preheader: {{ preheader | tojson }}
 
 {{ source_line(issue.number.sources, l, lang) }}
 {% endif %}
+{% if issue.quick_links %}
+
+## {{ l.quick }}
+{% for link in issue.quick_links %}
+{% set t = link[lang] %}
+
+**[{{ t.headline }}]({{ link.sources[0].url }}){{ label(link) }}**
+{{ t.line }}
+{% endfor %}
+{% endif %}
 
 ---
+
+{{ l.reply }} [{{ l.forwarded }}]({{ links.signup }}).
 
 *{{ made }}*
 

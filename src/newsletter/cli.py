@@ -57,7 +57,7 @@ def cmd_draft(args: argparse.Namespace) -> int:
     ) as http:
         drafter = Drafter(settings, sources, LLM(settings), http)
         try:
-            issue = drafter.run(args.data_dir, now)
+            issue = drafter.run(args.data_dir, now, args.edition)
         except IssueBlocked as error:
             print(f"issue blocked: {error}", file=sys.stderr)
             print(drafter.report(), file=sys.stderr)
@@ -68,7 +68,7 @@ def cmd_draft(args: argparse.Namespace) -> int:
     (out / "issue.json").write_text(issue.model_dump_json(indent=2), encoding="utf-8")
     (out / "report.json").write_text(drafter.report(), encoding="utf-8")
     paths = render_issue(issue, settings, out, test=args.test)
-    print(f"issue {issue.key}: {len(issue.business)} business, {len(issue.tech)} tech")
+    print(f"issue {issue.key}: {len(issue.stories)} stories, {len(issue.quick_links)} quick links")
     for path in paths:
         print(f"  {path}")
     write_summary((out / f"{issue.key}.de.md").read_text(encoding="utf-8"))
@@ -79,7 +79,7 @@ def cmd_draft(args: argparse.Namespace) -> int:
 
 
 def cmd_send(args: argparse.Namespace) -> int:
-    from newsletter.draft import issue_key, next_friday
+    from newsletter.draft import default_edition, issue_key, next_send
     from newsletter.send import Brevo, SendError, send_issue
 
     api_key = os.environ.get("ESP_API_KEY")
@@ -88,7 +88,9 @@ def cmd_send(args: argparse.Namespace) -> int:
         write_summary("Sending skipped: `ESP_API_KEY` is not set.")
         return 0
     settings = load_settings()
-    key = args.issue or issue_key(next_friday(parse_now(args.now).date()))
+    today = parse_now(args.now).date()
+    edition = args.edition or default_edition(today)
+    key = args.issue or issue_key(next_send(today, edition, settings), edition)
     issue_dir = args.data_dir / "issues" / key
     issue = Issue.model_validate_json((issue_dir / "issue.json").read_text(encoding="utf-8"))
     with httpx.Client(timeout=60) as http:
@@ -133,12 +135,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--now", help="ISO date or datetime to run as (UTC), for tests and replays")
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("collect", help="fetch feeds and store new items").set_defaults(func=cmd_collect)
-    draft = sub.add_parser("draft", help="select, write, check, and render this week's issue")
+    draft = sub.add_parser("draft", help="select, write, check, and render the next issue")
     draft.add_argument("--test", action="store_true", help="mark the issue as a test issue")
+    draft.add_argument(
+        "--edition",
+        choices=["monday", "friday"],
+        help="which issue to draft (default: the one whose send day comes next)",
+    )
     draft.set_defaults(func=cmd_draft)
-    send = sub.add_parser("send", help="create this week's campaigns in Brevo")
-    send.add_argument("--issue", help="issue key such as 2026-W49 (default: this week)")
+    send = sub.add_parser("send", help="create the next issue's campaigns in Brevo")
+    send.add_argument("--issue", help="issue key such as 2026-W51-mon (default: the next issue)")
     send.add_argument("--test", action="store_true", help="send only the review copies")
+    send.add_argument(
+        "--edition",
+        choices=["monday", "friday"],
+        help="which issue to send when --issue is not given (default: the next one)",
+    )
     send.set_defaults(func=cmd_send)
     render = sub.add_parser("render", help="render an existing issue.json again")
     render.add_argument("issue", type=Path)

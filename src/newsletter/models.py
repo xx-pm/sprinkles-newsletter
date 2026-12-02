@@ -7,9 +7,7 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-from newsletter.config import Access, Lang
-
-Area = Literal["business", "tech"]
+from newsletter.config import Access, CalendarEntry, Edition, Lang, Section
 
 
 class Item(BaseModel):
@@ -32,7 +30,7 @@ class Item(BaseModel):
 class ItemScore(BaseModel):
     id: str
     score: int = Field(description="Relevance from 0 (irrelevant) to 10 (must read)")
-    area: Literal["business", "tech", "none"]
+    section: Literal["market", "sovereign", "regulation", "tech", "leadership", "none"]
     reason: str = Field(description="At most 15 words")
 
 
@@ -42,14 +40,13 @@ class ScoreBatch(BaseModel):
 
 class StoryPick(BaseModel):
     title: str = Field(description="Working title of the story in English")
-    area: Area
+    section: Section
     item_ids: list[str] = Field(description="All item ids that report this story")
     primary_id: str = Field(description="The item closest to the primary source")
 
 
 class Selection(BaseModel):
-    business: list[StoryPick]
-    tech: list[StoryPick]
+    stories: list[StoryPick] = Field(description="All picked stories, best first")
     number_candidates: list[str] = Field(
         description="Item ids that contain a strong figure for 'number of the week'"
     )
@@ -57,14 +54,25 @@ class Selection(BaseModel):
 
 class WrittenText(BaseModel):
     headline: str
-    what: str = Field(description="What happened, one to three short sentences")
-    meaning: str = Field(description="What it means for the reader, one or two sentences")
+    what: str = Field(description="Summary of what happened, two to four short sentences")
+    meaning: str = Field(description="What it means for an IT leader, one sentence")
 
 
 class StoryDraft(BaseModel):
     de: WrittenText
     en: WrittenText
     source_ids: list[str] = Field(description="Item ids whose text supports the item")
+
+
+class QuickText(BaseModel):
+    headline: str
+    line: str = Field(description="One sentence")
+
+
+class QuickDraft(BaseModel):
+    de: QuickText
+    en: QuickText
+    source_ids: list[str] = Field(description="Item ids whose text supports the link")
 
 
 class NumberDraft(BaseModel):
@@ -83,8 +91,6 @@ class CheckResult(BaseModel):
 class Subjects(BaseModel):
     subject_de: str
     subject_en: str
-    preheader_de: str
-    preheader_en: str
 
 
 # --- Issue ------------------------------------------------------------------------
@@ -97,10 +103,20 @@ class SourceRef(BaseModel):
 
 
 class IssueItem(BaseModel):
-    area: Area
+    section: Section
     de: WrittenText
     en: WrittenText
     sources: list[SourceRef]
+    minutes: int | None = None  # reading time of the primary source
+    paywall: bool = False
+
+
+class QuickLink(BaseModel):
+    de: QuickText
+    en: QuickText
+    sources: list[SourceRef]
+    minutes: int | None = None
+    paywall: bool = False
 
 
 class IssueNumber(BaseModel):
@@ -112,7 +128,8 @@ class IssueNumber(BaseModel):
 
 
 class Issue(BaseModel):
-    key: str = Field(description="ISO week key, for example 2026-W49")
+    key: str = Field(description="ISO week and edition, for example 2026-W51-mon")
+    edition: Edition
     week: int
     send_date: str
     period_start: str
@@ -123,7 +140,9 @@ class Issue(BaseModel):
     preheader_en: str
     take_de: str = ""
     take_en: str = ""
-    business: list[IssueItem]
-    tech: list[IssueItem]
+    stories: list[IssueItem]  # in reading order
+    quick_links: list[QuickLink] = []
+    calendar: list[CalendarEntry] = []
     number: IssueNumber | None = None
+    used_ids: list[str] = []  # items behind the issue, so the next issue does not repeat them
     stats: dict[str, int | float | str | dict[str, str]] = {}

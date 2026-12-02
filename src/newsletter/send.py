@@ -3,8 +3,8 @@
 Per language, two campaigns:
 - a review copy to the test list (the owner's own addresses), sent right away;
 - the real campaign to the subscriber list. With review `required` it stays a draft until
-  the owner schedules it in Brevo. With review `veto` it is scheduled for Friday morning and
-  goes out unless the owner stops it.
+  the owner schedules it in Brevo. With review `veto` it is scheduled for the morning of its
+  send day (Monday or Friday) and goes out unless the owner stops it.
 
 Every campaign has a fixed name per issue and language, so a rerun never creates or sends
 a second one. (Campaign tags would be nicer but need a paid Brevo plan.)
@@ -80,7 +80,7 @@ class Brevo:
 
 
 def scheduled_at(send_date: str, send_time: str) -> str:
-    """Friday morning in Berlin as the UTC timestamp Brevo expects."""
+    """The send time in Berlin as the UTC timestamp Brevo expects."""
     local = datetime.combine(date.fromisoformat(send_date), time.fromisoformat(send_time), BERLIN)
     return local.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
@@ -138,7 +138,8 @@ def send_issue(
             lines.append(f"{lang}: campaign exists already (campaign {existing})")
             continue
         if settings.email.review == "veto":
-            real["scheduledAt"] = scheduled_at(issue.send_date, settings.email.send_time)
+            send_time = settings.editions[issue.edition].send_time
+            real["scheduledAt"] = scheduled_at(issue.send_date, send_time)
         campaign_id = brevo.create_campaign(real)
         if settings.email.review == "veto":
             lines.append(f"{lang}: campaign {campaign_id} scheduled for {real['scheduledAt']}")

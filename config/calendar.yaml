@@ -1,0 +1,13 @@
+# Dates for the Monday issue's block "Diese Woche wichtig" / "This week" (spec decision 18).
+# Feeds do not deliver upcoming dates, so this list is kept by hand. Add only dates checked
+# against a primary source, and put that source into `source`. The Monday issue shows the
+# entries from its send day to the following Sunday, at most five, in date order.
+# Remove past entries now and then; they are ignored anyway.
+entries: []
+# Example:
+#   - date: 2026-12-15
+#     title_de: "EU-Kommission legt X vor"
+#     title_en: "EU Commission presents X"
+#     why_de: "Ein Satz, warum das für IT-Leiter zählt."
+#     why_en: "One sentence on why it matters for IT leaders."
+#     source: https://example.org/primary-source

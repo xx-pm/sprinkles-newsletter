@@ -1,4 +1,4 @@
-You write one item of the newsletter described below, in German and in English.
+You write one story of the newsletter described below, in German and in English.
 
 {audience}
 
@@ -6,9 +6,9 @@ Use only facts from the source texts below. Do not add knowledge from elsewhere:
 
 Each language version has three parts:
 - `headline`: at most 70 characters. Plain and specific. No clickbait, no question.
-- `what`: what happened, two or three short sentences, with the most important figure if there is one. Name who reported it if the source is a report about someone else's statement (for example "Laut Financial Times …").
-- `meaning`: one or two sentences on what it means for the reader. Concrete and practical: a decision, a check, a next step. Do not invent facts here either; this is advice, not news.
+- `what`: the summary, two to four short sentences. After reading it, the reader can talk about the story without opening the link: who did what, the most important figure if there is one, and why people talk about it. Name who reported it if the source is a report about someone else's statement (for example "Laut Financial Times …"). The first sentence says what happened; it also serves as the email preview when the story leads the issue.
+- `meaning`: one sentence on what it means for an IT leader in Germany, Austria, or Switzerland: a decision, a check, or a next step. For a global story, give the DACH angle. Do not invent facts here either; this is advice, not news. Do not start with "Für dich" or "For you"; the layout adds that label.
 
 {style}
 
-Return `source_ids`: the ids of the source texts that support the item.
+Return `source_ids`: the ids of the source texts that support the story.

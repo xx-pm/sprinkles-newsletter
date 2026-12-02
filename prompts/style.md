@@ -12,7 +12,7 @@ The newsletter is written under Philipp Michalik's own name. It reads like a sha
 - Specific beats impressive: company, product, figure, date, country. Every figure comes from the sources.
 - Say why it matters for the reader now, as a decision, a check, or a next step. No prevention talk ("prepare for AI"), no fear.
 - One thought per sentence. Most sentences under about 15 words.
-- No hype and no superlatives: no "game changer", "revolution", "bahnbrechend", "next level", "seamless", "unlock", "empower", "leverage", "delve", "cutting-edge", "in today's fast-paced world", no reflexive "it's not X, it's Y". No exclamation marks, no emojis, no rhetorical questions.
+- No hype and no superlatives: no "game changer", "revolution", "bahnbrechend", "next level", "seamless", "unlock", "empower", "leverage", "delve", "cutting-edge", "in today's fast-paced world", no reflexive "it's not X, it's Y". No exclamation marks, no emojis in the text (the subject line has its own rule), no rhetorical questions.
 - Saturated terms ("Agentic AI", "Souveränität", "vom Pilot zur Produktion", "KI-Strategie") only next to a concrete noun that makes them specific.
 - No promise of results. Advice is advice, not a fact.
 

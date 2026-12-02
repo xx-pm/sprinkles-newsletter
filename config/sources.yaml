@@ -5,11 +5,13 @@
 # lang:    de or en
 # area:    business, tech, or both (a hint for scoring, not a rule)
 # filter:  true = keep only items that match the AI keyword filter (general feeds)
+# paywall: true = stories from this source get the label "(Paywall)" (optional)
 # access:  full   = the article page can be fetched and read
 #          teaser = only the feed teaser is usable (paywall or consent wall)
 #          hint   = the link cannot be read (Google News redirects); usable only
 #                   when another source covers the same story
-# Feeds verified live on 2026-12-02.
+# Feeds verified live on 2026-12-02. The block at the end was added the same day for the
+# DACH IT-leader focus, global stories, and sovereign cloud and AI (spec decisions 15 and 16).
 sources:
   - {id: the-decoder-de, name: "The Decoder", url: "https://the-decoder.de/feed/", lang: de, area: both, filter: false, access: full}
   - {id: the-decoder-en, name: "The Decoder", url: "https://the-decoder.com/feed/", lang: en, area: both, filter: false, access: full}
@@ -19,11 +21,11 @@ sources:
   - {id: golem, name: "Golem", url: "https://rss.golem.de/rss.php?feed=ATOM1.0", lang: de, area: tech, filter: true, access: teaser}
   - {id: computerwoche, name: "Computerwoche", url: "https://www.computerwoche.de/feed/", lang: de, area: business, filter: true, access: full}
   - {id: cio-de, name: "CIO", url: "https://www.cio.de/feed/", lang: de, area: business, filter: true, access: full}
-  - {id: handelsblatt-tech, name: "Handelsblatt", url: "https://www.handelsblatt.com/contentexport/feed/technologie", lang: de, area: business, filter: true, access: teaser}
+  - {id: handelsblatt-tech, name: "Handelsblatt", url: "https://www.handelsblatt.com/contentexport/feed/technologie", lang: de, area: business, filter: true, access: teaser, paywall: true}
   - {id: netzpolitik, name: "netzpolitik.org", url: "https://netzpolitik.org/feed/", lang: de, area: business, filter: true, access: full}
   - {id: bitkom, name: "Bitkom", url: "https://www.bitkom.org/rss.xml", lang: de, area: business, filter: true, access: full}
   - {id: ifo, name: "ifo Institut", url: "https://www.ifo.de/rss.xml", lang: de, area: business, filter: true, access: full}
-  - {id: gruenderszene, name: "Gründerszene", url: "https://www.businessinsider.de/gruenderszene/feed/", lang: de, area: business, filter: true, access: teaser}
+  - {id: gruenderszene, name: "Gründerszene", url: "https://www.businessinsider.de/gruenderszene/feed/", lang: de, area: business, filter: true, access: teaser, paywall: true}
   - {id: deutsche-startups, name: "deutsche-startups.de", url: "https://www.deutsche-startups.de/feed/", lang: de, area: business, filter: true, access: full}
   - {id: eu-digital, name: "EU-Kommission", url: "https://digital-strategy.ec.europa.eu/en/rss.xml", lang: en, area: business, filter: true, access: full}
   - {id: sap-news, name: "SAP News", url: "https://news.sap.com/feed/", lang: en, area: tech, filter: true, access: full}
@@ -40,3 +42,14 @@ sources:
   - {id: latentspace, name: "Latent Space", url: "https://www.latent.space/feed", lang: en, area: tech, filter: false, access: full}
   - {id: gnews-ki-mittelstand, name: "Google News", url: "https://news.google.com/rss/search?q=KI+Mittelstand+when:7d&hl=de&gl=DE&ceid=DE:de", lang: de, area: business, filter: false, access: hint}
   - {id: gnews-ki-unternehmen, name: "Google News", url: "https://news.google.com/rss/search?q=%22K%C3%BCnstliche+Intelligenz%22+Unternehmen+when:7d&hl=de&gl=DE&ceid=DE:de", lang: de, area: business, filter: false, access: hint}
+  # Global stories IT leaders get asked about (decision 15)
+  - {id: verge-ai, name: "The Verge", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", lang: en, area: both, filter: false, access: full}
+  - {id: techcrunch-ai, name: "TechCrunch", url: "https://techcrunch.com/category/artificial-intelligence/feed/", lang: en, area: both, filter: false, access: full}
+  # Sovereign cloud and AI, security (decision 16)
+  - {id: cloudcomputing-insider, name: "CloudComputing-Insider", url: "https://www.cloudcomputing-insider.de/rss/news.xml", lang: de, area: both, filter: true, access: full}
+  - {id: datacenter-insider, name: "DataCenter-Insider", url: "https://www.datacenter-insider.de/rss/news.xml", lang: de, area: tech, filter: true, access: full}
+  - {id: bsi, name: "BSI", url: "https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_Presse_Veranstaltungen.xml", lang: de, area: business, filter: true, access: full}
+  - {id: gaia-x, name: "Gaia-X", url: "https://gaia-x.eu/feed/", lang: en, area: business, filter: false, access: full}
+  - {id: deepl, name: "DeepL", url: "https://www.deepl.com/en/blog/rss.xml", lang: en, area: tech, filter: false, access: full}
+  - {id: gnews-souveraene-cloud, name: "Google News", url: "https://news.google.com/rss/search?q=%22souver%C3%A4ne+Cloud%22+when:7d&hl=de&gl=DE&ceid=DE:de", lang: de, area: both, filter: false, access: hint}
+  - {id: gnews-sovereign-cloud, name: "Google News", url: "https://news.google.com/rss/search?q=%22sovereign+cloud%22+OR+%22sovereign+AI%22+Europe+when:7d&hl=en-US&gl=US&ceid=US:en", lang: en, area: both, filter: false, access: hint}

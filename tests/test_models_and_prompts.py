@@ -37,7 +37,7 @@ class FakeMessages:
 
     def parse(self, *, model: str, **_: object) -> SimpleNamespace:
         self.models.append(model)
-        subjects = Subjects(subject_de="s", subject_en="s", preheader_de="p", preheader_en="p")
+        subjects = Subjects(subject_de="s", subject_en="s")
         return SimpleNamespace(
             parsed_output=subjects,
             stop_reason="end_turn",
@@ -60,13 +60,13 @@ def test_llm_sends_each_step_to_its_model_and_counts_tokens_per_model(
     assert llm.usage.by_model["claude-opus-5-5"]["input_tokens"] == 20
 
 
-@pytest.mark.parametrize("name", ["score", "select", "write", "number", "subjects"])
+@pytest.mark.parametrize("name", ["score", "select", "write", "quick", "number", "subjects"])
 def test_prompts_have_no_unfilled_placeholders(name: str) -> None:
-    text = prompt(name, candidates="7")
+    text = prompt(name, plan="- market: 2")
     assert "{" not in text, text
 
 
-@pytest.mark.parametrize("name", ["write", "number", "subjects"])
+@pytest.mark.parametrize("name", ["write", "quick", "number", "subjects"])
 def test_writing_prompts_carry_the_style_guide(name: str) -> None:
     assert "Verbs, not nouns" in prompt(name)
     assert (PROMPTS_DIR / "style.md").exists()

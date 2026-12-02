@@ -1,7 +1,12 @@
-You write the email subject and preheader for this week's issue, in German and in English.
+You write the email subject for the next issue, in German and in English.
 
-- Subject: start with the newsletter name and week exactly as given below, including the ✨ in the name, then a colon and the top story in a few plain words. At most 80 characters in total.
-- Preheader: one line, at most 110 characters, that names two or three other stories. German starts with "Außerdem:", English with "Also:".
-- No clickbait, no teaser, no emojis beyond the one in the name. The subject works like a headline: specific and plain.
+The subject follows one pattern, like the TLDR newsletter:
+`<prefix>: <topic> <emoji>, <topic> <emoji>, <topic> <emoji>`
+
+- Prefix: exactly as given below, for example "KW 51" in German and "CW 51" in English.
+- Three topics from the stories below. The top story comes first. Mix business and technology.
+- Each topic has three or four plain words, such as "Amazon's open model" or "Nvidia space GPUs". Name the company or product.
+- One fitting emoji after each topic, and no other emojis.
+- At most 90 characters in total. No clickbait, no question, no exclamation mark.
 
 {style}

@@ -1,24 +1,31 @@
-{{ name }} · {{ l.week }} {{ issue.week }}
-{{ issue.send_date | date(lang) }}
+{{ name }} · {{ l.week }} {{ issue.week }} · {{ edition }}
+{{ issue.send_date | date(lang) }} · {{ read_time }}
 {% if take %}
 
 {{ l.take | upper }}
 {{ take }}
 {% endif %}
-{% for area in ("business", "tech") %}
+{% for title, items in sections %}
 
-{{ l[area] | upper }}
-{% for item in issue[area] %}
+{{ title | upper }}
+{% for item in items %}
 {% set t = item[lang] %}
 
-{{ t.headline }}
-{{ l.what }}: {{ t.what }}
-{{ l.meaning }}: {{ t.meaning }}
+{{ t.headline }}{{ label(item) }}
+{{ t.what }}
+→ {{ l.for_you }}: {{ t.meaning }}
 {% for s in item.sources %}
 - {{ s.name }}: {{ s.url }}
 {% endfor %}
 {% endfor %}
 {% endfor %}
+{% if issue.calendar %}
+
+{{ l.calendar | upper }}
+{% for entry in issue.calendar %}
+- {{ entry.date | short_date(lang) }}: {{ entry["title_" ~ lang] }} – {{ entry["why_" ~ lang] }} {{ entry.source }}
+{% endfor %}
+{% endif %}
 {% if issue.number %}
 
 {{ l.number | upper }}: {{ issue.number["figure_" ~ lang] }}
@@ -27,8 +34,21 @@
 - {{ s.name }}: {{ s.url }}
 {% endfor %}
 {% endif %}
+{% if issue.quick_links %}
+
+{{ l.quick | upper }}
+{% for link in issue.quick_links %}
+{% set t = link[lang] %}
+
+{{ t.headline }}{{ label(link) }}
+{{ t.line }}
+{{ link.sources[0].url }}
+{% endfor %}
+{% endif %}
 
 --
+{{ l.reply }}
+{{ l.forwarded }}: {{ links.signup }}
 {{ made }}
 {{ l.imprint }}: {{ links.imprint }}
 {{ l.unsubscribe }}: {{ "{{ unsubscribe }}" }}

@@ -5,7 +5,17 @@ from datetime import date
 import pytest
 
 from newsletter.articles import strip_boilerplate
-from newsletter.draft import next_friday, numbers_in, unsupported_numbers
+from newsletter.config import CalendarEntry
+from newsletter.draft import (
+    calendar_for,
+    default_edition,
+    first_sentence,
+    issue_key,
+    next_send,
+    numbers_in,
+    reading_minutes,
+    unsupported_numbers,
+)
 from newsletter.llm import LLMError, extract_json
 
 
@@ -28,12 +38,52 @@ def test_unsupported_numbers_flags_invented_figures() -> None:
 
 
 @pytest.mark.parametrize(
-    ("today", "friday"),
-    [(date(2026, 12, 3), date(2026, 12, 4)), (date(2026, 12, 4), date(2026, 12, 4)),
-     (date(2026, 12, 5), date(2026, 12, 11))],
+    ("today", "edition", "send"),
+    [(date(2026, 12, 3), "friday", date(2026, 12, 4)),   # Thursday drafts Friday
+     (date(2026, 12, 4), "friday", date(2026, 12, 4)),
+     (date(2026, 12, 5), "monday", date(2026, 12, 7)),   # Saturday
+     (date(2026, 12, 6), "monday", date(2026, 12, 7)),   # Sunday drafts Monday
+     (date(2026, 12, 7), "monday", date(2026, 12, 7)),
+     (date(2026, 12, 8), "friday", date(2026, 12, 11))],
 )  # fmt: skip
-def test_next_friday(today: date, friday: date) -> None:
-    assert next_friday(today) == friday
+def test_the_next_send_day_picks_the_edition(
+    today: date, edition: str, send: date, settings
+) -> None:
+    assert default_edition(today) == edition
+    assert next_send(today, edition, settings) == send
+
+
+def test_issue_keys_name_week_and_edition() -> None:
+    assert issue_key(date(2026, 12, 14), "monday") == "2026-W51-mon"
+    assert issue_key(date(2026, 12, 18), "friday") == "2026-W51-fri"
+
+
+def test_reading_time_rounds_up_and_is_empty_without_text() -> None:
+    assert reading_minutes(0) is None
+    assert reading_minutes(100) == 1
+    assert reading_minutes(231) == 2
+
+
+def test_first_sentence_becomes_the_preheader() -> None:
+    assert first_sentence("Amazon zeigt Ergo. Das Modell ist offen.") == "Amazon zeigt Ergo."
+    assert (
+        first_sentence("Es kostet 4,2 Mio. Euro. Ab 2. Dezember gilt das.")
+        == "Es kostet 4,2 Mio. Euro."
+    )
+    assert (
+        first_sentence("Ab dem 2. Dezember gilt das. Mehr folgt.") == "Ab dem 2. Dezember gilt das."
+    )
+
+
+def test_calendar_shows_the_send_week_in_date_order() -> None:
+    def entry(day: str) -> CalendarEntry:
+        return CalendarEntry(date=day, title_de="t", title_en="t", why_de="w", why_en="w",
+                             source="https://x.de")  # fmt: skip
+
+    entries = [entry("2026-12-20"), entry("2026-12-15"), entry("2026-12-13"), entry("2026-12-21")]
+    assert [e.date for e in calendar_for(date(2026, 12, 14), entries)] == [
+        "2026-12-15", "2026-12-20"
+    ]  # fmt: skip
 
 
 def test_strip_boilerplate_cuts_at_first_marker() -> None:

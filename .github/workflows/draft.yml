@@ -1,17 +1,24 @@
 name: Draft
 
-# Thursday: collect once more, then select, write, check, and render the issue.
+# Sunday for the Monday issue, Thursday for the Friday issue (spec decision 12): collect once
+# more, then select, write, check, and render the issue.
 # The issue lands on the `data` branch, as a run artifact, and on the run page.
 # A blocked issue (too few verified stories) fails the job, so GitHub notifies the owner.
 on:
   schedule:
-    - cron: "0 13 * * 4" # 13:00 UTC on Thursdays (14:00 CET)
+    - cron: "0 13 * * 0" # 13:00 UTC on Sundays (14:00 CET), Monday issue
+    - cron: "0 13 * * 4" # 13:00 UTC on Thursdays (14:00 CET), Friday issue
   workflow_dispatch:
     inputs:
       test:
         description: Mark the issue as a test issue
         type: boolean
         default: true
+      edition:
+        description: Which issue to draft (empty = the one whose send day comes next)
+        type: choice
+        options: ["", monday, friday]
+        default: ""
 
 concurrency:
   group: data-branch
@@ -39,11 +46,11 @@ jobs:
           ANTHROPIC_BASE_URL: ${{ secrets.ANTHROPIC_BASE_URL }}
           NEWSLETTER_MODEL_FAST: ${{ vars.NEWSLETTER_MODEL_FAST }}
           NEWSLETTER_MODEL_STRONG: ${{ vars.NEWSLETTER_MODEL_STRONG }}
-        run: uv run newsletter draft ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }}
+        run: uv run newsletter draft ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }} ${{ inputs.edition && format('--edition {0}', inputs.edition) || '' }}
       - name: Hand the issue to Brevo
         env:
           ESP_API_KEY: ${{ secrets.ESP_API_KEY }}
-        run: uv run newsletter send ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }}
+        run: uv run newsletter send ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }} ${{ inputs.edition && format('--edition {0}', inputs.edition) || '' }}
       - name: Commit items and issue
         if: always()
         working-directory: data

@@ -8,14 +8,37 @@ steps:                          # which model each step uses; unlisted steps use
   score: fast                   # rate every collected item (hundreds per week)
   select: strong                # cluster and pick the stories (one call, decides the issue)
   write: strong                 # write each story in German and English
+  quick: strong                 # one-sentence quick links
   number: strong                # number of the week
   check: strong                 # compare written claims with the sources
   subjects: strong              # subject lines and preheaders (most-read text, one small call)
 structured_outputs: true        # set false if the LLM gateway rejects output_config
-window_days: 7                  # items older than this are ignored when drafting
-per_area: 3                     # stories per area in an issue
-candidates_per_area: 7          # stories per area that go into writing; extras replace failed ones
-min_per_area: 2                 # fewer verified stories than this in an area stops the issue
+window_days: 7                  # items older than this are not collected
+candidates_per_section: 4       # stories per section tried in writing; extras replace failed ones
+
+# Two issues a week (spec decisions 12 and 14). Sections: market, sovereign, regulation, tech,
+# leadership; "any" takes the best stories of any section.
+editions:
+  monday:                       # "Wochenstart": what people will talk about this week
+    weekday: 0
+    window_days: 4              # since the Friday issue's draft; its stories are left out
+    stories: {any: 1}           # the top story
+    min_stories: 1
+    quick_links: 5
+    min_quick_links: 3
+    calendar: true              # config/calendar.yaml
+    read_minutes: 2
+    send_time: "07:00"          # Europe/Berlin
+  friday:                       # "Wochen-tl;dr": what really mattered
+    weekday: 4
+    window_days: 7
+    stories: {market: 2, sovereign: 2, regulation: 2, tech: 2, leadership: 1}
+    min_stories: 6
+    quick_links: 5
+    min_quick_links: 0
+    number: true
+    read_minutes: 5
+    send_time: "07:00"
 scoring_batch_size: 60
 max_article_chars: 12000        # article text sent to the model per source
 user_agent: "Mozilla/5.0 (compatible; sprinkles-newsletter/0.1)"
@@ -27,6 +50,7 @@ brand:
     en: "Sprinkles ✨"
   links:
     imprint: https://pm-michalik.de/imprint
+    signup: https://pm-michalik.de/newsletter
 
 # Delivery through Brevo (D2). Only the API key is secret: GitHub secret ESP_API_KEY.
 email:
@@ -35,12 +59,11 @@ email:
     en: 6
     test: 4                     # the owner's own addresses; gets a review copy of every issue
   sender_email: hello@pm-michalik.de
-  sender_name: Sprinkles Newsletter
+  sender_name: "Philipp | Sprinkles ✨"
   reply_to: hello@pm-michalik.de
   # required: the issue waits as a draft campaign in Brevo until the owner schedules it there.
-  # veto: the issue is scheduled for Friday and goes out unless the owner stops it in Brevo (D4).
+  # veto: the issue is scheduled for its send day and goes out unless the owner stops it in Brevo (D4).
   review: required
-  send_time: "08:00"            # Friday, Europe/Berlin
 
 # Topics or companies to leave out. Matched case-insensitively against titles and texts.
 blocklist: []

@@ -34,7 +34,10 @@ AI_KEYWORDS = re.compile(
     r"\b(KI|AI|künstliche[nrs]? Intelligenz|artificial intelligence|LLMs?|GPT[-\w]*|Claude|Gemini|"
     r"Copilot|Joule|Agent\w*|agentic|Chatbot\w*|generativ\w*|Mistral|DeepL|Aleph Alpha|AI Act|"
     r"KI-\w+|machine learning|maschinell\w*|Sprachmodell\w*|language models?|OpenAI|Anthropic|"
-    r"Nvidia|Rechenzentr\w*|data cent(?:er|re)s?|Embedding\w*|Inferenz|inference)\b",
+    r"Nvidia|Rechenzentr\w*|data cent(?:er|re)s?|Embedding\w*|Inferenz|inference|"
+    # Sovereign cloud and AI, a focus since 2026-12-02 (spec decision 16)
+    r"souverän\w*|Souveränität|sovereign\w*|sovereignty|CLOUD Act|Gaia-X|STACKIT|Delos|"
+    r"Hyperscaler\w*)\b",
     re.IGNORECASE,
 )
 
