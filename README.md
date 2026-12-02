@@ -58,6 +58,7 @@ uv run --env-file .env newsletter draft --test --edition monday
 uv run newsletter render data/issues/2026-W51-mon/issue.json --test
 uv run --env-file .env newsletter send --issue 2026-W51-mon --test   # review copies only
 uv run newsletter --now 2026-12-03T13:00 draft     # replay a past week (Friday issue)
+uv run newsletter publish 2026-W51-mon --to ../os/sites/personal/newsletter  # archive copy for pm-michalik.de
 uv run pytest
 uv run ruff check . && uv run ruff format --check .
 ```

@@ -1,4 +1,4 @@
-"""Command line: `newsletter collect | draft | render`."""
+"""Command line: `newsletter collect | draft | send | render | publish`."""
 
 from __future__ import annotations
 
@@ -113,6 +113,15 @@ def cmd_render(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_publish(args: argparse.Namespace) -> int:
+    from newsletter.publish import publish_issue
+
+    issue_file = args.data_dir / "issues" / args.issue / "issue.json"
+    issue = Issue.model_validate_json(issue_file.read_text(encoding="utf-8"))
+    print(publish_issue(issue, args.to))
+    return 0
+
+
 def drop_empty_env() -> None:
     # GitHub Actions passes unset secrets as empty strings; the SDK would use them as is.
     for name in (
@@ -156,6 +165,15 @@ def main(argv: list[str] | None = None) -> int:
     render.add_argument("issue", type=Path)
     render.add_argument("--test", action="store_true")
     render.set_defaults(func=cmd_render)
+    publish = sub.add_parser("publish", help="export an issue for the website archive")
+    publish.add_argument("issue", help="issue key such as 2026-W51-mon")
+    publish.add_argument(
+        "--to",
+        type=Path,
+        required=True,
+        help="the website's issue folder, for example ../os/sites/personal/newsletter",
+    )
+    publish.set_defaults(func=cmd_publish)
     args = parser.parse_args(argv)
     return args.func(args)
 
