@@ -71,7 +71,8 @@ class FakeLLM:
                 picks[area].append(
                     StoryPick(title=key_of[i], area=area, item_ids=[i], primary_id=i)
                 )
-            return Selection(**picks, number_candidates=[item_id(url("b4"))])
+            # b4 becomes a story, so the number of the week must come from b2 (dropped story).
+            return Selection(**picks, number_candidates=[item_id(url("b4")), item_id(url("b2"))])
         source_id = re.search(r'<source id="(\w+)"', prompt).group(1)
         key = next(k for k in STORIES if item_id(url(k)) == source_id)
         _, title, figure = STORIES[key]
@@ -129,7 +130,7 @@ def test_draft_and_render(tmp_path, settings) -> None:
     assert [i.de.headline for i in issue.business] == [STORIES[k][1] for k in ("b1", "b3", "b4")]
     assert len(issue.tech) == 3
     assert any("99" in d and "not found" in d for d in drafter.log["dropped"])
-    assert issue.number and issue.number.figure_de == "44 %"
+    assert issue.number and issue.number.figure_de == "72 %"  # not 44 %, b4 is already a story
     assert issue.business[0].sources[0].name == "heise"
 
     paths = render_issue(issue, settings, tmp_path / "out", test=True)

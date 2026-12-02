@@ -120,6 +120,7 @@ class Drafter:
         self.llm = llm
         self.http = http
         self.log: dict[str, list[str]] = {"dropped": [], "notes": []}
+        self.used_ids: set[str] = set()  # items behind the stories in the issue
 
     # --- steps --------------------------------------------------------------
 
@@ -212,6 +213,7 @@ class Drafter:
         if not refs:
             self.log["dropped"].append(f"{pick.title}: no source link")
             return None
+        self.used_ids.update(pick.item_ids)
         return IssueItem(area=pick.area, de=draft.de, en=draft.en, sources=refs)
 
     def write_area(
@@ -283,7 +285,9 @@ class Drafter:
         for area, stories in (("business", business), ("tech", tech)):
             if len(stories) < self.settings.min_per_area:
                 raise IssueBlocked(f"only {len(stories)} verified {area} stories")
-        number = self.write_number(selection.number_candidates, by_id)
+        # The number of the week must not repeat a story of the issue.
+        candidates = [i for i in selection.number_candidates if i not in self.used_ids]
+        number = self.write_number(candidates, by_id)
         send = next_friday(now.date())
         week = send.isocalendar().week
         subjects = self.subjects(week, business, tech)
