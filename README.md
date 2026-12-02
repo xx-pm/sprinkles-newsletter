@@ -1,4 +1,4 @@
-# Sprinkles newsletter
+# Kontext newsletter
 
 A bilingual (German and English) AI tl;dr for IT leaders in Germany, Austria, and Switzerland, in the format of the TLDR newsletter plus one line per story on what it means for the reader. It comes twice a week: Monday as a short "Wochenstart" (top story, the dates of the week, quick links) and Friday as the "Wochen-tl;dr" (stories on market, sovereign cloud and AI, regulation and security, technology, and leadership, the number of the week, quick links). Promise: „Damit du mitredest, wenn im nächsten Meeting jemand nach KI fragt.“ This repository holds the pipeline that collects the news, selects and writes the stories, checks every figure against its source, and renders the issue.
 
@@ -31,7 +31,7 @@ The owner approves every issue (review mode `required`): the Monday issue on Sun
 
 1. Around 14:15 on Sunday or Thursday, the review copies "[Review] KW …" (DE and EN) arrive at the test list.
 2. Read each story: would an IT leader be asked about it this week? Do the figures hold?
-3. To drop or fix a story, edit the draft campaigns `Sprinkles <issue> de` and `Sprinkles <issue> en` in Brevo. Always both languages.
+3. To drop or fix a story, edit the draft campaigns `Kontext <issue> de` and `Kontext <issue> en` in Brevo. Always both languages.
 4. Schedule both drafts in Brevo for 07:00 Europe/Berlin on Monday or Friday. Unscheduled drafts are never sent.
 
 Before each Monday issue, check [`config/calendar.yaml`](config/calendar.yaml): it needs the dates of the coming week, each with its primary source.

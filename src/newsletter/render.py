@@ -39,7 +39,7 @@ LABELS: dict[Lang, dict[str, str]] = {
         "web": "Im Browser lesen",
         "unsubscribe": "Abmelden",
         "imprint": "Impressum",
-        "forwarded": "Wurde dir Sprinkles weitergeleitet? Hier anmelden",
+        "forwarded": "Wurde dir Kontext weitergeleitet? Hier anmelden",
         "reply": "Fragen oder Hinweise? Antworte einfach auf diese Mail.",
         "made": "Gesammelt aus {sources} Quellen mit {items} KI-Meldungen, ausgewählt und geschrieben "
         "mit KI, jede Zahl gegen den Artikeltext geprüft.",
@@ -69,7 +69,7 @@ LABELS: dict[Lang, dict[str, str]] = {
         "web": "View in browser",
         "unsubscribe": "Unsubscribe",
         "imprint": "Imprint",
-        "forwarded": "Was Sprinkles forwarded to you? Sign up here",
+        "forwarded": "Was Kontext forwarded to you? Sign up here",
         "reply": "Questions or tips? Just reply to this email.",
         "made": "Collected from {sources} sources with {items} AI news items, selected and written "
         "with AI, every figure checked against the article text.",

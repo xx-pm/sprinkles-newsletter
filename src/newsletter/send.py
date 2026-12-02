@@ -91,7 +91,7 @@ def payload(
     subject = issue.subject_de if lang == "de" else issue.subject_en
     email = settings.email
     return {
-        "name": f"Sprinkles {issue.key} {lang}{' review' if review_copy else ''}",
+        "name": f"Kontext {issue.key} {lang}{' review' if review_copy else ''}",
         "subject": f"[Review] {subject}" if review_copy else subject,
         "previewText": issue.preheader_de if lang == "de" else issue.preheader_en,
         "sender": {"name": email.sender_name, "email": email.sender_email},

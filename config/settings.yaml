@@ -46,8 +46,8 @@ user_agent: "Mozilla/5.0 (compatible; sprinkles-newsletter/0.1)"
 brand:
   author: Philipp Michalik
   name:
-    de: "Sprinkles ✨"
-    en: "Sprinkles ✨"
+    de: "Kontext"
+    en: "Kontext"
   links:
     imprint: https://pm-michalik.de/imprint
     signup: https://pm-michalik.de/newsletter
@@ -59,7 +59,7 @@ email:
     en: 6
     test: 4                     # the owner's own addresses; gets a review copy of every issue
   sender_email: hello@pm-michalik.de
-  sender_name: "Philipp | Sprinkles ✨"
+  sender_name: "Philipp | Kontext"
   reply_to: hello@pm-michalik.de
   # required: the issue waits as a draft campaign in Brevo until the owner schedules it there.
   # veto: the issue is scheduled for its send day and goes out unless the owner stops it in Brevo (D4).

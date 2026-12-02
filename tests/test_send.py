@@ -75,20 +75,20 @@ def test_review_copies_go_out_and_real_campaigns_wait_as_drafts(
     run(fake, settings, issue_dir)
     by_name = {c["name"]: c for c in fake.campaigns}
     assert set(by_name) == {
-        "Sprinkles 2026-W49-fri de review", "Sprinkles 2026-W49-fri en review",
-        "Sprinkles 2026-W49-fri de", "Sprinkles 2026-W49-fri en",
+        "Kontext 2026-W49-fri de review", "Kontext 2026-W49-fri en review",
+        "Kontext 2026-W49-fri de", "Kontext 2026-W49-fri en",
     }  # fmt: skip
-    review = by_name["Sprinkles 2026-W49-fri de review"]
+    review = by_name["Kontext 2026-W49-fri de review"]
     assert review["recipients"] == {"listIds": [settings.email.lists["test"]]}
     assert review["subject"] == "[Review] KW 49: Test 🤖"
-    assert review["sender"]["name"] == "Philipp | Sprinkles ✨"
+    assert review["sender"]["name"] == "Philipp | Kontext"
     assert "{{ unsubscribe }}" in review["htmlContent"]
-    assert by_name["Sprinkles 2026-W49-fri en"]["recipients"] == {
+    assert by_name["Kontext 2026-W49-fri en"]["recipients"] == {
         "listIds": [settings.email.lists["en"]]
     }
-    assert "scheduledAt" not in by_name["Sprinkles 2026-W49-fri de"]  # review: required
-    assert fake.sent == [by_name["Sprinkles 2026-W49-fri de review"]["id"],
-                         by_name["Sprinkles 2026-W49-fri en review"]["id"]]  # fmt: skip
+    assert "scheduledAt" not in by_name["Kontext 2026-W49-fri de"]  # review: required
+    assert fake.sent == [by_name["Kontext 2026-W49-fri de review"]["id"],
+                         by_name["Kontext 2026-W49-fri en review"]["id"]]  # fmt: skip
 
 
 def test_test_mode_sends_only_review_copies_on_every_run(
@@ -97,8 +97,8 @@ def test_test_mode_sends_only_review_copies_on_every_run(
     fake = FakeBrevo()
     run(fake, settings, issue_dir, test=True)
     names = [c["name"] for c in fake.campaigns]
-    assert names[0].startswith("Sprinkles 2026-W49-fri de review test ")
-    assert names[1].startswith("Sprinkles 2026-W49-fri en review test ")
+    assert names[0].startswith("Kontext 2026-W49-fri de review test ")
+    assert names[1].startswith("Kontext 2026-W49-fri en review test ")
     test_list = {"listIds": [settings.email.lists["test"]]}
     assert all(c["recipients"] == test_list for c in fake.campaigns)
     run(fake, settings, issue_dir, test=True)
@@ -122,7 +122,7 @@ def test_veto_mode_schedules_for_the_send_morning_in_berlin(
     )
     fake = FakeBrevo()
     run(fake, settings, issue_dir)
-    real = next(c for c in fake.campaigns if c["name"] == "Sprinkles 2026-W49-fri de")
+    real = next(c for c in fake.campaigns if c["name"] == "Kontext 2026-W49-fri de")
     assert real["scheduledAt"] == "2026-12-04T06:00:00.000Z"  # 07:00 CET
     assert scheduled_at("2026-07-03", "07:00") == "2026-07-03T05:00:00.000Z"  # 07:00 CEST
 

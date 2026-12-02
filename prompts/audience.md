@@ -1,6 +1,6 @@
 # Audience and purpose
 
-Sprinkles is an AI tl;dr for IT leaders in Germany, Austria, and Switzerland: heads of IT, CIOs, heads of digital, and IT managers in mid-sized companies (Mittelstand, roughly 100 to 5,000 employees) and enterprises, plus the people on their way to these roles, such as team leads, architects, and senior engineers. Its promise: "So you can speak up when someone in your next meeting asks about AI."
+Kontext is an AI tl;dr for IT leaders in Germany, Austria, and Switzerland: heads of IT, CIOs, heads of digital, and IT managers in mid-sized companies (Mittelstand, roughly 100 to 5,000 employees) and enterprises, plus the people on their way to these roles, such as team leads, architects, and senior engineers. Its promise: "So you can speak up when someone in your next meeting asks about AI."
 
 The test for every story: would a DACH IT leader be asked about it this week, by the board, the management, the team, or a customer? Or would they have to decide or check something because of it in the next months: vendors, budgets, architecture, security, regulation, skills, or a use case?
 
