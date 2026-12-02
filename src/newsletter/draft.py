@@ -40,6 +40,11 @@ MIN_SCORE = 5
 MAX_ITEMS_FOR_SELECTION = 80
 MAX_SOURCES_PER_STORY = 4
 NUMBER = re.compile(r"\d[\d.,]*\d|\d")
+# Dates such as 2.12.2026, 28.11. or 2026-12-02. They are left to the model check, because
+# the sources often write them differently ("2. Dezember 2026").
+DATE = re.compile(
+    r"\b(?:0?[1-9]|[12]\d|3[01])\.(?:0?[1-9]|1[0-2])\.(?:\d{4}\b|\d{2}\b)?|\b\d{4}-\d{2}-\d{2}\b"
+)
 
 
 class IssueBlocked(RuntimeError):
@@ -67,7 +72,7 @@ def numbers_in(text: str) -> set[str]:
     "1,25", "1.25" and "125" all become "125", so German and English formats match.
     """
     found = set()
-    for match in NUMBER.findall(text):
+    for match in NUMBER.findall(DATE.sub(" ", text)):
         digits = re.sub(r"\D", "", match)
         if len(digits) >= 2:
             found.add(digits.lstrip("0") or "0")

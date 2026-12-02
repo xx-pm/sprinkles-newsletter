@@ -4,6 +4,7 @@ You pick the stories for this week's issue of the newsletter described below.
 
 You get the best-rated items of the week. Several items often report the same event. Group them into stories:
 - A story is one event or one publication. Put every item about it into `item_ids`.
+- Announcements by the same company at the same event (for example a conference keynote) are one story. Group them, and leave the side announcements out if they make the story unclear.
 - `primary_id` is the item closest to the primary source. Prefer items with access `full`. Never choose an item with access `hint` as primary when another item exists.
 - A story needs at least one item with access `full` or `teaser`. Leave out stories that only have `hint` items.
 

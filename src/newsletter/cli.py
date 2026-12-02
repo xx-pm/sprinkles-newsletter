@@ -95,7 +95,8 @@ def drop_empty_env() -> None:
 def main(argv: list[str] | None = None) -> int:
     drop_empty_env()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
-    logging.getLogger("httpx").setLevel(logging.WARNING)
+    for name in ("httpx", "httpx2"):  # the Anthropic SDK uses httpx2
+        logging.getLogger(name).setLevel(logging.WARNING)
     parser = argparse.ArgumentParser(prog="newsletter")
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--now", help="ISO date or datetime to run as (UTC), for tests and replays")

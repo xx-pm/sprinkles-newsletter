@@ -11,6 +11,8 @@ from urllib.parse import urlsplit
 import httpx
 import trafilatura
 
+from newsletter.collect import normalize_url
+
 if TYPE_CHECKING:
     from newsletter.config import Settings
     from newsletter.models import Item
@@ -57,7 +59,7 @@ def fetch_article(item: Item, settings: Settings, client: httpx.Client) -> Artic
     except httpx.HTTPError as error:
         log.info("article %s not readable: %s", item.link, error)
         return teaser
-    final_url = str(response.url)
+    final_url = normalize_url(str(response.url))
     if is_unresolved_redirect(final_url):
         return ArticleText(item=item, url=final_url, text="", full=False)
     text = trafilatura.extract(response.text, include_comments=False) or ""

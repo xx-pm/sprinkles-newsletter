@@ -15,6 +15,12 @@ def test_numbers_match_across_german_and_english_formats() -> None:
     assert numbers_in("H100 und 3 Agenten") == {"100"}  # single digits are ignored
 
 
+def test_dates_are_left_to_the_model_check() -> None:
+    assert numbers_in("Seit dem 2.12.2026 gilt das Verbot, ab 28.11. die Pflicht.") == set()
+    assert numbers_in("On 2026-12-02 the ban applied.") == set()
+    assert numbers_in("It costs $1.25. Then 72%.") == {"125", "72"}  # not a date
+
+
 def test_unsupported_numbers_flags_invented_figures() -> None:
     source = "Eine Umfrage unter 306 Firmen: 37 Prozent nennen KI."
     assert unsupported_numbers("306 Firmen, 37 %", source) == set()
