@@ -1,0 +1,49 @@
+{% from "_macros.j2" import source_line %}
+---
+issue: {{ issue.key }}
+lang: {{ lang }}
+translationKey: {{ issue.key }}
+send_date: {{ issue.send_date }}
+period: {{ issue.period_start }} to {{ issue.period_end }}
+subject: {{ subject | tojson }}
+preheader: {{ preheader | tojson }}
+---
+
+# {{ name }} · {{ l.week }} {{ issue.week }}
+
+*{% if test %}{{ "Testausgabe" if lang == "de" else "Test issue" }} · {% endif %}{{ issue.send_date | date(lang) }} · {{ l.read_time }}*
+{% if take %}
+
+## {{ l.take }}
+
+{{ take }}
+{% endif %}
+{% for area in ("business", "tech") %}
+
+## {{ l[area] }}
+{% for item in issue[area] %}
+{% set t = item[lang] %}
+
+### {{ t.headline }}
+
+**{{ l.what }}:** {{ t.what }}
+
+**{{ l.meaning }}:** {{ t.meaning }}
+
+{{ source_line(item.sources, l, lang) }}
+{% endfor %}
+{% endfor %}
+{% if issue.number %}
+
+## {{ l.number }}: {{ issue.number["figure_" ~ lang] }}
+
+{{ issue.number["text_" ~ lang] }}
+
+{{ source_line(issue.number.sources, l, lang) }}
+{% endif %}
+
+---
+
+*{{ made }}*
+
+[{{ l.other_lang }}](#) · [{{ l.unsubscribe }}](#) · [{{ l.imprint }}]({{ links.imprint }})

@@ -1,0 +1,34 @@
+{{ name }} · {{ l.week }} {{ issue.week }}
+{{ issue.send_date | date(lang) }}
+{% if take %}
+
+{{ l.take | upper }}
+{{ take }}
+{% endif %}
+{% for area in ("business", "tech") %}
+
+{{ l[area] | upper }}
+{% for item in issue[area] %}
+{% set t = item[lang] %}
+
+{{ t.headline }}
+{{ l.what }}: {{ t.what }}
+{{ l.meaning }}: {{ t.meaning }}
+{% for s in item.sources %}
+- {{ s.name }}: {{ s.url }}
+{% endfor %}
+{% endfor %}
+{% endfor %}
+{% if issue.number %}
+
+{{ l.number | upper }}: {{ issue.number["figure_" ~ lang] }}
+{{ issue.number["text_" ~ lang] }}
+{% for s in issue.number.sources %}
+- {{ s.name }}: {{ s.url }}
+{% endfor %}
+{% endif %}
+
+--
+{{ made }}
+{{ l.imprint }}: {{ links.imprint }}
+{{ l.unsubscribe }}: {{ "{{ unsubscribe_url }}" }}

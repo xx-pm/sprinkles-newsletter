@@ -1,0 +1,73 @@
+"""Load settings and sources from the `config/` directory."""
+
+from __future__ import annotations
+
+import os
+from pathlib import Path
+from typing import Literal
+
+import yaml
+from pydantic import BaseModel
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+CONFIG_DIR = REPO_ROOT / "config"
+PROMPTS_DIR = REPO_ROOT / "prompts"
+TEMPLATES_DIR = REPO_ROOT / "templates"
+
+Lang = Literal["de", "en"]
+Access = Literal["full", "teaser", "hint"]
+
+
+class Source(BaseModel):
+    id: str
+    name: str
+    url: str
+    lang: Lang
+    area: Literal["business", "tech", "both"]
+    filter: bool
+    access: Access
+
+
+class Brand(BaseModel):
+    author: str
+    name: dict[Lang, str]
+    links: dict[str, str]
+
+
+class Settings(BaseModel):
+    model: str
+    structured_outputs: bool = True
+    window_days: int = 7
+    per_area: int = 3
+    candidates_per_area: int = 7
+    min_per_area: int = 2
+    scoring_batch_size: int = 60
+    max_article_chars: int = 12000
+    user_agent: str
+    brand: Brand
+    blocklist: list[str] = []
+    boilerplate_markers: list[str] = []
+
+    @property
+    def effective_model(self) -> str:
+        # Gateways may expose the model under another name.
+        return os.environ.get("NEWSLETTER_MODEL") or self.model
+
+
+def load_settings(path: Path | None = None) -> Settings:
+    data = yaml.safe_load((path or CONFIG_DIR / "settings.yaml").read_text(encoding="utf-8"))
+    return Settings.model_validate(data)
+
+
+def load_sources(path: Path | None = None) -> list[Source]:
+    data = yaml.safe_load((path or CONFIG_DIR / "sources.yaml").read_text(encoding="utf-8"))
+    sources = [Source.model_validate(s) for s in data["sources"]]
+    ids = [s.id for s in sources]
+    duplicates = {i for i in ids if ids.count(i) > 1}
+    if duplicates:
+        raise ValueError(f"Duplicate source ids: {sorted(duplicates)}")
+    return sources
+
+
+def load_prompt(name: str) -> str:
+    return (PROMPTS_DIR / f"{name}.md").read_text(encoding="utf-8")

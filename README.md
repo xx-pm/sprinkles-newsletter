@@ -1,0 +1,59 @@
+# Sprinkles newsletter
+
+A weekly, bilingual (German and English) AI newsletter for decision makers in German-speaking mid-sized companies and enterprises: half business and market, half technology and tools, every Friday. This repository holds the pipeline that collects the news, selects and writes the stories, checks every figure against its source, and renders the issue.
+
+The spec, the decisions, and the roadmap live in the owner's private `pm-os` repository under `projects/newsletter/SPEC.md`.
+
+## How it works
+
+| Stage | Command | When | What it does |
+| --- | --- | --- | --- |
+| Collect | `newsletter collect` | Daily, 05:15 UTC | Fetches every feed in [`config/sources.yaml`](config/sources.yaml), keeps AI items of the last seven days, and appends new ones to `data/items/YYYY-MM-DD.jsonl`. A broken feed is logged and skipped. |
+| Draft | `newsletter draft` | Thursday, 13:00 UTC | Scores all items of the week, groups them into stories, picks the best per area, fetches the article texts, writes each story in German and English, and checks it. Then picks a number of the week and writes subject lines. |
+| Render | part of `draft`, or `newsletter render <issue.json>` | | Writes Markdown, an HTML email, and plain text per language to `data/issues/<week>/`. |
+
+**Checks before a story gets in.** Every figure in the text must appear in the source texts (German and English number formats are matched). Then a second model pass compares all claims with the sources. A story that fails is dropped and the next candidate takes its place. If an area ends up with fewer than `min_per_area` stories, the issue is blocked, nothing is rendered, and the workflow fails so GitHub notifies the owner.
+
+**Where things are stored.** Code lives on `main`. Collected items and issues live on the separate branch `data`, which the workflows check out into `data/`. Each draft run also shows the German issue on the Actions run page and uploads the files as an artifact.
+
+Not built yet: review in Notion (M3), sending through the email service (M4), and the signup form on the website (M5).
+
+## Setup
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```sh
+uv sync
+cp .env.example .env              # then fill in the key
+git worktree add data data        # check out the data branch into ./data
+```
+
+## Commands
+
+```sh
+uv run newsletter collect                          # fetch feeds into ./data
+uv run --env-file .env newsletter draft --test     # draft this week's issue (costs API tokens)
+uv run newsletter render data/issues/2026-W49/issue.json --test
+uv run newsletter --now 2026-12-03T13:00 draft     # replay a past week
+uv run pytest
+uv run ruff check . && uv run ruff format --check .
+```
+
+## Configuration
+
+| File | Content |
+| --- | --- |
+| [`config/sources.yaml`](config/sources.yaml) | Feeds with language, area, keyword filter, and how far the article can be read (`full`, `teaser`, `hint`). |
+| [`config/settings.yaml`](config/settings.yaml) | Model, stories per area, thresholds, brand names, blocklist, boilerplate markers. |
+| [`prompts/`](prompts/) | Audience definition and the instructions for each model step: `score`, `select`, `write`, `number`, `check`, `subjects`. |
+| [`templates/`](templates/) | Markdown, HTML email, and plain-text templates. |
+
+## Secrets and variables (GitHub → Settings → Secrets and variables → Actions)
+
+| Name | Kind | Required | Purpose |
+| --- | --- | --- | --- |
+| `ANTHROPIC_API_KEY` | Secret | Yes | Key for the Anthropic API or the gateway. |
+| `ANTHROPIC_BASE_URL` | Secret | No | Base URL of an LLM gateway that speaks the Anthropic Messages format. Leave unset for the Anthropic API. |
+| `NEWSLETTER_MODEL` | Variable | No | Model name, if the gateway uses a different one than `claude-opus-5-5`. |
+
+If the gateway does not support structured outputs (`output_config.format`), set `structured_outputs: false` in `config/settings.yaml`. The pipeline then asks for JSON in the prompt and validates it.

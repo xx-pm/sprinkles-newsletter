@@ -1,0 +1,116 @@
+"""Command line: `newsletter collect | draft | render`."""
+
+from __future__ import annotations
+
+import argparse
+import logging
+import os
+import sys
+from datetime import UTC, datetime
+from pathlib import Path
+
+import httpx
+
+from newsletter.collect import collect
+from newsletter.config import load_settings, load_sources
+from newsletter.models import Issue
+from newsletter.render import render_issue
+
+log = logging.getLogger("newsletter")
+
+
+def parse_now(value: str | None) -> datetime:
+    if not value:
+        return datetime.now(UTC)
+    return datetime.fromisoformat(value).replace(tzinfo=UTC)
+
+
+def write_summary(markdown: str) -> None:
+    """Show the issue on the GitHub Actions run page."""
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with Path(path).open("a", encoding="utf-8") as handle:
+            handle.write(markdown + "\n")
+
+
+def cmd_collect(args: argparse.Namespace) -> int:
+    stats = collect(load_sources(), load_settings(), args.data_dir, parse_now(args.now))
+    failed = {k: v for k, v in stats.items() if isinstance(v, str)}
+    new = sum(v for v in stats.values() if isinstance(v, int))
+    print(f"collected {new} new items from {len(stats) - len(failed)} sources")
+    for source, error in failed.items():
+        print(f"  failed: {source}: {error}")
+    write_summary(f"Collected {new} new items. Failed sources: {', '.join(failed) or 'none'}.")
+    # Fail the job only if most sources are down; single broken feeds are normal.
+    return 1 if len(failed) > len(stats) / 2 else 0
+
+
+def cmd_draft(args: argparse.Namespace) -> int:
+    from newsletter.draft import Drafter, IssueBlocked
+    from newsletter.llm import LLM
+
+    settings = load_settings()
+    sources = load_sources()
+    now = parse_now(args.now)
+    with httpx.Client(
+        timeout=25, follow_redirects=True, headers={"User-Agent": settings.user_agent}
+    ) as http:
+        drafter = Drafter(settings, sources, LLM(settings), http)
+        try:
+            issue = drafter.run(args.data_dir, now)
+        except IssueBlocked as error:
+            print(f"issue blocked: {error}", file=sys.stderr)
+            print(drafter.report(), file=sys.stderr)
+            write_summary(f"**Issue blocked:** {error}\n\n```json\n{drafter.report()}\n```")
+            return 2
+    out = args.data_dir / "issues" / issue.key
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "issue.json").write_text(issue.model_dump_json(indent=2), encoding="utf-8")
+    (out / "report.json").write_text(drafter.report(), encoding="utf-8")
+    paths = render_issue(issue, settings, out, test=args.test)
+    print(f"issue {issue.key}: {len(issue.business)} business, {len(issue.tech)} tech")
+    for path in paths:
+        print(f"  {path}")
+    write_summary((out / f"{issue.key}.de.md").read_text(encoding="utf-8"))
+    write_summary(
+        f"\n<details><summary>Run report</summary>\n\n```json\n{drafter.report()}\n```\n</details>"
+    )
+    return 0
+
+
+def cmd_render(args: argparse.Namespace) -> int:
+    issue = Issue.model_validate_json(args.issue.read_text(encoding="utf-8"))
+    for path in render_issue(issue, load_settings(), args.issue.parent, test=args.test):
+        print(path)
+    return 0
+
+
+def drop_empty_env() -> None:
+    # GitHub Actions passes unset secrets as empty strings; the SDK would use them as is.
+    for name in ("ANTHROPIC_BASE_URL", "NEWSLETTER_MODEL"):
+        if os.environ.get(name) == "":
+            del os.environ[name]
+
+
+def main(argv: list[str] | None = None) -> int:
+    drop_empty_env()
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+    parser = argparse.ArgumentParser(prog="newsletter")
+    parser.add_argument("--data-dir", type=Path, default=Path("data"))
+    parser.add_argument("--now", help="ISO date or datetime to run as (UTC), for tests and replays")
+    sub = parser.add_subparsers(dest="command", required=True)
+    sub.add_parser("collect", help="fetch feeds and store new items").set_defaults(func=cmd_collect)
+    draft = sub.add_parser("draft", help="select, write, check, and render this week's issue")
+    draft.add_argument("--test", action="store_true", help="mark the issue as a test issue")
+    draft.set_defaults(func=cmd_draft)
+    render = sub.add_parser("render", help="render an existing issue.json again")
+    render.add_argument("issue", type=Path)
+    render.add_argument("--test", action="store_true")
+    render.set_defaults(func=cmd_render)
+    args = parser.parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

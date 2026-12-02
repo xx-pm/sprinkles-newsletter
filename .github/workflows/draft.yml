@@ -1,0 +1,56 @@
+name: Draft
+
+# Thursday: collect once more, then select, write, check, and render the issue.
+# The issue lands on the `data` branch, as a run artifact, and on the run page.
+# A blocked issue (too few verified stories) fails the job, so GitHub notifies the owner.
+on:
+  schedule:
+    - cron: "0 13 * * 4" # 13:00 UTC on Thursdays (14:00 CET)
+  workflow_dispatch:
+    inputs:
+      test:
+        description: Mark the issue as a test issue
+        type: boolean
+        default: true
+
+concurrency:
+  group: data-branch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run newsletter collect
+      - name: Draft the issue
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_BASE_URL: ${{ secrets.ANTHROPIC_BASE_URL }}
+          NEWSLETTER_MODEL: ${{ vars.NEWSLETTER_MODEL }}
+        run: uv run newsletter draft ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }}
+      - name: Commit items and issue
+        if: always()
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -q -m "data: draft $(date -u +%F)"
+          git push
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: issue
+          path: data/issues/
+          if-no-files-found: ignore

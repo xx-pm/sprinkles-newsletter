@@ -1,0 +1,36 @@
+name: Collect
+
+# Daily: fetch all feeds and append new items to the `data` branch.
+on:
+  schedule:
+    - cron: "15 5 * * *" # 05:15 UTC every day
+  workflow_dispatch:
+
+concurrency:
+  group: data-branch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - run: uv run newsletter collect
+      - name: Commit collected items
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -q -m "data: collect $(date -u +%F)"
+          git push

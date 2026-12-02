@@ -1,0 +1,3 @@
+{% macro source_line(sources, l, lang) -%}
+{{ l.sources if sources|length > 1 else l.source }}: {% for s in sources %}[{{ s.name }}]({{ s.url }}){{ l.lang_suffix if s.lang != lang else "" }}{{ ", " if not loop.last }}{% endfor %}
+{%- endmacro %}
