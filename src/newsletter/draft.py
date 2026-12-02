@@ -66,6 +66,11 @@ def next_friday(today: date) -> date:
     return today + timedelta(days=(4 - today.weekday()) % 7)
 
 
+def issue_key(send: date) -> str:
+    year, week, _ = send.isocalendar()
+    return f"{year}-W{week:02d}"
+
+
 def numbers_in(text: str) -> set[str]:
     """Digits of every number with at least two digits, separators removed.
 
@@ -292,7 +297,7 @@ class Drafter:
         week = send.isocalendar().week
         subjects = self.subjects(week, business, tech)
         return Issue(
-            key=f"{send.isocalendar().year}-W{week:02d}",
+            key=issue_key(send),
             week=week,
             send_date=send.isoformat(),
             period_start=(now - timedelta(days=self.settings.window_days)).date().isoformat(),

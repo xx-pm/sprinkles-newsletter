@@ -27,6 +27,7 @@ LABELS: dict[Lang, dict[str, str]] = {
         "week": "KW",
         "read_time": "3 Minuten Lesezeit",
         "other_lang": "Read in English",
+        "web": "Im Browser lesen",
         "unsubscribe": "Abmelden",
         "imprint": "Impressum",
         "made": "Gesammelt aus {sources} Quellen mit {items} KI-Meldungen der letzten sieben Tage, "
@@ -45,6 +46,7 @@ LABELS: dict[Lang, dict[str, str]] = {
         "week": "CW",
         "read_time": "3-minute read",
         "other_lang": "Auf Deutsch lesen",
+        "web": "View in browser",
         "unsubscribe": "Unsubscribe",
         "imprint": "Imprint",
         "made": "Collected from {sources} sources with {items} AI news items from the last seven days, "

@@ -78,6 +78,32 @@ def cmd_draft(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_send(args: argparse.Namespace) -> int:
+    from newsletter.draft import issue_key, next_friday
+    from newsletter.send import Brevo, SendError, send_issue
+
+    api_key = os.environ.get("ESP_API_KEY")
+    if not api_key:
+        print("send skipped: ESP_API_KEY is not set")
+        write_summary("Sending skipped: `ESP_API_KEY` is not set.")
+        return 0
+    settings = load_settings()
+    key = args.issue or issue_key(next_friday(parse_now(args.now).date()))
+    issue_dir = args.data_dir / "issues" / key
+    issue = Issue.model_validate_json((issue_dir / "issue.json").read_text(encoding="utf-8"))
+    with httpx.Client(timeout=60) as http:
+        try:
+            lines = send_issue(issue, settings, issue_dir, Brevo(api_key, http), test=args.test)
+        except SendError as error:
+            print(f"send failed: {error}", file=sys.stderr)
+            write_summary(f"**Sending failed:** {error}")
+            return 1
+    for line in lines:
+        print(line)
+    write_summary("**Brevo**\n\n" + "\n".join(f"- {line}" for line in lines))
+    return 0
+
+
 def cmd_render(args: argparse.Namespace) -> int:
     issue = Issue.model_validate_json(args.issue.read_text(encoding="utf-8"))
     for path in render_issue(issue, load_settings(), args.issue.parent, test=args.test):
@@ -87,7 +113,12 @@ def cmd_render(args: argparse.Namespace) -> int:
 
 def drop_empty_env() -> None:
     # GitHub Actions passes unset secrets as empty strings; the SDK would use them as is.
-    for name in ("ANTHROPIC_BASE_URL", "NEWSLETTER_MODEL_FAST", "NEWSLETTER_MODEL_STRONG"):
+    for name in (
+        "ANTHROPIC_BASE_URL",
+        "NEWSLETTER_MODEL_FAST",
+        "NEWSLETTER_MODEL_STRONG",
+        "ESP_API_KEY",
+    ):
         if os.environ.get(name) == "":
             del os.environ[name]
 
@@ -105,6 +136,10 @@ def main(argv: list[str] | None = None) -> int:
     draft = sub.add_parser("draft", help="select, write, check, and render this week's issue")
     draft.add_argument("--test", action="store_true", help="mark the issue as a test issue")
     draft.set_defaults(func=cmd_draft)
+    send = sub.add_parser("send", help="create this week's campaigns in Brevo")
+    send.add_argument("--issue", help="issue key such as 2026-W49 (default: this week)")
+    send.add_argument("--test", action="store_true", help="send only the review copies")
+    send.set_defaults(func=cmd_send)
     render = sub.add_parser("render", help="render an existing issue.json again")
     render.add_argument("issue", type=Path)
     render.add_argument("--test", action="store_true")

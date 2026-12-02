@@ -35,6 +35,17 @@ class Brand(BaseModel):
     links: dict[str, str]
 
 
+class Email(BaseModel):
+    """Delivery through Brevo. IDs and addresses are not secret; the API key is (ESP_API_KEY)."""
+
+    lists: dict[Literal["de", "en", "test"], int]
+    sender_email: str
+    sender_name: str
+    reply_to: str
+    review: Literal["required", "veto"] = "required"
+    send_time: str = "08:00"  # Friday, Europe/Berlin
+
+
 class Settings(BaseModel):
     models: dict[ModelRole, str]
     steps: dict[str, ModelRole] = {}
@@ -47,6 +58,7 @@ class Settings(BaseModel):
     max_article_chars: int = 12000
     user_agent: str
     brand: Brand
+    email: Email
     blocklist: list[str] = []
     boilerplate_markers: list[str] = []
 

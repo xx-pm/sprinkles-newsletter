@@ -40,6 +40,10 @@ jobs:
           NEWSLETTER_MODEL_FAST: ${{ vars.NEWSLETTER_MODEL_FAST }}
           NEWSLETTER_MODEL_STRONG: ${{ vars.NEWSLETTER_MODEL_STRONG }}
         run: uv run newsletter draft ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }}
+      - name: Hand the issue to Brevo
+        env:
+          ESP_API_KEY: ${{ secrets.ESP_API_KEY }}
+        run: uv run newsletter send ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }}
       - name: Commit items and issue
         if: always()
         working-directory: data

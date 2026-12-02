@@ -28,6 +28,20 @@ brand:
   links:
     imprint: https://pm-michalik.de/imprint
 
+# Delivery through Brevo (D2). Only the API key is secret: GitHub secret ESP_API_KEY.
+email:
+  lists:                        # Brevo list ids
+    de: 5
+    en: 6
+    test: 4                     # the owner's own addresses; gets a review copy of every issue
+  sender_email: hello@pm-michalik.de
+  sender_name: Sprinkles Newsletter
+  reply_to: hello@pm-michalik.de
+  # required: the issue waits as a draft campaign in Brevo until the owner schedules it there.
+  # veto: the issue is scheduled for Friday and goes out unless the owner stops it in Brevo (D4).
+  review: required
+  send_time: "08:00"            # Friday, Europe/Berlin
+
 # Topics or companies to leave out. Matched case-insensitively against titles and texts.
 blocklist: []
 
