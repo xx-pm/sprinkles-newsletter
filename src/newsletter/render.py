@@ -18,7 +18,7 @@ LABELS: dict[Lang, dict[str, str]] = {
     "de": {
         "take": "Mein Take",
         "monday": "Wochenstart",
-        "friday": "Wochen-tl;dr",
+        "friday": "Wochenrückblick",
         "top": "🔭 Top-Thema",
         "market": "🏢 Markt & Unternehmen",
         "sovereign": "☁️ Souveräne Cloud & KI",
@@ -48,7 +48,7 @@ LABELS: dict[Lang, dict[str, str]] = {
     "en": {
         "take": "My take",
         "monday": "Week start",
-        "friday": "Week’s tl;dr",  # noqa: RUF001 - typographic apostrophe on purpose
+        "friday": "Week in review",
         "top": "🔭 Top story",
         "market": "🏢 Market and companies",
         "sovereign": "☁️ Sovereign cloud and AI",

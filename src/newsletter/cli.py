@@ -118,7 +118,7 @@ def cmd_publish(args: argparse.Namespace) -> int:
 
     issue_file = args.data_dir / "issues" / args.issue / "issue.json"
     issue = Issue.model_validate_json(issue_file.read_text(encoding="utf-8"))
-    print(publish_issue(issue, args.to))
+    print(publish_issue(issue, args.to, sent_on=args.date))
     return 0
 
 
@@ -173,6 +173,7 @@ def main(argv: list[str] | None = None) -> int:
         required=True,
         help="the website's issue folder, for example ../os/sites/personal/newsletter",
     )
+    publish.add_argument("--date", help="the day the issue went out, if not its planned send day")
     publish.set_defaults(func=cmd_publish)
     args = parser.parse_args(argv)
     return args.func(args)

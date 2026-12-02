@@ -24,6 +24,11 @@ def test_publish_drops_pipeline_fields(tmp_path: Path) -> None:
     assert "🤖" in path.read_text(encoding="utf-8")
 
 
+def test_publish_takes_the_actual_send_day(tmp_path: Path) -> None:
+    path = publish_issue(make_issue(), tmp_path, sent_on="2026-12-02")
+    assert json.loads(path.read_text(encoding="utf-8"))["send_date"] == "2026-12-02"
+
+
 def test_publish_command(tmp_path: Path) -> None:
     issue_dir = tmp_path / "data" / "issues" / "2026-W49-fri"
     issue_dir.mkdir(parents=True)
