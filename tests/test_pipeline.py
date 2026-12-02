@@ -96,7 +96,7 @@ class FakeLLM:
 class FakeSubjectsLLM(FakeLLM):
     def structured(self, step, system, prompt, schema, effort="medium", max_tokens=16000):
         if schema is Subjects:
-            return Subjects(subject_de="KI-tl;dr · KW 49: Test", subject_en="AI tl;dr · CW 49: Test",
+            return Subjects(subject_de="Sprinkles ✨ · KW 49: Test", subject_en="Sprinkles ✨ · CW 49: Test",
                             preheader_de="Außerdem: Test", preheader_en="Also: Test")  # fmt: skip
         return super().structured(step, system, prompt, schema, effort, max_tokens)
 
