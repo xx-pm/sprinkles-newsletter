@@ -30,6 +30,7 @@ permissions:
 jobs:
   draft:
     runs-on: ubuntu-latest
+    environment: NEWSLETTER # holds ANTHROPIC_API_KEY and ESP_API_KEY
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
