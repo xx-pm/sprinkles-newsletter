@@ -35,7 +35,7 @@ log = logging.getLogger(__name__)
 API = "https://api.brevo.com/v3"
 BERLIN = ZoneInfo("Europe/Berlin")
 UNSUBSCRIBE = "{{ unsubscribe }}"
-PLANNED = ("queued", "inProcess")
+PLANNED = ("queued", "in_process", "inProcess")
 
 
 class SendError(RuntimeError):
