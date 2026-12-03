@@ -23,6 +23,10 @@ on:
         description: Keep the drafted issue and only hand it to Brevo again
         type: boolean
         default: false
+      list_only:
+        description: Only list the campaigns in Brevo (read only)
+        type: boolean
+        default: false
       send_at:
         description: Schedule the subscriber campaigns, Berlin time (2026-12-04T07:15)
         type: string
@@ -49,9 +53,9 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --locked
       - run: uv run newsletter collect
-        if: ${{ !inputs.send_only }}
+        if: ${{ !inputs.send_only && !inputs.list_only }}
       - name: Draft the issue
-        if: ${{ !inputs.send_only }}
+        if: ${{ !inputs.send_only && !inputs.list_only }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_BASE_URL: ${{ secrets.ANTHROPIC_BASE_URL }}
@@ -59,6 +63,7 @@ jobs:
           NEWSLETTER_MODEL_STRONG: ${{ vars.NEWSLETTER_MODEL_STRONG }}
         run: uv run newsletter draft ${{ (github.event_name == 'schedule' || inputs.test == false) && ' ' || '--test' }} ${{ inputs.edition && format('--edition {0}', inputs.edition) || '' }}
       - name: Hand the issue to Brevo
+        if: ${{ !inputs.list_only }}
         env:
           ESP_API_KEY: ${{ secrets.ESP_API_KEY }}
           SEND_AT: ${{ inputs.send_at }}
