@@ -3,26 +3,26 @@
   "edition": "friday",
   "week": 49,
   "send_date": "2026-12-04",
-  "period_start": "2026-11-25",
-  "period_end": "2026-12-02",
-  "subject_de": "KW 49: SAP plant Stellenabbau 📉, OpenAI sucht Geldgeber 💰, AWS holt Claude 🖥️",
-  "subject_en": "CW 49: SAP weighs job cuts 📉, OpenAI funding struggles 💰, AWS on-prem Claude 🖥️",
-  "preheader_de": "SAP erwägt laut Bloomberg, weitere 10.000 Stellen zu streichen – rund neun Prozent der Belegschaft.",
-  "preheader_en": "SAP is considering cutting another 10,000 jobs, according to Bloomberg—about nine percent of its workforce.",
+  "period_start": "2026-11-26",
+  "period_end": "2026-12-03",
+  "subject_de": "KW 49: SAP erwägt Stellenabbau 📉, AWS Claude on-premises 🏢, BSI quantensichere Kryptografie 🔐",
+  "subject_en": "CW 49: SAP weighs job cuts 📉, AWS Claude on-premises 🏢, BSI quantum-safe encryption 🔐",
+  "preheader_de": "Laut Bloomberg erwägt SAP, weitere 10.000 Stellen zu streichen – rund 9 % der Belegschaft.",
+  "preheader_en": "According to Bloomberg, SAP is considering cutting another 10,000 jobs—about 9% of its workforce.",
   "take_de": "",
   "take_en": "",
   "stories": [
     {
       "section": "market",
       "de": {
-        "headline": "SAP erwägt laut Bloomberg Abbau von weiteren 10.000 Stellen",
-        "what": "SAP erwägt laut Bloomberg, weitere 10.000 Stellen zu streichen – rund neun Prozent der Belegschaft. Betroffen wären unter anderem die Produktorganisation und die Entwicklung. Anders als beim Umbau 2024 geht es laut Analysten diesmal vor allem um Kosten: KI soll Personal dauerhaft ersetzen. SAP kommentiert den Bericht nicht direkt und sagt, über weitere Maßnahmen sei noch nicht entschieden.",
+        "headline": "SAP erwägt Abbau von weiteren 10.000 Stellen",
+        "what": "Laut Bloomberg erwägt SAP, weitere 10.000 Stellen zu streichen – rund 9 % der Belegschaft. Betroffen wären unter anderem die Produktorganisation und die technische Entwicklung. Anders als beim Umbau 2024 geht es laut Analysten diesmal um Kosten: KI soll Personal dauerhaft ersetzen. SAP kommentiert den Bericht nicht direkt und sagt, über weitere Maßnahmen sei noch nicht entschieden.",
         "meaning": "Frag SAP vor jeder Vertragsverlängerung für 2027 schriftlich, welche zugesagten Leistungen von betroffenen Teams abhängen – und mit welchen Kennzahlen SAP das Serviceniveau belegt."
       },
       "en": {
-        "headline": "SAP weighs cutting another 10,000 jobs, Bloomberg reports",
-        "what": "SAP is considering cutting another 10,000 jobs, according to Bloomberg—about nine percent of its workforce. Product organization and engineering would be among the affected areas. Unlike the 2024 restructuring, analysts say this round is about cost: AI is meant to permanently replace staff. SAP didn’t comment directly and says no decisions on further measures have been made.",
-        "meaning": "Before any 2027 contract renewal, ask SAP in writing which committed services depend on affected teams—and which metrics will show that service levels hold."
+        "headline": "SAP reportedly weighs cutting another 10,000 jobs",
+        "what": "According to Bloomberg, SAP is considering cutting another 10,000 jobs—about 9% of its workforce. Product organization and engineering would be among the areas hit. Analysts say this round, unlike the 2024 restructuring, is about cost: AI replacing staff for good. SAP won't comment directly on the report and says no decisions on further measures have been made.",
+        "meaning": "Before any 2027 renewal, ask SAP in writing which contracted services depend on affected teams—and which metrics will prove that service levels hold."
       },
       "sources": [
         {
@@ -37,41 +37,36 @@
     {
       "section": "market",
       "de": {
-        "headline": "OpenAI senkt Finanzierungsziel und findet trotzdem zu wenig Geldgeber",
-        "what": "Laut Financial Times kommt OpenAI mit seiner laufenden Finanzierungsrunde nicht voran. Statt 30 Mrd. US-Dollar bei mindestens 1,4 Bio. US-Dollar Bewertung sucht das Unternehmen nur noch bis zu 20 Mrd. bei 1,25 Bio. – und hat die Frist verlängert. Investoren kritisieren hochgerechnete Umsatzzahlen und vergleichen mit Anthropic, das nach dem Börsengang 1,4 Bio. US-Dollar wert ist. OpenAIs operativer Verlust im dritten Quartal lag laut FT über allen operativen Verlusten Anthropics seit der Gründung.",
-        "meaning": "Wenn deine KI-Anwendungen stark an OpenAI hängen, prüf jetzt, wie schnell du auf andere Modelle wechseln kannst, und achte bei Vertragsverlängerungen auf Preis- und Laufzeitklauseln."
+        "headline": "Wildberger hält über 5 % Wachstum durch KI für realistisch",
+        "what": "Bundesdigitalminister Karsten Wildberger (CDU) hält durch KI Wachstumsraten „jenseits der vier oder fünf Prozent“ für „total realistisch“. Das sagte er der Deutschen Presse-Agentur. Die Bedingung: Unternehmen und Staat setzen KI deutlich schneller in der Wertschöpfung ein – „da sind wir zu langsam“. Souveränität heißt für ihn keine Abschottung von den USA, sondern sichere Architekturen mit eigener Datenhoheit. Zugleich warnt er vor schnelleren KI-gestützten Cyberangriffen.",
+        "meaning": "Wenn der Vorstand nach Wildbergers Zahlen fragt, zeig konkrete KI-Einsätze in der Wertschöpfung – und prüf, ob bekannte Sicherheitslücken in deinen vernetzten Systemen geschlossen sind."
       },
       "en": {
-        "headline": "OpenAI cuts funding target and still struggles to find investors",
-        "what": "OpenAI is struggling to close its current funding round, the Financial Times reports. It has cut its goal from $30B at a valuation of at least $1.4T to up to $20B at $1.25T—and extended the deadline. Investors question its projected revenue figures and compare it with Anthropic, now worth $1.4T after its IPO. Per the FT, OpenAI's third-quarter operating loss alone exceeded all of Anthropic's operating losses since its founding.",
-        "meaning": "If your AI applications depend heavily on OpenAI, check how quickly you could switch to other models, and watch pricing and term clauses when you renew contracts."
+        "headline": "German digital minister sees AI growth above 5% as realistic",
+        "what": "Germany’s digital minister Karsten Wildberger (CDU) calls AI-driven growth rates “beyond four or five percent” “totally realistic.” He told the German Press Agency that this only works if Germany uses AI much faster in value creation—“we’re too slow.” For him, digital sovereignty doesn’t mean cutting off the US but building secure architectures with your own data control. He also warns that AI is making cyberattacks faster and broader.",
+        "meaning": "When your board brings up the minister’s growth figures, answer with concrete AI use cases in your core processes—and check that known vulnerabilities in your connected systems are actually closed."
       },
       "sources": [
         {
-          "name": "heise",
-          "url": "https://www.heise.de/news/OpenAI-hat-angeblich-Muehe-frisches-Kapital-einzuwerben-11543942.html",
-          "lang": "de"
-        },
-        {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/ki/chatgpt-investoren-zoegern-wohl-openai-mit-mehr-kapital-zu-versorgen/100274012.html",
+          "name": "CIO",
+          "url": "https://www.cio.de/article/4255662/ki-wachstum-ueber-5-prozent-wildberger-ruettelt-deutschland-wach.html",
           "lang": "de"
         }
       ],
-      "minutes": 2,
+      "minutes": 3,
       "paywall": false
     },
     {
       "section": "sovereign",
       "de": {
-        "headline": "AWS bringt Claude von Anthropic ins eigene Rechenzentrum",
-        "what": "AWS und Anthropic haben auf der re:Invent angekündigt: Unternehmen können Claude erstmals im eigenen Rechenzentrum betreiben. Das läuft über AWS AI Factories, eine von AWS verwaltete Private Cloud mit Trainium-Chips oder Nvidia-GPUs. Der Kunde stellt Strom und Fläche, AWS betreibt den Rest. Laut AWS schottet die neue Hardware Nitro v7 die Workloads ab – weder AWS noch Anthropic sehen Prompts, Ausgaben oder hochgeladene Dateien.",
-        "meaning": "Wenn du Claude bisher wegen Datenhaltung oder Regulierung ausgeschlossen hast, lohnt ein neuer Vergleich mit Open-Weight-Modellen auf eigener Hardware – kläre dabei mit Recht und Security, ob ein von AWS verwalteter Betrieb deine Anforderungen an Souveränität erfüllt."
+        "headline": "AWS bringt Claude erstmals ins eigene Rechenzentrum",
+        "what": "AWS und Anthropic haben auf der re:Invent angekündigt: Unternehmen können Claude erstmals in ihrem eigenen Rechenzentrum betreiben. Das läuft über AWS AI Factories und Bedrock – Kunden stellen Strom und Fläche, AWS liefert und betreibt den Rest. Laut TechCrunch isoliert neue Nitro-v7-Hardware die Workloads, sodass weder AWS noch Anthropic Prompts, Ausgaben oder Uploads einsehen können. Neu ist auch Claude Managed Agents für Bedrock, um Agenten in der eigenen AWS-Infrastruktur zu betreiben.",
+        "meaning": "Wenn du sensible Daten bisher von Claude ferngehalten hast, prüfe AI Factories als Option – und kläre, wie abhängig du von AWS bleibst, wenn AWS die Systeme in deinem Rechenzentrum betreibt."
       },
       "en": {
-        "headline": "AWS brings Anthropic's Claude into customer data centers",
-        "what": "AWS and Anthropic announced at re:Invent that enterprises can run Claude in their own data centers for the first time. It runs on AWS AI Factories, a managed private cloud with Trainium chips or Nvidia GPUs. Customers provide power and space; AWS runs the rest. AWS says new Nitro v7 hardware isolates workloads so neither AWS nor Anthropic can access prompts, outputs, or file uploads.",
-        "meaning": "If data residency or regulation kept Claude off your list, compare it again with open-weight models on your own hardware—and have legal and security check whether AWS-managed operations meet your sovereignty requirements."
+        "headline": "AWS brings Anthropic’s Claude on-premises for the first time",
+        "what": "AWS and Anthropic announced at re:Invent that enterprises can run Claude in their own data centers for the first time. It comes through AWS AI Factories and Bedrock—customers provide power and space, AWS supplies and manages the rest. According to TechCrunch, new Nitro v7 hardware isolates workloads so neither AWS nor Anthropic can access prompts, outputs, or file uploads. A new service, Claude Managed Agents for Amazon Bedrock, lets companies run agents within their own AWS infrastructure.",
+        "meaning": "If you've kept sensitive data away from Claude so far, put AI Factories on your shortlist—but check how dependent on AWS you stay when it manages the systems inside your own data center."
       },
       "sources": [
         {
@@ -84,71 +79,37 @@
       "paywall": false
     },
     {
-      "section": "sovereign",
-      "de": {
-        "headline": "Kearney: Europa fehlt beim Cloud-Ausbau Koordination, nicht Geld",
-        "what": "Die Strategieberatung Kearney rät Europa zu einer Arbeitsteilung beim Ausbau von Rechenzentren: KI-Inferenz und souveräne Cloud nach Deutschland, KI-Training zum günstigen Grünstrom im Norden und Süden. AWS, Microsoft Azure und Google halten 70 % des europäischen Cloud-Markts. Der Anteil europäischer Anbieter fiel von 29 % (2017) auf 15 % (2022) und stagniert seitdem. Lokale Töchter und EU-Regionen der US-Hyperscaler ändern laut Kearney wenig – der Cloud Act öffne Zugriff auf Daten, egal wo Schlüssel und Betreiber sitzen.",
-        "meaning": "Sortiere deine Workloads: Was latenzkritisch oder regulatorisch in Deutschland laufen muss, braucht eine echte Souveränitätsprüfung – eine EU-Region eines US-Anbieters beantwortet die Cloud-Act-Frage allein nicht."
-      },
-      "en": {
-        "headline": "Kearney: Europe's cloud gap is coordination, not money",
-        "what": "Consultancy Kearney says Europe should split data center work by region: AI inference and sovereign cloud in Germany, AI training near cheap green power in the Nordics and the south. AWS, Microsoft Azure and Google hold 70% of Europe's cloud market. European providers fell from 29% share in 2017 to 15% in 2022 and have stalled since. Kearney says local subsidiaries and EU regions of US hyperscalers change little—the CLOUD Act opens access to data wherever keys and operators sit.",
-        "meaning": "Sort your workloads: anything that must run in Germany for latency or compliance needs a real sovereignty check, because a US provider's EU region alone doesn't settle the CLOUD Act question."
-      },
-      "sources": [
-        {
-          "name": "CloudComputing-Insider",
-          "url": "https://www.cloudcomputing-insider.de/europa-braucht-arbeitsteilung-bei-datacenter-ausbau-a-a5fc8c79337163623867cb10f47704ca",
-          "lang": "de"
-        }
-      ],
-      "minutes": 7,
-      "paywall": false
-    },
-    {
       "section": "regulation",
       "de": {
-        "headline": "Kanada meldet mutmaßlich KI-gestützte Angriffe auf Regierungsnetze",
-        "what": "Kanadas Regierung hat in den vergangenen Wochen unbefugte Aktivitäten in ihren Netzwerken festgestellt. Laut dem Büro des IT-Beauftragten setzen die Angreifer offenbar KI-gestützte Tools ein. Getroffen wurde etwa das Exportkontroll-Portal NEXCOL, das seit dem 28. November wieder läuft. Das Canadian Centre for Cyber Security warnt: Solche Tools verknüpfen mehrere Angriffsphasen, automatisieren sie und finden Schwachstellen schneller.",
-        "meaning": "Prüf, wie schnell dein Team Schwachstellen in öffentlich erreichbaren Systemen patcht – automatisierte Angreifer verkürzen das Zeitfenster, und Kanada meldet ähnliche Vorfälle weltweit."
+        "headline": "BSI rät zu zügigem Umstieg auf quantensichere Kryptografie",
+        "what": "Das BSI empfiehlt Unternehmen und Behörden, schnell auf quantensichere Kryptografie umzusteigen. Anlass sind die mathematischen Fähigkeiten neuer KI-Modelle und Warnungen der US-Behörden NSA, CISA und ONCD. Eine unmittelbare, großflächige Gefahr für heutige Verfahren sieht das BSI nicht – ausschließen lässt sie sich aber nicht. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle unterstützen die US-Leitlinie öffentlich.",
+        "meaning": "Starte jetzt die drei Schritte des BSI: kryptografische Abhängigkeiten inventarisieren, Risiken bewerten und Anwendungen mit hohem Risiko zuerst umstellen – und frag deine Anbieter nach ihrem Zeitplan für Post-Quanten-Verfahren."
       },
       "en": {
-        "headline": "Canada reports suspected AI-assisted attacks on government networks",
-        "what": "Canada's government says it detected unauthorized activity in its networks over recent weeks. The office of its chief information officer attributes it to attackers apparently using AI-assisted tools. One target was NEXCOL, the export control portal, which has been back online since November 28. The Canadian Centre for Cyber Security says these tools chain and automate attack phases and find vulnerabilities faster.",
-        "meaning": "Check how fast your team patches internet-facing systems—automated attackers shrink that window, and Canada says similar incidents are hitting organizations worldwide."
+        "headline": "BSI urges a fast move to quantum-safe encryption, citing AI",
+        "what": "Germany’s BSI is urging companies and agencies to switch to quantum-safe cryptography quickly. It points to the math skills of new AI models and to warnings from US agencies NSA, CISA, and ONCD. The BSI sees no immediate, widespread threat to today’s standard encryption—but says it can’t rule one out. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle publicly back the US guidance.",
+        "meaning": "Start the BSI’s three steps now—inventory your cryptographic dependencies, assess the risk, and migrate high-risk use cases first—and ask your vendors for their post-quantum timelines."
       },
       "sources": [
         {
-          "name": "heise",
-          "url": "https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html",
+          "name": "BSI",
+          "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/261203_Umstieg_quantensichere_Kryptografie.html",
           "lang": "de"
         },
         {
-          "name": "CIO",
-          "url": "https://www.cio.de/article/4255042/ki-cyberangriffe-hacker-infiltrieren-kanadas-regierungsnetze.html",
-          "lang": "de"
-        }
-      ],
-      "minutes": 1,
-      "paywall": false
-    },
-    {
-      "section": "regulation",
-      "de": {
-        "headline": "Incident Response am Limit: Sicherheitsfirmen weisen Opfer ab",
-        "what": "Erste Cybersicherheitsfirmen müssen angegriffene Unternehmen abweisen, berichtet Reuters nach einer nicht repräsentativen Umfrage unter 16 Anbietern. Die israelische Firma Sygnia lehnte allein am 29. Oktober so viele Anfragen ab wie zuvor von Januar bis Juni. Kroll zählt 72 % mehr Fälle als im Vorjahr, Rapid7 41 %, GuidePoint fünfmal so viele Anrufe von Bestandskunden. Als Treiber gelten frei verfügbare agentische KI-Werkzeuge, mit denen Angreifer schneller mehr Angriffe durchziehen.",
-        "meaning": "Prüf deinen Incident-Response-Vertrag: Garantiert dein Dienstleister Reaktionszeiten und Kapazität, auch wenn viele Kunden gleichzeitig anrufen – und gibt es einen Plan B?"
-      },
-      "en": {
-        "headline": "Incident response firms turn away attack victims, Reuters reports",
-        "what": "Some cybersecurity firms are turning away hacked companies because successful attacks have surged, according to a non-representative Reuters survey of 16 firms. Israel’s Sygnia turned down as many requests on October 29 alone as it had from January to June. Kroll saw cases rise 72% year over year, Rapid7 41%, and GuidePoint got five times as many calls from existing clients. Freely available agentic AI tools are seen as the driver—they help attackers run more attacks, faster.",
-        "meaning": "Check your incident response retainer—does your provider guarantee response times and capacity when many clients call at once, and do you have a fallback?"
-      },
-      "sources": [
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems",
+          "lang": "en"
+        },
         {
-          "name": "heise",
-          "url": "https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html",
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/nsa-cisa-und-oncd-warnen-vor-ki-risiken-fuer-aktuelle-verschluesselungssysteme",
           "lang": "de"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+          "lang": "en"
         }
       ],
       "minutes": 2,
@@ -157,61 +118,51 @@
     {
       "section": "tech",
       "de": {
-        "headline": "Anthropic verschiebt Training des nächsten Modells um sechs Wochen",
-        "what": "Anthropic verschiebt den Start des Pre-Trainings für sein nächstes Modell um mindestens sechs Wochen, von November auf Januar. CEO Dario Amodei kündigt das im Papier „We Must Pace the Frontier, Part 2“ an. Die Zeit soll in den Schutz der Modellgewichte und in besseres Alignment fließen. Laut Amodei hat Anthropic mit KI-gestützter Suche zudem über 18.000 Sicherheitsprobleme in eigenen Systemen gefunden und behoben.",
-        "meaning": "Plane Claude-basierte Projekte mit den heutigen Modellen, statt auf ein neues zu warten – und frag dein Security-Team, ob ihr KI-gestützte Schwachstellensuche schon einsetzt."
+        "headline": "AWS veröffentlicht Ergo: offenes Modell für Coding und Agenten",
+        "what": "AWS hat auf der re:Invent 2026 Ergo vorgestellt, ein eigenes Sprachmodell mit offenen Gewichten für Softwareentwicklung und Agentenaufgaben. Auf Bedrock kostet es 1 US-Dollar je Million Eingabe-Token und 3 US-Dollar je Million Ausgabe-Token, die Gewichte liegen auf Hugging Face. AWS begründet den Schritt so: Die meisten brauchbaren offenen Modelle kämen aus China, und Kunden sorgten sich um Verfügbarkeit und Sicherheit. Im Index von Artificial Analysis liegt Ergo mit 38 Punkten klar hinter Claude Opus 5.5 mit 59.",
+        "meaning": "Aus der Region Frankfurt läuft Ergo nur über das globale Inferenzprofil, die Daten bleiben also nicht in der EU – prüfe vor einem Einsatz mit personenbezogenen Daten, ob Self-Hosting mit 626 GByte Gewichten oder ein anderes Modell besser passt."
       },
       "en": {
-        "headline": "Anthropic delays pre-training of its next model by six weeks",
-        "what": "Anthropic is pushing back pre-training of its next model by at least six weeks, from November to January. CEO Dario Amodei announced it in a paper titled “We Must Pace the Frontier, Part 2.” The time goes into securing model weights and improving alignment. Amodei also says AI-assisted scanning found and fixed more than 18,000 security issues in Anthropic’s own systems.",
-        "meaning": "Build Claude-based projects on today’s models instead of waiting for the next one—and ask your security team whether you already use AI-assisted vulnerability scanning."
+        "headline": "AWS releases Ergo, an open-weight model for coding and agents",
+        "what": "AWS unveiled Ergo at re:Invent 2026, its own open-weight model built for software development and multi-step agent tasks. On Bedrock it costs $1 per million input tokens and $3 per million output tokens, and the weights are on Hugging Face. AWS says most usable open-weight models come from China, which worries customers about availability and security. Artificial Analysis scores Ergo at 38 points, well behind Claude Opus 5.5 at 59.",
+        "meaning": "From the Frankfurt region, Ergo only runs through the global inference profile, so processing can't be kept in the EU—check whether self-hosting the 626 GB weights or a different model fits better before using it with personal data."
       },
       "sources": [
         {
-          "name": "heise",
-          "url": "https://www.heise.de/news/KI-Sicherheit-Anthropic-verzoegert-naechstes-Pre-Training-11544939.html",
+          "name": "iX",
+          "url": "https://www.heise.de/news/Amazon-Ergo-AWS-veroeffentlicht-KI-Modell-mit-offenen-Gewichten-fuer-Agenten-11546849.html",
           "lang": "de"
         },
         {
-          "name": "Handelsblatt",
-          "url": "https://www.handelsblatt.com/technik/ki-anthropic-verschiebt-neues-ki-modell-wegen-sicherheitsbedenken/100273842.html",
+          "name": "heise",
+          "url": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html",
           "lang": "de"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028",
+          "lang": "en"
         }
       ],
-      "minutes": 3,
+      "minutes": 4,
       "paywall": false
     },
     {
       "section": "tech",
       "de": {
-        "headline": "Amazon veröffentlicht Ergo, sein erstes Open-Weights-Modell",
-        "what": "Amazon hat Ergo vorgestellt, sein erstes selbst entwickeltes Open-Weights-Modell für Coding und lang laufende Agent-Aufgaben. Es hat 1,1 Billionen Parameter und 1 Mio. Token Kontext. Die Gewichte laufen über SGLang oder vLLM auf eigener Infrastruktur, auf Bedrock kostet Ergo 1 bzw. 3 US-Dollar pro Million Ein- und Ausgabe-Token. Amazon wirbt damit, Prompts und Daten vor proprietären Modellanbietern zu schützen – laut The Decoder liegen aktuelle geschlossene Spitzenmodelle in Amazons internen Praxistests aber deutlich vorn.",
-        "meaning": "Wenn Prompts für Coding-Agents im Haus bleiben sollen, teste Ergo im Eigenbetrieb – und prüfe den Aufwand, denn das Modell ist auf Amazons eigene Chips optimiert."
+        "headline": "OpenAI startet persönliche KI-Agenten „dots“ in der DACH-Region",
+        "what": "OpenAI führt seine persönlichen KI-Agenten „dots“ in Deutschland, Österreich und der Schweiz ein. Zugang erhalten schrittweise volljährige Abonnenten von ChatGPT Plus und Pro. Laut heise sollen die Agenten proaktiv handeln und sich mit E-Mail-Konten wie Gmail und Outlook sowie mehr als 10.000 Plugins verbinden lassen. Auch bei deaktivierter Erinnerungsfunktion lernt ein dot weiter aus Unterhaltungen – ob sich einzelne Erinnerungen gezielt löschen lassen, bleibt unklar.",
+        "meaning": "Prüfe, ob Mitarbeitende ihre dienstlichen Outlook-Konten an private KI-Agenten anbinden können, und regle das in deinen Richtlinien und Freigabe-Einstellungen, bevor es jemand ungefragt tut."
       },
       "en": {
-        "headline": "Amazon releases Ergo, its first open-weight model for agents",
-        "what": "Amazon has released Ergo, its first in-house open-weight model, built for coding and long-running agent tasks. It has 1.1 trillion parameters and a 1-million-token context window. You can run the weights on your own infrastructure via SGLang or vLLM, or use Bedrock at $1 per million input and $3 per million output tokens. Amazon pitches it as a way to keep prompts and data away from proprietary model makers—though per The Decoder, current closed top models still lead clearly in Amazon’s internal real-world tests.",
-        "meaning": "If coding-agent prompts need to stay in-house, pilot Ergo on your own hardware—and check the effort first, since the model is optimized for Amazon’s own chips."
+        "headline": "OpenAI launches personal AI agents “dots” in Germany, Austria, Switzerland",
+        "what": "OpenAI is rolling out its personal AI agents, called dots, in Germany, Austria, and Switzerland. Adult ChatGPT Plus and Pro subscribers get access gradually. According to heise, the agents act proactively, can connect email accounts such as Gmail and Outlook, and reach more than 10,000 plugins. A dot keeps learning from conversations even when ChatGPT’s memory is switched off—and it’s unclear whether individual memories can be deleted.",
+        "meaning": "Check whether employees can connect their work Outlook accounts to personal AI agents, and set clear rules and consent settings before someone does it without asking."
       },
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
-          "lang": "en"
-        },
-        {
-          "name": "Golem",
-          "url": "https://www.golem.de/news/ki-amazons-ergo-kann-auf-eigener-infrastruktur-betrieben-werden-2612-215894.html",
-          "lang": "de"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million",
-          "lang": "en"
-        },
-        {
-          "name": "The Decoder",
-          "url": "https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle",
+          "name": "heise",
+          "url": "https://www.heise.de/news/ChatGPT-Persoenliche-KI-Agenten-starten-in-Deutschland-11545939.html",
           "lang": "de"
         }
       ],
@@ -221,14 +172,14 @@
     {
       "section": "leadership",
       "de": {
-        "headline": "Sieben Fehler, mit denen CIOs ihr KI-Budget sprengen",
-        "what": "CIO.de beschreibt sieben typische Versäumnisse, durch die KI-Budgets aus dem Ruder laufen. Dazu zählen Ziele ohne messbare Geschäftsergebnisse, fehlende Governance, freie Modellwahl für jeden Fall und Agenten ohne Kosten-Monitoring. Laut Databricks nutzen 77 % der Unternehmen mehrere Modellfamilien – mit schwankenden Tarifen und wenig Budgettransparenz. Ein einzelner Agent kann laut NinjaTech-AI-CEO Babak Pahlavan an einem Nachmittag das Monatskontingent verbrennen.",
-        "meaning": "Leg KI-Budgets pro Team und Workflow fest, prüf sie gegen bestehende Geschäftskennzahlen und überwach Laufzeit und Modellwahl deiner Agenten, bevor aus Piloten Tausende Instanzen werden."
+        "headline": "Sieben Wege, wie Unternehmen ihr KI-Budget sprengen",
+        "what": "CIO.de beschreibt sieben typische Fehler, durch die KI-Budgets aus dem Ruder laufen. Dazu zählen Strategien ohne messbare Geschäftsergebnisse, fehlende Governance, Frontier-Modelle für jede Aufgabe und unbeobachtete Kostenspitzen bei Agenten. Laut Databricks nutzen 77 % der Unternehmen mehrere Modellfamilien – oft ohne Budgettransparenz. Ein einzelner Agent kann laut NinjaTech-AI-CEO Babak Pahlavan an einem Nachmittag das Monatskontingent verbrennen.",
+        "meaning": "Leg KI-Budgets pro Team und Workflow fest, miss sie an bestehenden Geschäftskennzahlen und prüf, ob ein Routing einfache Anfragen an günstigere Modelle leitet."
       },
       "en": {
-        "headline": "Seven ways CIOs blow their AI budget",
-        "what": "CIO.de lists seven common mistakes that send AI budgets out of control. They include strategies without measurable business outcomes, missing governance, frontier models for every task, and agents running without cost monitoring. According to Databricks, 77% of companies juggle several model families—with fluctuating prices and little budget visibility. NinjaTech AI CEO Babak Pahlavan warns a single agent can burn a month’s token quota in one afternoon.",
-        "meaning": "Set AI budgets per team and workflow, test them against existing business metrics, and monitor agent runtime and model choice before a few pilots turn into thousands of instances."
+        "headline": "Seven ways companies blow their AI budgets",
+        "what": "CIO.de, based on a CIO.com piece, lists seven common mistakes that push AI budgets out of control. They include strategies without measurable business outcomes, missing governance, frontier models for every task, and unmonitored cost spikes from agents. According to Databricks, 77% of companies juggle several model families, often without budget visibility. NinjaTech AI CEO Babak Pahlavan warns that a single agent can burn a month's token quota in one afternoon.",
+        "meaning": "Set AI budgets per team and workflow, tie them to existing business metrics, and check whether routing sends simple requests to cheaper models."
       },
       "sources": [
         {
@@ -244,37 +195,18 @@
   "quick_links": [
     {
       "de": {
-        "headline": "Google will die Suche zum persönlichen KI-Agenten umbauen",
-        "line": "Laut internem Strategiepapier soll die Suche ab 2027 E-Mails senden, einkaufen und Firmen anrufen – mit Zugriff auf Workspace, Drive und Abos."
+        "headline": "Google bringt Gemini 4 Live und Live Translate für Sprachagenten",
+        "line": "Erste Antwort nach 0,39 Sekunden, Übersetzung in über 70 Sprachen, gleiche API-Preise – prüf, ob das für deine Voice Agents im Kundenservice reicht."
       },
       "en": {
-        "headline": "Google plans to turn Search into a personal AI agent",
-        "line": "An internal roadmap has Search sending emails, shopping, and calling businesses from 2027—drawing on Workspace, Drive, and users’ subscriptions."
+        "headline": "Google launches Gemini 4 Live and Live Translate for voice agents",
+        "line": "First reply in 0.39 seconds, translation across 70+ languages, unchanged API pricing—worth a look if you're building customer service voice agents."
       },
       "sources": [
         {
           "name": "The Decoder",
-          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses",
+          "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate",
           "lang": "en"
-        }
-      ],
-      "minutes": 2,
-      "paywall": false
-    },
-    {
-      "de": {
-        "headline": "Niederländisches Verteidigungsministerium nutzt SAP Sovereign Cloud",
-        "line": "SAP betreibt ab 1.1.2028 eine souveräne Cloud für das Ministerium – als Teil einer Multi-Cloud-Strategie, die Abhängigkeit von einzelnen Anbietern senken soll."
-      },
-      "en": {
-        "headline": "Dutch defense ministry signs up for SAP Sovereign Cloud",
-        "line": "SAP will run a sovereign cloud for the ministry from January 1, 2028—part of a multi-cloud plan to cut reliance on single vendors."
-      },
-      "sources": [
-        {
-          "name": "SAP News",
-          "url": "https://news.sap.com/germany/2026/12/niederlaendisches-verteidigungsministerium-sap-sovereign-cloud",
-          "lang": "de"
         }
       ],
       "minutes": 3,
@@ -282,18 +214,37 @@
     },
     {
       "de": {
-        "headline": "Mistral veröffentlicht offenes Embedding-Modell für Bild, Video und Text",
-        "line": "Clipstral läuft auf einer einzelnen H100 unter Apache 2.0 – interessant für multimodale Suche auf eigenen Servern statt über US-APIs."
+        "headline": "Gartner: SAPs „Autonomous Enterprise“ ohne überzeugende Kundenreferenz",
+        "line": "Analyst Christian Hestermann erklärt, warum KI das Kern-ERP nicht ersetzt und warum Agenten-Governance und Token-Kosten jetzt auf deinen Tisch gehören."
       },
       "en": {
-        "headline": "Mistral releases an open embedding model for images, video, and text",
-        "line": "Clipstral is Apache 2.0 and runs on a single H100—worth a look if you want multimodal search on your own servers."
+        "headline": "Gartner sees a wide gap between SAP’s agent vision and customer reality",
+        "line": "Gartner analyst Christian Hestermann explains why AI won’t rebuild core ERP, and why agent governance and token costs belong on your agenda."
       },
       "sources": [
         {
-          "name": "The Decoder",
-          "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
-          "lang": "en"
+          "name": "Computerwoche",
+          "url": "https://www.computerwoche.de/article/4250246/fur-viele-dinge-macht-es-uberhaupt-keinen-sinn-sie-mit-ki-anzugehen.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 10,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "WEF: Bis 2032 weniger Webentwickler und Softwaretester",
+        "line": "Laut WEF-Bericht sinkt die Zahl der Webentwickler um 22 % und der Softwaretester um 16 % – 64 % der Beschäftigten brauchen Weiterbildung."
+      },
+      "en": {
+        "headline": "WEF expects fewer web developers and software testers by 2032",
+        "line": "The WEF's Future of Jobs report sees web developer jobs falling 22% and tester jobs 16%, with 64% of workers needing retraining."
+      },
+      "sources": [
+        {
+          "name": "CIO",
+          "url": "https://www.cio.de/article/4256146/welche-it-jobs-bis-2032-wegbrechen.html",
+          "lang": "de"
         }
       ],
       "minutes": 2,
@@ -301,75 +252,75 @@
     },
     {
       "de": {
-        "headline": "KI-Projekte: Erst Zeitbuchungen auswerten, dann Werkzeuge bauen",
-        "line": "Eine Agentur wertete Zehntausende Zeitbuchungen aus, ersetzte so CRM und Personalsoftware und leitet jeden KI-Aufruf über eine zentrale Schaltstelle."
+        "headline": "Fritz: KI-Scan liefert 5.000 Funde in FritzOS – nicht alle sind Lücken",
+        "line": "Fritz prüft FritzOS mit Claude Mythos und lokal betriebenem GLM-5.3, Menschen bewerten jeden Fund – ein Muster für dein eigenes Code-Scanning."
       },
       "en": {
-        "headline": "Map where the hours go before you pick AI tools",
-        "line": "An agency analyzed tens of thousands of time entries, replaced its CRM and HR software, and routes every AI call through one central gateway."
+        "headline": "AI scan flags 5,000 findings in Fritz router firmware",
+        "line": "Fritz combines cloud-based Claude Mythos with self-hosted GLM-5.3 and human review—a practical model for AI code scanning that keeps code under control."
       },
       "sources": [
         {
-          "name": "Computerwoche",
-          "url": "https://www.computerwoche.de/article/4249526/erst-die-stunden-dann-die-werkzeuge.html",
+          "name": "heise",
+          "url": "https://www.heise.de/news/Fritz-KI-liefert-5000-Funde-in-FritzOS-11547647.html",
           "lang": "de"
         }
       ],
-      "minutes": 5,
+      "minutes": 2,
       "paywall": false
     }
   ],
   "calendar": [],
   "number": {
-    "figure_de": "26 %",
-    "figure_en": "26%",
-    "text_de": "der DACH-Unternehmen, die KI, SAP Joule oder autonome SAP-Agenten nutzen oder planen, haben Governance-Regeln definiert und setzen sie auch um. Weitere 37 % haben Regeln, setzen sie aber erst zum Teil um. Das zeigt die Studie „SAP S/4HANA 2027“ von CIO und Computerwoche mit 306 Unternehmen, erhoben im September 2026.",
-    "text_en": "of DACH companies using or planning AI, SAP Joule, or autonomous SAP agents have defined governance rules and actually enforce them. Another 37% have rules that are only partly in place. That's from the “SAP S/4HANA 2027” study by CIO and Computerwoche, which surveyed 306 companies in September 2026.",
+    "figure_de": "15 %",
+    "figure_en": "15%",
+    "text_de": "Marktanteil halten europäische Cloud-Anbieter noch in Europa. 2017 waren es 29 %, seit 2022 stagniert der Wert. AWS, Microsoft Azure und Google kommen laut einem Bericht der Strategieberatung Kearney zusammen auf 70 %.",
+    "text_en": "of Europe’s cloud market belongs to European providers. That’s down from 29% in 2017 and flat since 2022. AWS, Microsoft Azure, and Google hold 70% together, according to a report by consultancy Kearney.",
     "sources": [
       {
-        "name": "Computerwoche",
-        "url": "https://www.computerwoche.de/article/4252923/sap-s-4hana-cloud-auf-dem-vormarsch-vorarbeiten-im-ruckstand.html",
+        "name": "CloudComputing-Insider",
+        "url": "https://www.cloudcomputing-insider.de/europa-braucht-arbeitsteilung-bei-datacenter-ausbau-a-a5fc8c79337163623867cb10f47704ca",
         "lang": "de"
       }
     ]
   },
   "used_ids": [
-    "1f5ce77621e2e730",
-    "33cf21d0d2c8d298",
-    "51bd7616adcf2b74",
-    "574d73863e278ecf",
+    "1386aadd75d8fa8a",
+    "158b88ac1071b3a6",
+    "1e86031a2ecb28f7",
+    "30084075bf05e22f",
+    "420b77729c356248",
+    "52453d27f61fb18c",
     "5df6783e7a9f01af",
-    "6181c2b7a0a2a4f2",
     "61e412e94f31e494",
-    "6dfcbbdeee2b0b0b",
-    "72692069eef92e45",
-    "731d94b77cbf4a20",
-    "735b2f3215ae3688",
-    "74d3019790d9e06f",
-    "74d3019790d9e06f0",
-    "7a5bf8ab363602d1",
-    "7c6d5a82ec065584",
+    "73df32e1d0044056",
+    "792bc23d4bdf8c24",
+    "7aaa01b7ce87d011",
+    "7c86ffa23c851d67",
+    "8b3d64b0d2d6493a",
     "8c5d30bc595d65a8",
-    "9504de5d2f514240",
-    "adf3d2a6bcfa1b25",
-    "b308af417c2634f1",
-    "b50c80b93fb7a67e",
-    "b7b2bc4e6795cf3a",
-    "bb5e70027525f6c4",
-    "c95dcb887f2ccb03",
+    "8f1f2ac5990d7acb",
+    "92bfb21dde5190bc",
+    "945a856223dbe30a",
+    "96e6a047d098b983",
+    "96eb69c01fa88186",
+    "987f1404f1dd656b",
+    "98c9154f138ce30a",
+    "b167f8e7b13001d3",
+    "c8faf99862b74c54",
     "cae244abb1a65f74",
     "d287b75e29fc14f0",
-    "dc948186ba204345",
-    "df28d8c0aeb43a67",
-    "e9a93833cd9d0647",
+    "da5ef7bf1db1f8e2",
+    "dfecba625b37e918",
+    "f37c1b2a18363959",
     "f5c55e7176a882a4",
-    "f63e4ed8f768f776",
-    "f6ed614e3cbc905e"
+    "f632a5439910cc68",
+    "fc3d9fa0b5f19b79"
   ],
   "stats": {
-    "items": 386,
-    "sources": 33,
-    "scored": 386,
+    "items": 486,
+    "sources": 34,
+    "scored": 485,
     "models": {
       "score": "claude-haiku-5-5",
       "select": "claude-opus-5-5",
@@ -379,8 +330,8 @@
       "check": "claude-opus-5-5",
       "subjects": "claude-opus-5-5"
     },
-    "llm_calls": 52,
-    "input_tokens": 302270,
-    "output_tokens": 52488
+    "llm_calls": 48,
+    "input_tokens": 313394,
+    "output_tokens": 54613
   }
 }
