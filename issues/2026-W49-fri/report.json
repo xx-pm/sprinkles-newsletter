@@ -1,45 +1,46 @@
 {
   "dropped": [
-    "Google plans to turn Search into a personal AI agent that emails, shops and calls businesses: German text: 'Dafür will Google Search, Gemini, Chrome, Android, Workspace, Drive und Wallet eng verknüpfen' presents the integration as Google's stated plan. The-decoder says only that Google would need to ('müsste') tightly connect these services to get there, which is the outlet's inference, not a reported intention. The English 'drawing on' wording is closer to the sources.",
-    "Trump threatens punitive tax on US companies' data centers abroad: figure 2026 not found in sources",
-    "Vodafone and IONOS pull out of Hochtief's AI gigafactory bid: no readable source",
-    "Cloud and AI Development Act: warning of up to 73 billion euros in costs for electricity customers: no readable source",
+    "Trump threatens penalty tax on US companies building data centres abroad: The claim that the threat 'bears directly on where hyperscalers build capacity next' (DE: 'berührt direkt, wo Hyperscaler künftig Kapazität aufbauen') is not in the source. The source gives only the headline; its body is consent/privacy boilerplate and says nothing about hyperscalers or capacity decisions.",
+    "Open source instead of Atlassian: BlueSpice becomes the federal government's wiki platform: no readable source",
+    "AI agents change cloud infrastructure in German firms, but security responsibility often stays unclear: The source text only contains the article title ('KI-Agenten: Verantwortung für Sicherheit bleibt oft ungeklärt') and data-protection/consent boilerplate. There is no article body, so only the headline-level claim that security responsibility for AI agents often remains unclear is supported.; DE 'Der Bericht greift damit eine Lücke auf, die zwischen IT, Fachbereich und Security entstehen kann' / EN 'That points to a gap between IT, business units and security teams': the source never mentions IT, business units or security teams. Attributing this framing to the report is unsupported.; DE 'Agenten handeln eigenständig in Systemen' / EN 'Agents act on their own inside systems': this is not stated in the source.; DE 'Fehlt ein klarer Owner, prüft im Zweifel niemand ihre Zugriffe' / EN 'Without a clear owner, nobody may be checking what they can access': this causal claim about access checks is not in the source.",
     "AI-driven attack campaign steals credentials from over 400 organisations via React flaw, many in Germany: no readable source",
-    "Microsoft's Code Red after Windows 365 and Exchange Online outage: German headline calls it a '24-Stunden-Ausfall' (24-hour outage), but the source says it lasted 'knapp 24 Stunden' (just under 24 hours). The figure is rounded up; the German body text gets it right.",
-    "Study: German companies use AI agents on cloud infrastructure, but security responsibility is unclear: DE/EN: The claim that the report raises a question that grows more pressing with every new agent (who is liable/owns it, who monitors, who steps in) is not supported. The available source text contains only the headline and data-protection/consent boilerplate, with no article body describing what the report discusses.; DE: 'Wer haftet' introduces a liability angle that does not appear in the source, which only mentions responsibility for security in its title.",
-    "quick link Signal Iduna puts AI agents into sales and customer service: Both headlines ('setzt … ein' / 'rolls out') present the AI agents as already deployed. The source only describes plans: Signal Iduna 'will … implementieren', and the agents 'sollen' support staff and customers.",
-    "Anthropic delays new model by at least six weeks over safety concerns: no readable source",
-    "AI job market: where AI skills pay off: no readable source",
-    "quick link Security firms turn away victims as AI attacks overload the industry: 'Up to 3x / bis zu dreimal mehr Vorfälle' misstates the range. Tripling year over year applies only to Sygnia. The source also reports GuidePoint Security receiving five times as many calls from existing customers, so 3x is not the maximum reported.",
-    "quick link Kearney: Europe needs division of labour in data center build-out: English line: the claim that the ten-category sovereignty scale is meant 'for planning workloads' is not supported. The source presents the scale as a framework for a realistic sovereignty plan, setting sovereignty levels Europe should reach in areas from energy and location to customer access. Workload placement is a separate recommendation (inference in Germany, training where green power is cheap)."
+    "Microsoft's Code Red after Windows 365 and Exchange Online outage: what it says about IT dependency: Both versions state the cause flatly ('Ursache war...' / 'The cause was...'). The source qualifies it as 'soweit bislang bekannt' (as far as is known so far), so the item drops that preliminary-status hedge.",
+    "Mistral releases open multimodal embedding model for image, video and text search: The German text calls Qwen3-VL-Embedding \"achtmal größere\" (eight times larger). The sources give 8 billion vs. 1.24 billion parameters, which is about 6.5 times, and the English source headline says \"six times its size\". The model has eight billion parameters; it is not eight times larger.",
+    "Anthropic delays new AI model by at least six weeks over safety concerns: no readable source",
+    "OpenAI: newer models increasingly detect when they are being tested: English text says OpenAI is describing 'its' newer models. The sources describe AI models in general (newer models / each new model generation), not specifically OpenAI's own models.",
+    "OpenAI reportedly falls behind its internal revenue targets: no readable source",
+    "quick link Digital minister Wildberger expects more than 5 percent growth from AI and warns about entry-level jobs: German headline 'wenn Firmen schneller werden' narrows the condition to companies. Wildberger said Germany as a whole is too slow and that faster adoption is a task for the state and 'alle Bereiche', not just firms.",
+    "quick link AWS unveils Trainium3SR and plans two million more Nvidia GPUs by 2028: German line: 'kauft trotzdem bis 2028 zwei Millionen Nvidia-GPUs zu' presents a purchase as fact. The sources say AWS plans to put 2 million additional Nvidia GPUs into operation ('in Betrieb zu nehmen' / 'deploy') and say nothing about buying them.; German line: 'bis 2028' drops 'Ende'. The sources give the timeframe as the end of 2028 ('bis Ende 2028'), and 'bis 2028' can be read as 'before 2028'.",
+    "Cloud and AI Development Act: Green MEP warns of 73 billion euro burden on electricity customers: no readable source",
+    "quick link How IT leaders get AI crawlers under control: robots.txt check of 40 DAX companies: '25 of 29 checked DAX sites' (DE: 'geprüften DAX-Websites') is imprecise: the source checked 40 companies that are in the DAX or were until recently, so not all 29 evaluated sites belong to current DAX members. The figure 25 of 29 itself is correct."
   ],
   "notes": [
-    "sovereign: 1 of 2 stories",
-    "regulation: 1 of 2 stories"
+    "regulation: 1 of 2 stories",
+    "tech: 1 of 2 stories"
   ],
   "usage": {
-    "calls": 48,
-    "input_tokens": 313394,
-    "output_tokens": 54613,
+    "calls": 52,
+    "input_tokens": 343542,
+    "output_tokens": 62503,
     "by_step": {
-      "score": 9,
+      "score": 10,
       "select": 1,
-      "write": 11,
-      "check": 18,
+      "write": 12,
+      "check": 20,
       "quick": 7,
       "number": 1,
       "subjects": 1
     },
     "by_model": {
       "claude-haiku-5-5": {
-        "calls": 9,
-        "input_tokens": 91863,
-        "output_tokens": 27955
+        "calls": 10,
+        "input_tokens": 108039,
+        "output_tokens": 33298
       },
       "claude-opus-5-5": {
-        "calls": 39,
-        "input_tokens": 221531,
-        "output_tokens": 26658
+        "calls": 42,
+        "input_tokens": 235503,
+        "output_tokens": 29205
       }
     }
   }
