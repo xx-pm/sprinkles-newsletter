@@ -8,6 +8,7 @@ from typing import TYPE_CHECKING
 import httpx
 import pytest
 
+from newsletter.draft import fit_subject
 from newsletter.models import Issue, IssueItem, SourceRef, WrittenText
 from newsletter.render import render_issue
 from newsletter.send import Brevo, SendError, scheduled_at, send_issue
@@ -50,7 +51,14 @@ class FakeBrevo:
             body = json.loads(request.content)
             body["id"] = len(self.campaigns) + 1
             self.campaigns.append(body)
+            body.setdefault("status", "queued" if "scheduledAt" in body else "draft")
             return httpx.Response(201, json={"id": body["id"]})
+        if request.method == "PUT":
+            campaign = next(c for c in self.campaigns if c["id"] == int(path.split("/")[-1]))
+            campaign.update(json.loads(request.content))
+            if "scheduledAt" in campaign:
+                campaign["status"] = "queued"
+            return httpx.Response(204)
         if request.method == "POST" and path.endswith("/sendNow"):
             self.sent.append(int(path.split("/")[-2]))
             return httpx.Response(204)
@@ -140,3 +148,68 @@ def test_brevo_errors_stop_the_run(settings: Settings, issue_dir: Path) -> None:
 
     with httpx.Client(transport=httpx.MockTransport(refuse)) as http, pytest.raises(SendError):
         send_issue(make_issue(), settings, issue_dir, Brevo("key", http))
+
+
+def run_at(fake: FakeBrevo, settings: Settings, issue_dir: Path) -> list[str]:
+    with httpx.Client(transport=httpx.MockTransport(fake.handler)) as http:
+        return send_issue(
+            make_issue(), settings, issue_dir, Brevo("key", http), send_at="2026-12-04T07:15"
+        )
+
+
+def named(fake: FakeBrevo, name: str) -> dict:
+    return next(c for c in fake.campaigns if c["name"] == name)
+
+
+def test_rerun_brings_a_waiting_draft_up_to_date(settings: Settings, issue_dir: Path) -> None:
+    old = {"id": 1, "name": "Kontext 2026-W49-fri de", "status": "draft", "subject": "old"}
+    fake = FakeBrevo([old])
+    run(fake, settings, issue_dir)
+    assert named(fake, "Kontext 2026-W49-fri de")["subject"] == "KW 49: Test 🤖"
+    assert "scheduledAt" not in named(fake, "Kontext 2026-W49-fri de")
+
+
+def test_send_at_schedules_the_waiting_drafts(settings: Settings, issue_dir: Path) -> None:
+    fake = FakeBrevo()
+    run(fake, settings, issue_dir)
+    count = len(fake.campaigns)
+    run_at(fake, settings, issue_dir)
+    run_at(fake, settings, issue_dir)
+    assert len(fake.campaigns) == count
+    assert named(fake, "Kontext 2026-W49-fri en")["scheduledAt"] == "2026-12-04T06:15:00.000Z"
+
+
+def test_send_at_after_an_earlier_send_creates_a_dated_campaign_once(
+    settings: Settings, issue_dir: Path
+) -> None:
+    fake = FakeBrevo(
+        [
+            {"id": 1, "name": "Kontext 2026-W49-fri de", "status": "sent", "subject": "old"},
+            {"id": 2, "name": "Kontext 2026-W49-fri en", "status": "sent", "subject": "old"},
+        ]
+    )
+    run_at(fake, settings, issue_dir)
+    count = len(fake.campaigns)
+    run_at(fake, settings, issue_dir)
+    assert len(fake.campaigns) == count
+    assert named(fake, "Kontext 2026-W49-fri de")["subject"] == "old"
+    assert named(fake, "Kontext 2026-W49-fri de 2026-12-04")["status"] == "queued"
+
+
+def test_send_at_refuses_when_another_campaign_is_planned_for_the_list(
+    settings: Settings, issue_dir: Path
+) -> None:
+    copy = {
+        "id": 1,
+        "name": "manual copy",
+        "status": "queued",
+        "recipients": {"lists": [settings.email.lists["de"]]},
+    }
+    with pytest.raises(SendError, match="already scheduled"):
+        run_at(FakeBrevo([copy]), settings, issue_dir)
+
+
+def test_long_subjects_lose_their_last_topic() -> None:
+    long = "KW 49: " + ", ".join(["ein ziemlich langes Thema 🤖"] * 4)
+    assert len(fit_subject(long)) <= 90
+    assert fit_subject("KW 49: kurz 🤖") == "KW 49: kurz 🤖"

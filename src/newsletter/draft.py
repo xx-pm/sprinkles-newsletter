@@ -49,6 +49,7 @@ log = logging.getLogger(__name__)
 
 MIN_SCORE = 5
 MAX_ITEMS_FOR_SELECTION = 90
+MAX_SUBJECT_CHARS = 90
 MAX_SOURCES_PER_STORY = 4
 WORDS_PER_MINUTE = 230
 MAX_CALENDAR_ENTRIES = 5
@@ -65,6 +66,13 @@ ABBREVIATIONS = {
     "nr.", "inc.", "corp.", "ltd.", "co.", "e.", "v.", "mr.", "ms.", "st.", "vs.", "jan.",
     "feb.", "aug.", "sep.", "sept.", "okt.", "oct.", "nov.", "dez.", "dec.", "u.s.",
 }  # fmt: skip
+
+
+def fit_subject(subject: str) -> str:
+    """Drop topics from the end until the subject fits; the top story comes first."""
+    while len(subject) > MAX_SUBJECT_CHARS and ", " in subject:
+        subject = subject.rsplit(", ", 1)[0]
+    return subject
 
 
 class IssueBlocked(RuntimeError):
@@ -412,13 +420,17 @@ class Drafter:
         lines = [f"German prefix: KW {week}", f"English prefix: CW {week}", "Stories, top first:"]
         lines += [f"- {s.de.headline} / {s.en.headline}" for s in stories]
         lines += [f"- {q.de.headline} / {q.en.headline}" for q in links]
-        return self.llm.structured(
+        subjects = self.llm.structured(
             "subjects",
             prompt("subjects"),
             "\n".join(lines),
             Subjects,
             effort="low",
             max_tokens=2000,
+        )
+        return Subjects(
+            subject_de=fit_subject(subjects.subject_de),
+            subject_en=fit_subject(subjects.subject_en),
         )
 
     # --- whole issue --------------------------------------------------------

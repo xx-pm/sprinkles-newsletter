@@ -6,8 +6,11 @@ Per language, two campaigns:
   the owner schedules it in Brevo. With review `veto` it is scheduled for the morning of its
   send day (Monday or Friday) and goes out unless the owner stops it.
 
-Every campaign has a fixed name per issue and language, so a rerun never creates or sends
-a second one. (Campaign tags would be nicer but need a paid Brevo plan.)
+Every campaign has a fixed name per issue and language, so a rerun never creates a second
+one: it brings a waiting draft up to date and leaves scheduled and sent campaigns alone.
+`send_at` schedules the real campaigns for a given time; if the issue's campaign was sent
+before, a new one carries the send date in its name. (Campaign tags would be nicer but need
+a paid Brevo plan.)
 """
 
 from __future__ import annotations
@@ -32,6 +35,7 @@ log = logging.getLogger(__name__)
 API = "https://api.brevo.com/v3"
 BERLIN = ZoneInfo("Europe/Berlin")
 UNSUBSCRIBE = "{{ unsubscribe }}"
+PLANNED = ("queued", "in_process", "inProcess")
 
 
 class SendError(RuntimeError):
@@ -51,26 +55,26 @@ class Brevo:
             raise SendError(f"Brevo {method} {path}: {response.status_code} {response.text[:300]}")
         return response
 
-    def find_campaign(self, name: str) -> int | None:
-        offset = 0
+    def campaigns(self) -> list[dict]:
+        found: list[dict] = []
         while True:
             page = self._request(
                 "GET",
                 "/emailCampaigns",
                 params={
                     "limit": 100,
-                    "offset": offset,
+                    "offset": len(found),
                     "sort": "desc",
                     "excludeHtmlContent": "true",
                 },
             ).json()
-            campaigns = page.get("campaigns") or []
-            for campaign in campaigns:
-                if campaign.get("name") == name:
-                    return int(campaign["id"])
-            offset += len(campaigns)
-            if not campaigns or offset >= page.get("count", 0):
-                return None
+            batch = page.get("campaigns") or []
+            found += batch
+            if not batch or len(found) >= page.get("count", 0):
+                return found
+
+    def update_campaign(self, campaign_id: int, payload: dict[str, object]) -> None:
+        self._request("PUT", f"/emailCampaigns/{campaign_id}", json=payload)
 
     def create_campaign(self, payload: dict[str, object]) -> int:
         return int(self._request("POST", "/emailCampaigns", json=payload).json()["id"])
@@ -83,6 +87,83 @@ def scheduled_at(send_date: str, send_time: str) -> str:
     """The send time in Berlin as the UTC timestamp Brevo expects."""
     local = datetime.combine(date.fromisoformat(send_date), time.fromisoformat(send_time), BERLIN)
     return local.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
+def list_ids(campaign: dict) -> set[int]:
+    recipients = campaign.get("recipients") or {}
+    return set(recipients.get("lists") or recipients.get("listIds") or [])
+
+
+def describe(campaign: dict) -> str:
+    return (
+        f"{campaign.get('id')} | {campaign.get('status')} | {campaign.get('name')} | "
+        f"lists {sorted(list_ids(campaign))} | scheduled {campaign.get('scheduledAt') or '-'} | "
+        f"sent {campaign.get('sentDate') or '-'} | {campaign.get('subject')}"
+    )
+
+
+def deliver(
+    issue: Issue,
+    settings: Settings,
+    lang: Lang,
+    html: str,
+    brevo: Brevo,
+    send_at: str | None,
+) -> str:
+    """Create or update the campaign to the subscribers of one language."""
+    list_id = settings.email.lists[lang]
+    real = payload(issue, settings, lang, html, list_id, False)
+    name = str(real["name"])
+    dated = f"{name} {issue.send_date}"
+    campaigns = brevo.campaigns()
+    by_name = {c.get("name"): c for c in campaigns}
+    existing = by_name.get(dated) or by_name.get(name)
+
+    if send_at:
+        # Whatever its name, a second planned campaign to this list would send twice.
+        for other in campaigns:
+            if (
+                other.get("status") in PLANNED
+                and list_id in list_ids(other)
+                and (existing is None or other.get("id") != existing.get("id"))
+            ):
+                raise SendError(
+                    f"{lang}: campaign {other.get('id')} ({other.get('name')}) is already "
+                    "scheduled for this list; stop it in Brevo first"
+                )
+        if existing and existing.get("status") == "sent":
+            if existing.get("name") == dated:
+                return f"{lang}: campaign {existing['id']} was sent already, nothing changed"
+            real["name"] = dated
+            existing = None
+
+    if (
+        existing
+        and existing.get("status") != "draft"
+        and not (send_at and existing.get("status") == "queued")
+    ):
+        return f"{lang}: campaign {existing['id']} is {existing.get('status')}, left unchanged"
+
+    when = None
+    if send_at:
+        day, _, clock = send_at.partition("T")
+        when = scheduled_at(day, clock)
+    elif settings.email.review == "veto":
+        when = scheduled_at(issue.send_date, settings.editions[issue.edition].send_time)
+    if when:
+        real["scheduledAt"] = when
+
+    if existing:
+        real["name"] = existing["name"]  # a dated campaign keeps its name
+        campaign_id = int(existing["id"])
+        brevo.update_campaign(campaign_id, real)
+        done = "updated"
+    else:
+        campaign_id = brevo.create_campaign(real)
+        done = "created"
+    if when:
+        return f"{lang}: campaign {campaign_id} {done} and scheduled for {when}"
+    return f"{lang}: campaign {campaign_id} {done}, waits as a draft for approval in Brevo"
 
 
 def payload(
@@ -103,7 +184,12 @@ def payload(
 
 
 def send_issue(
-    issue: Issue, settings: Settings, issue_dir: Path, brevo: Brevo, test: bool = False
+    issue: Issue,
+    settings: Settings,
+    issue_dir: Path,
+    brevo: Brevo,
+    test: bool = False,
+    send_at: str | None = None,
 ) -> list[str]:
     """Create the campaigns for one issue. Returns a line per campaign for the run log.
 
@@ -120,7 +206,11 @@ def send_issue(
         review = payload(issue, settings, lang, html, settings.email.lists["test"], True)
         if test:
             review["name"] = f"{review['name']} test {run_stamp}"
-        existing = None if test else brevo.find_campaign(str(review["name"]))
+        existing = None
+        if not test:
+            existing = next(
+                (c["id"] for c in brevo.campaigns() if c.get("name") == review["name"]), None
+            )
         if existing:
             lines.append(
                 f"{lang}: review copy exists already (campaign {existing}), not sent again"
@@ -132,18 +222,6 @@ def send_issue(
 
         if test:
             continue
-        real = payload(issue, settings, lang, html, settings.email.lists[lang], False)
-        existing = brevo.find_campaign(str(real["name"]))
-        if existing:
-            lines.append(f"{lang}: campaign exists already (campaign {existing})")
-            continue
-        if settings.email.review == "veto":
-            send_time = settings.editions[issue.edition].send_time
-            real["scheduledAt"] = scheduled_at(issue.send_date, send_time)
-        campaign_id = brevo.create_campaign(real)
-        if settings.email.review == "veto":
-            lines.append(f"{lang}: campaign {campaign_id} scheduled for {real['scheduledAt']}")
-        else:
-            lines.append(f"{lang}: campaign {campaign_id} waits as a draft for approval in Brevo")
+        lines.append(deliver(issue, settings, lang, html, brevo, send_at))
     log.info("sent issue %s: %s", issue.key, json.dumps(lines))
     return lines

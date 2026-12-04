@@ -95,7 +95,9 @@ def cmd_send(args: argparse.Namespace) -> int:
     issue = Issue.model_validate_json((issue_dir / "issue.json").read_text(encoding="utf-8"))
     with httpx.Client(timeout=60) as http:
         try:
-            lines = send_issue(issue, settings, issue_dir, Brevo(api_key, http), test=args.test)
+            lines = send_issue(
+                issue, settings, issue_dir, Brevo(api_key, http), test=args.test, send_at=args.at
+            )
         except SendError as error:
             print(f"send failed: {error}", file=sys.stderr)
             write_summary(f"**Sending failed:** {error}")
@@ -103,6 +105,19 @@ def cmd_send(args: argparse.Namespace) -> int:
     for line in lines:
         print(line)
     write_summary("**Brevo**\n\n" + "\n".join(f"- {line}" for line in lines))
+    return 0
+
+
+def cmd_campaigns(_: argparse.Namespace) -> int:
+    from newsletter.send import Brevo, describe
+
+    api_key = os.environ.get("ESP_API_KEY")
+    if not api_key:
+        print("ESP_API_KEY is not set", file=sys.stderr)
+        return 1
+    with httpx.Client(timeout=60) as http:
+        lines = [describe(c) for c in Brevo(api_key, http).campaigns()]
+    print("\n".join(lines) or "no campaigns")
     return 0
 
 
@@ -161,6 +176,9 @@ def main(argv: list[str] | None = None) -> int:
         help="which issue to send when --issue is not given (default: the next one)",
     )
     send.set_defaults(func=cmd_send)
+    send.add_argument("--at", help="schedule for this Berlin time, such as 2026-12-04T07:15")
+    campaigns = sub.add_parser("campaigns", help="list the campaigns in Brevo (read only)")
+    campaigns.set_defaults(func=cmd_campaigns)
     render = sub.add_parser("render", help="render an existing issue.json again")
     render.add_argument("issue", type=Path)
     render.add_argument("--test", action="store_true")
