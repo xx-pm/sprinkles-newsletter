@@ -25,7 +25,7 @@ preheader: {{ preheader | tojson }}
 {% for item in items %}
 {% set t = item[lang] %}
 
-### {{ t.headline }}{{ label(item) }}
+### [{{ t.headline }}]({{ item.sources[0].url }}){{ label(item) }}
 
 {{ t.what }}
 
