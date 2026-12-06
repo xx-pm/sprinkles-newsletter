@@ -5,30 +5,45 @@
   "send_date": "2026-12-07",
   "period_start": "2026-12-02",
   "period_end": "2026-12-06",
-  "subject_de": "KW 50: Claude in Copilot EU 🇪🇺, KI knackt Verschlüsselung 🔐, Nvidia verschiebt Zahlen 📉",
-  "subject_en": "CW 50: Claude in EU Copilot 🇪🇺, AI finds encryption flaws 🔐, Nvidia delays report 📉",
-  "preheader_de": "Copilot aktiviert Claude-Modelle in der EU.",
-  "preheader_en": "Copilot is enabling Claude models in the EU, Cloudcomputing-Insider reports.",
+  "subject_de": "KW 50: KI knackt Verschlüsselung 🔐, Bund ersetzt Confluence 🏛️",
+  "subject_en": "CW 50: AI finds encryption flaws 🔐, Germany drops Confluence 🏛️",
+  "preheader_de": "OpenAI und Anthropic haben unabhängig voneinander mit unveröffentlichten Modellen Schwächen in Kryptografie gefunden, die das Internet schützt.",
+  "preheader_en": "OpenAI and Anthropic say their unreleased models separately found weaknesses in cryptography that protects the internet.",
   "take_de": "",
   "take_en": "",
   "stories": [
     {
-      "section": "sovereign",
+      "section": "regulation",
       "de": {
-        "headline": "Copilot schaltet Claude-Modelle in der EU frei",
-        "what": "Copilot aktiviert Claude-Modelle in der EU. Das berichtet Cloudcomputing-Insider. Der Bericht rät Unternehmen, den Zugriff darauf jetzt festzulegen. Weitere Details zu Zeitplan und Einstellungen nennt der verfügbare Text nicht.",
-        "meaning": "Prüf in deiner Copilot-Verwaltung, ob Claude-Modelle für deine Nutzer schon aktiv sind, und leg fest, wer sie nutzen darf – nachdem Datenschutz und Einkauf die Bedingungen geprüft haben."
+        "headline": "OpenAI und Anthropic: KI-Modelle finden Schwächen in Verschlüsselung",
+        "what": "OpenAI und Anthropic haben unabhängig voneinander mit unveröffentlichten Modellen Schwächen in Kryptografie gefunden, die das Internet schützt. Laut gemeinsamer Erklärung liegen die Schwächen in der Mathematik selbst, betreffen aber nicht die Post-Quanten-Standards des NIST. Welche Verfahren betroffen sind, nennen die Firmen nicht. Beide ziehen die Umstellung ihrer eigenen Systeme auf Post-Quanten-Kryptografie auf das erste Halbjahr 2027 vor. Zuvor hatten NSA, CISA und ONCD am 2. Dezember zu einem schnellen Wechsel aufgerufen.",
+        "meaning": "Lass erfassen, wo in deiner IT welche Verschlüsselung läuft, und frag Cloud-, VPN- und PKI-Anbieter nach ihrem Fahrplan zu den NIST-Post-Quanten-Standards – auch weil laut NSA Angreifer verschlüsselte Daten schon heute für später sammeln."
       },
       "en": {
-        "headline": "Copilot turns on Claude models in the EU",
-        "what": "Copilot is enabling Claude models in the EU, Cloudcomputing-Insider reports. The report advises companies to set access rules now. The available text gives no further details on timing or settings.",
-        "meaning": "Check your Copilot admin settings to see whether Claude models are already live for your users, and decide who may use them once privacy and procurement have reviewed the terms."
+        "headline": "OpenAI and Anthropic say AI models found flaws in encryption",
+        "what": "OpenAI and Anthropic say their unreleased models separately found weaknesses in cryptography that protects the internet. Their joint statement says the flaws sit in the underlying math but don’t affect NIST’s post-quantum standards and aren’t an immediate threat. They don’t name the affected algorithms. Both are pulling their own post-quantum migration forward to the first half of 2027, after NSA, CISA, and ONCD urged a rapid shift on December 2.",
+        "meaning": "Get an inventory of where your systems rely on which encryption, and ask your cloud, VPN, and PKI vendors for their roadmap to NIST’s post-quantum standards—the NSA warns attackers may already be collecting encrypted data to decrypt later."
       },
       "sources": [
         {
-          "name": "CloudComputing-Insider",
-          "url": "https://www.cloudcomputing-insider.de/copilot-aktiviert-claude-modelle-in-der-eu-zugriff-jetzt-festlegen-a-fa35a1e70e6f1204650b8336d3966f41",
-          "lang": "de"
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "lang": "en"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade",
+          "lang": "en"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "lang": "en"
         }
       ],
       "minutes": 2,
@@ -38,50 +53,12 @@
   "quick_links": [
     {
       "de": {
-        "headline": "OpenAI und Anthropic: KI-Modelle finden Schwächen in Verschlüsselung",
-        "line": "Beide stellen eigene Systeme bis Mitte 2027 auf Post-Quanten-Kryptografie um – ein Anlass, deinen eigenen Migrationsplan zu prüfen."
-      },
-      "en": {
-        "headline": "OpenAI and Anthropic say AI models found flaws in internet encryption",
-        "line": "Both labs are moving their own systems to post-quantum standards by mid-2027—a good prompt to check your own migration timeline."
-      },
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "lang": "en"
-        }
-      ],
-      "minutes": 2,
-      "paywall": false
-    },
-    {
-      "de": {
-        "headline": "Nvidia verschiebt Quartalsbericht und räumt Kontrollschwächen ein",
-        "line": "Nvidia meldet der SEC „wesentliche Schwächen“ in der Finanzkontrolle, prüft mögliche Verstöße gegen Exportregeln und gibt dem eigenen Management die Schuld."
-      },
-      "en": {
-        "headline": "Nvidia delays quarterly report, admits control weaknesses",
-        "line": "Nvidia's SEC notice blames senior management's “tone at the top,” flags possible export violations, and says earlier control assessments can't be relied on."
-      },
-      "sources": [
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-          "lang": "en"
-        }
-      ],
-      "minutes": 3,
-      "paywall": false
-    },
-    {
-      "de": {
-        "headline": "Bund ersetzt Confluence durch Open-Source-Wiki BlueSpice",
-        "line": "Nach OpenProject vergibt das ITZBund auch den Confluence-Ersatz – wichtig für dich, weil Jira und Confluence Data Center am 28.03.2029 enden."
+        "headline": "Bund ersetzt Confluence durch BlueSpice – nach Jira durch OpenProject",
+        "line": "Das ITZBund vergibt den Confluence-Ersatz an den Regensburger BlueSpice-Hersteller. Relevant, wenn du Atlassian Data Center nutzt: Es endet am 28.03.2029."
       },
       "en": {
         "headline": "German federal IT picks BlueSpice to replace Confluence",
-        "line": "After OpenProject for Jira, ITZBund chose an open-source wiki—worth a look, since Jira and Confluence Data Center reach end of life March 28, 2029."
+        "line": "After OpenProject for Jira, ITZBund now has an open-source wiki—worth a look if you run Atlassian Data Center, which ends March 28, 2029."
       },
       "sources": [
         {
@@ -95,12 +72,12 @@
     },
     {
       "de": {
-        "headline": "KI-Agenten: Wer für die Sicherheit verantwortlich ist, bleibt oft offen",
-        "line": "Cloudcomputing-Insider berichtet: Bei KI-Agenten ist oft ungeklärt, wer die Verantwortung für die Sicherheit trägt – prüfe, wie das bei dir geregelt ist."
+        "headline": "KI-Agenten: Verantwortung für Sicherheit bleibt oft ungeklärt",
+        "line": "CloudComputing-Insider berichtet: Bei KI-Agenten ist oft offen, wer für die Sicherheit zuständig ist – prüf, ob das bei dir geregelt ist."
       },
       "en": {
-        "headline": "AI agents: Security ownership often remains unclear",
-        "line": "Cloudcomputing-Insider reports that responsibility for securing AI agents often isn't settled—worth checking who owns it in your organization."
+        "headline": "AI agents: who owns security often stays unclear",
+        "line": "CloudComputing-Insider reports that responsibility for AI agent security often remains unassigned—worth checking whether someone owns it in your organization."
       },
       "sources": [
         {
@@ -114,12 +91,12 @@
     },
     {
       "de": {
-        "headline": "WEF: Bis 2032 22 % weniger Webentwickler, 16 % weniger Softwaretester",
-        "line": "Der Future of Jobs Report erwartet weltweit 89 Mio. neue Stellen netto – aber jeder siebte Beschäftigte bekommt keine nötige Weiterbildung."
+        "headline": "WEF: 22 % weniger Webentwickler bis 2032, Weiterbildungslücke wächst",
+        "line": "Der Future of Jobs Report zeigt: 64 von 100 Beschäftigten brauchen Weiterbildung, jeder Siebte geht leer aus – relevant für deine Teamplanung."
       },
       "en": {
-        "headline": "WEF sees 22% fewer web developers and 16% fewer testers by 2032",
-        "line": "The Future of Jobs Report expects 89 million net new jobs worldwide, but one in seven workers won't get the reskilling they need."
+        "headline": "WEF sees 22% fewer web developers by 2032 as skills gap grows",
+        "line": "The Future of Jobs Report says 64 in 100 workers need training and one in seven won’t get it—useful input for your team planning."
       },
       "sources": [
         {
@@ -130,41 +107,57 @@
       ],
       "minutes": 3,
       "paywall": false
+    },
+    {
+      "de": {
+        "headline": "US-Justizminister sieht nach Huang-Anhörungen keine Nvidia-Straftaten",
+        "line": "Todd Blanche nennt Nvidia einen „guten Unternehmensbürger“ – das Justizministerium untersucht aber weiter, wie Nvidia-Server nach China gelangen."
+      },
+      "en": {
+        "headline": "US attorney general sees no Nvidia crimes after Huang hearings",
+        "line": "Todd Blanche calls Nvidia a “good corporate citizen,” while the Justice Department keeps investigating how its servers end up in China."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+          "lang": "en"
+        }
+      ],
+      "minutes": 3,
+      "paywall": false
     }
   ],
   "calendar": [],
   "number": null,
   "used_ids": [
-    "11edfc5e842d7df5",
-    "1df613d9bd9b396b",
     "1eec5d675b864e02",
     "28e01a35db31b61b",
-    "2fa94739011e3587",
+    "2a38e38936a20da8",
+    "2db8d6a5ff585774",
+    "364ad2052b63126a",
+    "4d9fdb9ce501df09",
+    "4e02ed2490cfa889",
     "4e3a8ed43e49733c",
-    "654010f57f680cb3",
     "70c849bd1baceb54",
     "71430ecc648cb262",
     "72b96074a669e753",
+    "753c6a3120064da3",
     "79ba6ee54a20a2fa",
-    "7bbc7bca5d173b65",
-    "7c89af78b5969ddf",
     "819f28e69b8a52d5",
-    "845830466a13d187",
     "86b84fd37d6a12a7",
-    "87845b664c3e18c4",
     "96eb69c01fa88186",
-    "98c9154f138ce30a",
     "9ed20d42d186332f",
     "aa094c6772274c77",
     "aa5b75e9b0d9645b",
-    "b3ed4e37c67c66a2",
     "da76d1cea6097f37",
-    "db05f821087b71ce"
+    "db05f821087b71ce",
+    "fd22b2fef6180556"
   ],
   "stats": {
-    "items": 370,
-    "sources": 29,
-    "scored": 370,
+    "items": 354,
+    "sources": 28,
+    "scored": 353,
     "models": {
       "score": "claude-haiku-5-5",
       "select": "claude-opus-5-5",
@@ -175,7 +168,7 @@
       "subjects": "claude-opus-5-5"
     },
     "llm_calls": 25,
-    "input_tokens": 159579,
-    "output_tokens": 33554
+    "input_tokens": 155987,
+    "output_tokens": 32386
   }
 }

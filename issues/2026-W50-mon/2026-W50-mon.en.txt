@@ -3,36 +3,35 @@ December 7, 2026 · 2-minute read
 
 🔭 TOP STORY
 
-Copilot turns on Claude models in the EU (2 minute read)
-Copilot is enabling Claude models in the EU, Cloudcomputing-Insider reports. The report advises companies to set access rules now. The available text gives no further details on timing or settings.
-→ For you: Check your Copilot admin settings to see whether Claude models are already live for your users, and decide who may use them once privacy and procurement have reviewed the terms.
-- CloudComputing-Insider: https://www.cloudcomputing-insider.de/copilot-aktiviert-claude-modelle-in-der-eu-zugriff-jetzt-festlegen-a-fa35a1e70e6f1204650b8336d3966f41
+OpenAI and Anthropic say AI models found flaws in encryption (2 minute read)
+OpenAI and Anthropic say their unreleased models separately found weaknesses in cryptography that protects the internet. Their joint statement says the flaws sit in the underlying math but don’t affect NIST’s post-quantum standards and aren’t an immediate threat. They don’t name the affected algorithms. Both are pulling their own post-quantum migration forward to the first half of 2027, after NSA, CISA, and ONCD urged a rapid shift on December 2.
+→ For you: Get an inventory of where your systems rely on which encryption, and ask your cloud, VPN, and PKI vendors for their roadmap to NIST’s post-quantum standards—the NSA warns attackers may already be collecting encrypted data to decrypt later.
+- OpenAI: https://openai.com/index/joint-statement-recent-advances-cryptography
+- TechCrunch: https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat
+- The Decoder: https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade
+- The Verge: https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography
 
 ⚡ QUICK LINKS
 
-OpenAI and Anthropic say AI models found flaws in internet encryption (2 minute read)
-Both labs are moving their own systems to post-quantum standards by mid-2027—a good prompt to check your own migration timeline.
-https://openai.com/index/joint-statement-recent-advances-cryptography
-
-Nvidia delays quarterly report, admits control weaknesses (3 minute read)
-Nvidia's SEC notice blames senior management's “tone at the top,” flags possible export violations, and says earlier control assessments can't be relied on.
-https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues
-
 German federal IT picks BlueSpice to replace Confluence (2 minute read)
-After OpenProject for Jira, ITZBund chose an open-source wiki—worth a look, since Jira and Confluence Data Center reach end of life March 28, 2029.
+After OpenProject for Jira, ITZBund now has an open-source wiki—worth a look if you run Atlassian Data Center, which ends March 28, 2029.
 https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html
 
-AI agents: Security ownership often remains unclear (2 minute read)
-Cloudcomputing-Insider reports that responsibility for securing AI agents often isn't settled—worth checking who owns it in your organization.
+AI agents: who owns security often stays unclear (2 minute read)
+CloudComputing-Insider reports that responsibility for AI agent security often remains unassigned—worth checking whether someone owns it in your organization.
 https://www.cloudcomputing-insider.de/ki-agenten-verantwortung-fuer-sicherheit-bleibt-oft-ungeklaert-a-3ead55b0f348a66bdcdcdd0dccb65be0
 
-WEF sees 22% fewer web developers and 16% fewer testers by 2032 (3 minute read)
-The Future of Jobs Report expects 89 million net new jobs worldwide, but one in seven workers won't get the reskilling they need.
+WEF sees 22% fewer web developers by 2032 as skills gap grows (3 minute read)
+The Future of Jobs Report says 64 in 100 workers need training and one in seven won’t get it—useful input for your team planning.
 https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html
+
+US attorney general sees no Nvidia crimes after Huang hearings (3 minute read)
+Todd Blanche calls Nvidia a “good corporate citizen,” while the Justice Department keeps investigating how its servers end up in China.
+https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth
 
 --
 Questions or tips? Just reply to this email.
 Was Kontext forwarded to you? Sign up here: https://pm-michalik.de/newsletter
-Collected from 29 sources with 370 AI news items, selected and written with AI, every figure checked against the article text.
+Collected from 28 sources with 354 AI news items, selected and written with AI, every figure checked against the article text.
 Imprint: https://pm-michalik.de/imprint
 Unsubscribe: {{ unsubscribe }}

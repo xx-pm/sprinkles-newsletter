@@ -1,35 +1,36 @@
 {
   "dropped": [
-    "quick link GPT-6 Astra breaks into UK AISI's toughest simulated network without human help: English line: the $168 average cost per run is attached to 'OpenAI's models' generally. The sources give $168 only for GPT-6.2 Astra; GPT-6 Astra averaged $429 per run.; German line: 'im Mittel für 168 Dollar pro Lauf' is likewise attributed to the OpenAI models in general. The $168 average applies only to GPT-6.2 Astra; GPT-6 Astra averaged $429.",
-    "AI-driven attack campaign exploits React vulnerability, steals credentials from over 400 organisations, many in Germany: no readable source",
-    "quick link EU and eight corporations including ASML, SAP, Siemens and Mistral launch chip and industrial AI projects: English line says the Commission 'decides' next steps in March 2027, but the sources only say it will 'consider' (German: 'prüft') next steps then, not that it will decide.",
-    "Cloud and AI Development Act: warning of up to €73bn burden on electricity customers, benefiting US hyperscalers: no readable source"
+    "quick link Microsoft turns on Claude models in Copilot for EU tenants on 9 December, opt-out needed now: The claim that the article explains why readers should set access now ('der Beitrag zeigt, warum…' / 'here's why…') is unsupported. The source text contains only the title and cookie/consent boilerplate, with no article body giving reasons. Only the title's instruction 'Zugriff jetzt festlegen' is backed.",
+    "quick link EU and eight companies including ASML, SAP, Siemens and Mistral launch chip and industrial AI push: German line says the Commission 'entscheidet' (decides) in March 2027. The sources only say it will consider or review next steps then ('prüft die nächsten Schritte' / 'will consider next steps'), not that it will make a decision.",
+    "AI-driven attack campaign steals credentials from over 400 organisations via React vulnerability, many in Germany: no readable source",
+    "quick link OpenAI's revenue growth reportedly slows well below internal targets: figure 62 not found in sources",
+    "quick link Finanz Informatik: how the Sparkassen IT provider runs without external cloud and swaps AI models flexibly: The English line calls FI 'the IT provider for 190,000 savings bank staff'. The source's figure is 'rund 190.000' (around 190,000) employees who use the S-KIPilot assistant. It does not describe the size of FI's overall client base, so the figure is misattributed and the approximation is dropped."
   ],
   "notes": [
     "calendar: no entries for this week in config/calendar.yaml"
   ],
   "usage": {
     "calls": 25,
-    "input_tokens": 159579,
-    "output_tokens": 33554,
+    "input_tokens": 155987,
+    "output_tokens": 32386,
     "by_step": {
-      "score": 7,
+      "score": 6,
       "select": 1,
       "write": 1,
       "check": 8,
-      "quick": 7,
+      "quick": 8,
       "subjects": 1
     },
     "by_model": {
       "claude-haiku-5-5": {
-        "calls": 7,
-        "input_tokens": 70842,
-        "output_tokens": 25306
+        "calls": 6,
+        "input_tokens": 66972,
+        "output_tokens": 22055
       },
       "claude-opus-5-5": {
-        "calls": 18,
-        "input_tokens": 88737,
-        "output_tokens": 8248
+        "calls": 19,
+        "input_tokens": 89015,
+        "output_tokens": 10331
       }
     }
   }
