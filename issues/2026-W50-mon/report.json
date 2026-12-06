@@ -1,0 +1,36 @@
+{
+  "dropped": [
+    "quick link GPT-6 Astra breaks into UK AISI's toughest simulated network without human help: English line: the $168 average cost per run is attached to 'OpenAI's models' generally. The sources give $168 only for GPT-6.2 Astra; GPT-6 Astra averaged $429 per run.; German line: 'im Mittel für 168 Dollar pro Lauf' is likewise attributed to the OpenAI models in general. The $168 average applies only to GPT-6.2 Astra; GPT-6 Astra averaged $429.",
+    "AI-driven attack campaign exploits React vulnerability, steals credentials from over 400 organisations, many in Germany: no readable source",
+    "quick link EU and eight corporations including ASML, SAP, Siemens and Mistral launch chip and industrial AI projects: English line says the Commission 'decides' next steps in March 2027, but the sources only say it will 'consider' (German: 'prüft') next steps then, not that it will decide.",
+    "Cloud and AI Development Act: warning of up to €73bn burden on electricity customers, benefiting US hyperscalers: no readable source"
+  ],
+  "notes": [
+    "calendar: no entries for this week in config/calendar.yaml"
+  ],
+  "usage": {
+    "calls": 25,
+    "input_tokens": 159579,
+    "output_tokens": 33554,
+    "by_step": {
+      "score": 7,
+      "select": 1,
+      "write": 1,
+      "check": 8,
+      "quick": 7,
+      "subjects": 1
+    },
+    "by_model": {
+      "claude-haiku-5-5": {
+        "calls": 7,
+        "input_tokens": 70842,
+        "output_tokens": 25306
+      },
+      "claude-opus-5-5": {
+        "calls": 18,
+        "input_tokens": 88737,
+        "output_tokens": 8248
+      }
+    }
+  }
+}

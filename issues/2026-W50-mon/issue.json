@@ -1,0 +1,181 @@
+{
+  "key": "2026-W50-mon",
+  "edition": "monday",
+  "week": 50,
+  "send_date": "2026-12-07",
+  "period_start": "2026-12-02",
+  "period_end": "2026-12-06",
+  "subject_de": "KW 50: Claude in Copilot EU 🇪🇺, KI knackt Verschlüsselung 🔐, Nvidia verschiebt Zahlen 📉",
+  "subject_en": "CW 50: Claude in EU Copilot 🇪🇺, AI finds encryption flaws 🔐, Nvidia delays report 📉",
+  "preheader_de": "Copilot aktiviert Claude-Modelle in der EU.",
+  "preheader_en": "Copilot is enabling Claude models in the EU, Cloudcomputing-Insider reports.",
+  "take_de": "",
+  "take_en": "",
+  "stories": [
+    {
+      "section": "sovereign",
+      "de": {
+        "headline": "Copilot schaltet Claude-Modelle in der EU frei",
+        "what": "Copilot aktiviert Claude-Modelle in der EU. Das berichtet Cloudcomputing-Insider. Der Bericht rät Unternehmen, den Zugriff darauf jetzt festzulegen. Weitere Details zu Zeitplan und Einstellungen nennt der verfügbare Text nicht.",
+        "meaning": "Prüf in deiner Copilot-Verwaltung, ob Claude-Modelle für deine Nutzer schon aktiv sind, und leg fest, wer sie nutzen darf – nachdem Datenschutz und Einkauf die Bedingungen geprüft haben."
+      },
+      "en": {
+        "headline": "Copilot turns on Claude models in the EU",
+        "what": "Copilot is enabling Claude models in the EU, Cloudcomputing-Insider reports. The report advises companies to set access rules now. The available text gives no further details on timing or settings.",
+        "meaning": "Check your Copilot admin settings to see whether Claude models are already live for your users, and decide who may use them once privacy and procurement have reviewed the terms."
+      },
+      "sources": [
+        {
+          "name": "CloudComputing-Insider",
+          "url": "https://www.cloudcomputing-insider.de/copilot-aktiviert-claude-modelle-in-der-eu-zugriff-jetzt-festlegen-a-fa35a1e70e6f1204650b8336d3966f41",
+          "lang": "de"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    }
+  ],
+  "quick_links": [
+    {
+      "de": {
+        "headline": "OpenAI und Anthropic: KI-Modelle finden Schwächen in Verschlüsselung",
+        "line": "Beide stellen eigene Systeme bis Mitte 2027 auf Post-Quanten-Kryptografie um – ein Anlass, deinen eigenen Migrationsplan zu prüfen."
+      },
+      "en": {
+        "headline": "OpenAI and Anthropic say AI models found flaws in internet encryption",
+        "line": "Both labs are moving their own systems to post-quantum standards by mid-2027—a good prompt to check your own migration timeline."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "lang": "en"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "Nvidia verschiebt Quartalsbericht und räumt Kontrollschwächen ein",
+        "line": "Nvidia meldet der SEC „wesentliche Schwächen“ in der Finanzkontrolle, prüft mögliche Verstöße gegen Exportregeln und gibt dem eigenen Management die Schuld."
+      },
+      "en": {
+        "headline": "Nvidia delays quarterly report, admits control weaknesses",
+        "line": "Nvidia's SEC notice blames senior management's “tone at the top,” flags possible export violations, and says earlier control assessments can't be relied on."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+          "lang": "en"
+        }
+      ],
+      "minutes": 3,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "Bund ersetzt Confluence durch Open-Source-Wiki BlueSpice",
+        "line": "Nach OpenProject vergibt das ITZBund auch den Confluence-Ersatz – wichtig für dich, weil Jira und Confluence Data Center am 28.03.2029 enden."
+      },
+      "en": {
+        "headline": "German federal IT picks BlueSpice to replace Confluence",
+        "line": "After OpenProject for Jira, ITZBund chose an open-source wiki—worth a look, since Jira and Confluence Data Center reach end of life March 28, 2029."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "KI-Agenten: Wer für die Sicherheit verantwortlich ist, bleibt oft offen",
+        "line": "Cloudcomputing-Insider berichtet: Bei KI-Agenten ist oft ungeklärt, wer die Verantwortung für die Sicherheit trägt – prüfe, wie das bei dir geregelt ist."
+      },
+      "en": {
+        "headline": "AI agents: Security ownership often remains unclear",
+        "line": "Cloudcomputing-Insider reports that responsibility for securing AI agents often isn't settled—worth checking who owns it in your organization."
+      },
+      "sources": [
+        {
+          "name": "CloudComputing-Insider",
+          "url": "https://www.cloudcomputing-insider.de/ki-agenten-verantwortung-fuer-sicherheit-bleibt-oft-ungeklaert-a-3ead55b0f348a66bdcdcdd0dccb65be0",
+          "lang": "de"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "WEF: Bis 2032 22 % weniger Webentwickler, 16 % weniger Softwaretester",
+        "line": "Der Future of Jobs Report erwartet weltweit 89 Mio. neue Stellen netto – aber jeder siebte Beschäftigte bekommt keine nötige Weiterbildung."
+      },
+      "en": {
+        "headline": "WEF sees 22% fewer web developers and 16% fewer testers by 2032",
+        "line": "The Future of Jobs Report expects 89 million net new jobs worldwide, but one in seven workers won't get the reskilling they need."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 3,
+      "paywall": false
+    }
+  ],
+  "calendar": [],
+  "number": null,
+  "used_ids": [
+    "11edfc5e842d7df5",
+    "1df613d9bd9b396b",
+    "1eec5d675b864e02",
+    "28e01a35db31b61b",
+    "2fa94739011e3587",
+    "4e3a8ed43e49733c",
+    "654010f57f680cb3",
+    "70c849bd1baceb54",
+    "71430ecc648cb262",
+    "72b96074a669e753",
+    "79ba6ee54a20a2fa",
+    "7bbc7bca5d173b65",
+    "7c89af78b5969ddf",
+    "819f28e69b8a52d5",
+    "845830466a13d187",
+    "86b84fd37d6a12a7",
+    "87845b664c3e18c4",
+    "96eb69c01fa88186",
+    "98c9154f138ce30a",
+    "9ed20d42d186332f",
+    "aa094c6772274c77",
+    "aa5b75e9b0d9645b",
+    "b3ed4e37c67c66a2",
+    "da76d1cea6097f37",
+    "db05f821087b71ce"
+  ],
+  "stats": {
+    "items": 370,
+    "sources": 29,
+    "scored": 370,
+    "models": {
+      "score": "claude-haiku-5-5",
+      "select": "claude-opus-5-5",
+      "write": "claude-opus-5-5",
+      "quick": "claude-opus-5-5",
+      "number": "claude-opus-5-5",
+      "check": "claude-opus-5-5",
+      "subjects": "claude-opus-5-5"
+    },
+    "llm_calls": 25,
+    "input_tokens": 159579,
+    "output_tokens": 33554
+  }
+}
