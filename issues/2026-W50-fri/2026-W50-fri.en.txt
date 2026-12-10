@@ -1,0 +1,104 @@
+Kontext · CW 50 · Week in review
+December 11, 2026 · 5-minute read
+
+🏢 MARKET AND COMPANIES
+
+Nvidia files late 10-Q and warns of material export fines (4 minute read)
+Nvidia filed its delayed quarterly report with the SEC on Wednesday, just inside the grace period. The numbers hold: $115.8B in revenue and $65.3B in net profit. But Nvidia says its internal financial controls can no longer be relied upon. It calls material fines over shipments to one customer via Taiwan reasonably possible, and TechCrunch counts 11 risk factors, up from three—including up to $118B in guarantees for neoclouds and data centers.
+→ For you: If you rent or plan GPU capacity from neoclouds, check the provider’s financial footing and your exit terms—Nvidia now names their fundraising trouble as a live risk.
+- TechCrunch: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business
+- heise: https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html
+- Handelsblatt: https://www.handelsblatt.com/technik/ki/ki-nvidia-legt-quartalsbericht-vor-huangs-grundgehalt-sinkt-auf-einen-dollar/100276553.html
+- t3n: https://t3n.de/news/nvidia-chipkonzern-huang-gehalt-strafen-1777880
+
+VMware, SAP, Oracle: many CIOs want out, few actually leave (6 minute read)
+More IT leaders are putting VMware, SAP ERP, and Oracle Java on their replacement lists, CIO.de reports. The drivers: rising license costs, ending support such as SAP ECC, and cheaper in-house builds with AI coding. Gartner says about 22% of IT leaders are rethinking core systems like ERP and CRM. But in a CloudBolt survey, 86% said they're cutting VMware use—only 2% had moved three quarters of their environment.
+→ For you: Before your next notice period, price a switch including integrations, parallel operation, and downtime—a credible exit plan is your strongest lever in negotiations, even if you stay.
+- CIO: https://www.cio.de/article/4252085/vmware-sap-und-co-warum-cios-die-abloesung-so-schwer-fallt.html
+
+☁️ SOVEREIGN CLOUD AND AI
+
+EU and eight companies back chip and industrial AI projects (1 minute read)
+The EU and eight European companies are backing eight projects in chips, computing infrastructure, and industrial AI. Reuters reports that Ursula von der Leyen and the CEOs of ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, and Siemens endorsed them on December 2 in Paris. The only named project is an industry-funded chip design firm, with first designs due by 2028. Funding and backers are undisclosed, but the companies estimate up to €150B a year in added economic output from 2030 to 2035.
+→ For you: Nothing changes in your cloud or AI contracts yet—but watch whether SAP, Siemens, or Mistral turn this into concrete European offerings, especially once the Commission reviews next steps in March 2027.
+- The Decoder: https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china
+- The Decoder: https://the-decoder.de/eu-und-acht-konzerne-wollen-mit-chip-und-ki-offensive-zu-usa-und-china-aufschliessen
+
+Telekom’s Nutanix hybrid cloud now targets agencies and KRITIS (2 minute read)
+Telekom Deutschland has put “Hybrid IT Powered by Nutanix” on general sale after pilot customers tested it since last year. Beyond mid-sized firms, it targets large enterprises, critical infrastructure operators, and public agencies. Workloads can run on-prem, in T Cloud, on AWS, or on Azure—and move between them. Telekom gives no prices and leans on rental models that bundle hardware, Nutanix licenses, and services.
+→ For you: If you’re re-tendering virtualization or need a European-law option for sensitive data, request a quote and check rental pricing, contract term, and exit terms.
+- heise: https://www.heise.de/news/Telekom-und-Nutanix-Hybrid-Cloud-Angebot-jetzt-auch-fuer-Behoerden-und-KRITIS-11553277.html
+
+⚖️ REGULATION AND SECURITY
+
+Anthropic bars Claude from research on breaking encryption (2 minute read)
+Anthropic now prohibits using Claude to develop new ways to break widely used cryptography. The rule covers Opus 5.5, Fable 5.2, and Mythos 5.2 and applies to all users—including verified security researchers. It follows findings by Anthropic and OpenAI, whose unreleased models found flaws in cryptography; the New York Times says in elliptic curve cryptography. Both say there's no immediate public threat and NIST's post-quantum standards aren't affected.
+→ For you: Have your security team map where your systems rely on elliptic curve cryptography and give the move to post-quantum algorithms a firm slot on the roadmap.
+- The Verge: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+- TechCrunch: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption
+- heise: https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html
+
+Microsoft calls for binding AI laws and cloud customer checks (3 minute read)
+Microsoft wants legal limits on the most dangerous AI capabilities and government evaluations of frontier models. President Brad Smith framed the five-point plan bluntly: “Humanity has lost control, collectively, over the AI we have created.” Cloud providers should check, like banks, who accesses frontier-scale compute or high-risk model capabilities. Critical AI incidents should reach authorities within 72 hours, and Microsoft wants Congress to pass laws by summer 2027.
+→ For you: The proposal targets the US, but it's worth clarifying now who in your company would spot and report an AI incident fast—Microsoft puts that duty on the operator once a system is live.
+- TechCrunch: https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers
+- The Verge: https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
+- heise: https://www.heise.de/news/KI-Sicherheit-Microsoft-fordert-Kundenpruefung-bei-Cloud-Anbietern-11554621.html
+- t3n: https://t3n.de/news/microsoft-warnt-ki-systeme-sprache-menschen-nicht-verstehen-1777635
+
+🛠️ TECHNOLOGY AND TOOLS
+
+Google rolls out Gemini business agent with Claude and OpenAI models (3 minute read)
+Google started a phased global rollout of its Gemini agent for businesses on Wednesday. The agent works inside Workspace, pulls from company data, and connects to Microsoft 365, Jira, Salesforce, ServiceNow, and Slack. Admins can switch on Anthropic's Claude models, and OpenAI models are set to follow soon. New “Minis” agents handle routine work like client briefings and expense tracking—team Minis get their own Workspace accounts.
+→ For you: If your company runs Workspace, decide before the rollout who may enable Claude or OpenAI models and which data the agent and team Minis can reach—each added model brings another provider into your data flow.
+- heise: https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html
+- The Decoder: https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates
+- The Decoder: https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein
+- The Verge: https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
+
+OpenAI, Microsoft, Nvidia and Notion back shared agent context (1 minute read)
+OpenAI, Microsoft, Nvidia, and Notion committed in an open letter to “Interoperable Context” standards. The goal: AI agents share skills, plugins, instructions, and knowledge across platforms, so users can switch agents without re-teaching them. They’ll extend existing efforts like the Model Context Protocol and AGENTS.md and build new standards where none exist. Conversation history, memories, and internal data can stay private, the letter says.
+→ For you: When you pick agent platforms, check whether skills and instructions live in open formats like MCP or AGENTS.md—that lowers vendor lock-in—and check where shared context would be stored.
+- The Verge: https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+- heise: https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html
+
+🧭 LEADERSHIP AND CAREER
+
+Anthropic guide: check if simple code works before building an agent (1 minute read)
+Anthropic published a guide on taking AI agents from idea to production, based on its customer work. Teams can build a prototype in a few days, but production takes much longer, especially in regulated industries. The biggest delays come from system access, security reviews, and expert testing and sign-off. Anthropic proposes five phases and recommends testing with real production data alongside the live system.
+→ For you: Before your team builds its next agent, ask the guide's first question—would simple code do the job? Also set acceptance criteria, a security review, and a named operations owner up front.
+- The Decoder: https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent
+- The Decoder: https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht
+
+🔢 NUMBER OF THE WEEK: 39%
+of DSAG members surveyed use AI tools daily for SAP work, and another 29% do so several times a week. That's from a joint survey by the SAP user groups DSAG, ASUG, UKISUG, and JSUG, with 453 DSAG respondents. Only 16% feel well or very well prepared for future work with SAP.
+- Computerwoche: https://www.computerwoche.de/article/4256915/sap-teams-nutzen-ki-und-fuhlen-sich-kaum-vorbereitet.html
+
+⚡ QUICK LINKS
+
+Austria’s VÖSI publishes a digital sovereignty framework for procurement (2 minute read)
+A “Sovereignty Bill of Materials” and scoring model help you assess IT product dependencies before buying, with a standard question set for tenders.
+https://www.heise.de/news/Oesterreich-Framework-fuer-digitale-Souveraenitaet-11553851.html
+
+US firms blamed AI for 28% of November job cuts (2 minute read)
+Challenger counted 20,992 AI-attributed cuts in November, but 59% of surveyed HR leaders admit they exaggerate AI’s role—useful context when your board asks.
+https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver
+
+BaFin sets post-quantum crypto deadlines for banks (2 minute read)
+BaFin wants a board-approved roadmap by mid-2027 and critical systems migrated by end of 2030—enforced through DORA audits, with crypto agility required.
+https://t3n.de/news/quantencomputer-bedrohen-banken-bafin-fordert-schnelles-handeln-1777448
+
+HP's new EliteBooks offload AI agents to idle PCs on your network (3 minute read)
+Adaptive Compute shifts agent workloads to free nodes or the cloud under admin token budgets—but the EliteBook X G3 ships March 2027 at the earliest.
+https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html
+
+Running local AI models yourself: hardware, costs, sandboxing (5 minute read)
+c’t editor Jan Mahn breaks it down: a rented Hetzner GPU server costs €1,500–1,800 a month, so owning pays off after roughly 24 months.
+https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html
+
+--
+Questions or tips? Just reply to this email.
+Was Kontext forwarded to you? Sign up here: https://pm-michalik.de/newsletter
+Collected from 30 sources with 806 AI news items, selected and written with AI, every figure checked against the article text.
+Imprint: https://pm-michalik.de/imprint
+Unsubscribe: {{ unsubscribe }}

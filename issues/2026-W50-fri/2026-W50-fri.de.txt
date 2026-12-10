@@ -1,0 +1,104 @@
+Kontext · KW 50 · Wochenrückblick
+11. Dezember 2026 · 5 Minuten Lesezeit
+
+🏢 MARKT & UNTERNEHMEN
+
+Nvidia reicht Bericht nach und rechnet mit möglichen Exportstrafen (4 Min. Lesezeit)
+Nvidia hat seinen verspäteten Quartalsbericht am Mittwoch knapp innerhalb der Nachfrist bei der SEC eingereicht. Die Zahlen bleiben: 115,8 Mrd. US-Dollar Umsatz und 65,3 Mrd. US-Dollar Nettogewinn. Die internen Finanzkontrollen gelten aber nicht mehr als verlässlich. Wegen Lieferungen an einen Kunden über Taiwan hält Nvidia erhebliche Strafen für möglich, und laut TechCrunch stehen im Bericht elf Risikofaktoren statt drei – darunter Garantien für Neoclouds und Rechenzentren bis 118 Mrd. US-Dollar.
+→ Für dich: Wenn du GPU-Kapazität bei Neoclouds mietest oder planst, prüf die finanzielle Stabilität des Anbieters und die Ausstiegsklauseln im Vertrag – Nvidia nennt deren Finanzierungsprobleme jetzt offen als Risiko.
+- TechCrunch: https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business
+- heise: https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html
+- Handelsblatt: https://www.handelsblatt.com/technik/ki/ki-nvidia-legt-quartalsbericht-vor-huangs-grundgehalt-sinkt-auf-einen-dollar/100276553.html
+- t3n: https://t3n.de/news/nvidia-chipkonzern-huang-gehalt-strafen-1777880
+
+VMware, SAP, Oracle: Viele wollen raus, kaum jemand wechselt (6 Min. Lesezeit)
+Laut CIO.de setzen immer mehr IT-Leiter VMware, SAP-ERP und Oracles Java auf ihre Ablöseliste. Die Treiber sind steigende Lizenzkosten, auslaufender Support wie bei SAP ECC und günstigere Eigenentwicklung mit KI-Coding. Laut Gartner überdenken rund 22 % der IT-Leiter Kernsysteme wie ERP und CRM. Doch in einer CloudBolt-Umfrage wollten 86 % ihre VMware-Nutzung reduzieren – nur 2 % hatten drei Viertel ihrer Umgebung verlagert.
+→ Für dich: Rechne vor der nächsten Kündigungsfrist durch, was ein Wechsel mit Integrationen, Parallelbetrieb und Ausfalltagen wirklich kostet – ein glaubwürdiger Exit-Plan stärkt deine Verhandlung, auch wenn du bleibst.
+- CIO: https://www.cio.de/article/4252085/vmware-sap-und-co-warum-cios-die-abloesung-so-schwer-fallt.html
+
+☁️ SOUVERÄNE CLOUD & KI
+
+EU und acht Konzerne starten Chip- und Industrie-KI-Projekte (1 Min. Lesezeit)
+Die EU und acht europäische Konzerne unterstützen acht Projekte für Chips, Recheninfrastruktur und Industrie-KI. Laut Reuters stellten sich Ursula von der Leyen und die Chefs von ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP und Siemens am 2.12.2026 in Paris dahinter. Benannt ist bisher nur eine von der Industrie finanzierte Chip-Design-Firma, die bis 2028 erste Entwürfe liefern soll. Finanzierung und Geldgeber bleiben offen, die Konzerne erwarten bis zu 150 Mrd. € mehr Wirtschaftsleistung pro Jahr zwischen 2030 und 2035.
+→ Für dich: Kurzfristig ändert das nichts an deinen Cloud- und KI-Verträgen – beobachte aber, ob SAP, Siemens oder Mistral daraus konkrete europäische Angebote ableiten, spätestens wenn die Kommission im März 2027 die nächsten Schritte prüft.
+- The Decoder: https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china
+- The Decoder: https://the-decoder.de/eu-und-acht-konzerne-wollen-mit-chip-und-ki-offensive-zu-usa-und-china-aufschliessen
+
+Telekom und Nutanix starten Hybrid Cloud für Behörden und KRITIS (2 Min. Lesezeit)
+Telekom Deutschland verkauft „Hybrid IT Powered by Nutanix“ ab sofort regulär – nach einer Pilotphase seit dem Vorjahr. Neben dem Mittelstand zielt das Angebot auf Großunternehmen, KRITIS-Betreiber und Behörden. Daten und Anwendungen liegen wahlweise im eigenen Rechenzentrum, in der T Cloud, bei AWS oder Azure, und der Standort lässt sich wechseln. Preise nennt die Telekom nicht, sie setzt auf Mietmodelle aus Hardware, Nutanix-Lizenzen und Services.
+→ Für dich: Wenn du Virtualisierung neu ausschreibst oder einen Betrieb nach europäischem Recht für Daten mit hohem Schutzbedarf suchst, hol ein Angebot ein und prüfe Mietpreis, Laufzeit und Exit-Bedingungen.
+- heise: https://www.heise.de/news/Telekom-und-Nutanix-Hybrid-Cloud-Angebot-jetzt-auch-fuer-Behoerden-und-KRITIS-11553277.html
+
+⚖️ REGULIERUNG & SICHERHEIT
+
+Anthropic sperrt Claude für Angriffe auf gängige Verschlüsselung (2 Min. Lesezeit)
+Anthropic verbietet, Claude für neue Methoden zum Brechen weitverbreiteter Kryptografie zu nutzen. Die Regel gilt für Opus 5.5, Fable 5.2 und Mythos 5.2 und für alle Kunden – auch für verifizierte Sicherheitsforscher. Hintergrund: Anthropic und OpenAI fanden mit unveröffentlichten Modellen Lücken in Kryptografie, laut New York Times in Elliptic-Curve-Verfahren. Beide sehen keine unmittelbare Gefahr, die Post-Quanten-Standards des NIST seien nicht betroffen.
+→ Für dich: Lass dein Security-Team prüfen, wo eure Systeme auf Elliptic-Curve-Kryptografie setzen, und gib dem Umstieg auf Post-Quanten-Verfahren einen festen Platz in der Roadmap.
+- The Verge: https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research
+- TechCrunch: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption
+- heise: https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html
+
+Microsoft fordert KI-Gesetze und Kundenprüfung bei Cloud-Anbietern (3 Min. Lesezeit)
+Microsoft fordert gesetzliche Grenzen für die gefährlichsten KI-Fähigkeiten und staatliche Prüfungen von Frontier-Modellen. Präsident Brad Smith begründet den Fünf-Punkte-Plan drastisch: „Die Menschheit hat die Kontrolle über die KI verloren.“ Cloud-Anbieter sollen wie Banken prüfen, wer Rechenleistung im Frontier-Maßstab oder riskante Modellfähigkeiten nutzt. Kritische KI-Vorfälle sollen binnen 72 Stunden an Behörden gehen, die Gesetze soll der US-Kongress bis Sommer 2027 verabschieden.
+→ Für dich: Der Vorschlag zielt auf die USA, doch du kannst schon jetzt klären, wer in deinem Haus einen KI-Vorfall erkennt und schnell meldet – im laufenden Betrieb sieht Microsoft die Meldepflicht beim Betreiber.
+- TechCrunch: https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers
+- The Verge: https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety
+- heise: https://www.heise.de/news/KI-Sicherheit-Microsoft-fordert-Kundenpruefung-bei-Cloud-Anbietern-11554621.html
+- t3n: https://t3n.de/news/microsoft-warnt-ki-systeme-sprache-menschen-nicht-verstehen-1777635
+
+🛠️ TECHNIK & TOOLS
+
+Google öffnet Gemini-Agenten für Firmen – mit Claude und OpenAI (3 Min. Lesezeit)
+Google schaltet seinen Gemini-Agenten für Unternehmen seit Mittwoch schrittweise weltweit frei. Der Agent arbeitet in Workspace, greift auf Firmendaten zu und verbindet sich mit Microsoft 365, Jira, Salesforce, ServiceNow und Slack. Administratoren können Anthropics Claude freischalten, OpenAI-Modelle sollen in Kürze folgen. Neue „Minis“ erledigen Routinearbeit wie Kundenbriefings – Team-Minis bekommen eigene Workspace-Konten.
+→ Für dich: Wenn dein Unternehmen Workspace nutzt, leg vor dem Rollout fest, wer Claude- oder OpenAI-Modelle freischalten darf und auf welche Daten Agent und Team-Minis zugreifen – jedes weitere Modell bringt einen weiteren Anbieter in deinen Datenfluss.
+- heise: https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html
+- The Decoder: https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates
+- The Decoder: https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein
+- The Verge: https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis
+
+OpenAI, Microsoft, Nvidia und Notion wollen Agenten-Kontext teilen (1 Min. Lesezeit)
+OpenAI, Microsoft, Nvidia und Notion haben sich in einem offenen Brief zu „Interoperable Context“-Standards bekannt. KI-Agenten sollen Skills, Plug-ins, Anweisungen und Wissen untereinander austauschen können. Bestehende Ansätze wie Model Context Protocol und AGENTS.md wollen sie ausbauen, fehlende Standards gemeinsam entwickeln. Gesprächsverläufe, Memories und interne Daten sollen laut Brief privat bleiben können.
+→ Für dich: Achte bei der Auswahl von Agenten-Plattformen darauf, ob Skills und Anweisungen in offenen Formaten wie MCP oder AGENTS.md vorliegen – das senkt die Bindung an einen Anbieter, und du prüfst zugleich, wo geteilter Kontext gespeichert wird.
+- The Verge: https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+- heise: https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html
+
+🧭 FÜHRUNG & KARRIERE
+
+Anthropic-Leitfaden: Erst prüfen, ob einfacher Code statt Agent reicht (1 Min. Lesezeit)
+Anthropic hat einen Leitfaden veröffentlicht, wie Unternehmen KI-Agenten in den Live-Betrieb bringen. Ein Prototyp steht laut Anthropic in wenigen Tagen. Der Weg in die Produktion dauert deutlich länger, besonders in regulierten Branchen. Zeit kosten vor allem Systemzugriffe, Sicherheitsprüfungen und Freigaben durch Fachexperten.
+→ Für dich: Bevor dein Team den nächsten Agenten baut, kläre die erste Frage des Leitfadens: Reicht einfacher Code? Lege außerdem Abnahmekriterien, Sicherheitsprüfung und einen festen Verantwortlichen für den Betrieb vorab fest.
+- The Decoder: https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent
+- The Decoder: https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht
+
+🔢 ZAHL DER WOCHE: 39 %
+der befragten DSAG-Mitglieder setzen täglich KI-Tools bei SAP-Aufgaben ein, weitere 29 % mehrmals pro Woche. Das zeigt eine gemeinsame Umfrage der SAP-Anwendergruppen DSAG, ASUG, UKISUG und JSUG, an der 453 DSAG-Mitglieder teilnahmen. Gut oder sehr gut vorbereitet auf die künftige Arbeit mit SAP fühlen sich nur 16 %.
+- Computerwoche: https://www.computerwoche.de/article/4256915/sap-teams-nutzen-ki-und-fuhlen-sich-kaum-vorbereitet.html
+
+⚡ QUICK LINKS
+
+Österreich: VÖSI legt Framework für digitale Souveränität vor (2 Min. Lesezeit)
+Eine „Sovereignty Bill of Materials“ und ein Scoring-Modell zeigen Abhängigkeiten von IT-Produkten schon vor der Beschaffung – mit Fragenkatalog für Ausschreibungen.
+https://www.heise.de/news/Oesterreich-Framework-fuer-digitale-Souveraenitaet-11553851.html
+
+US-Firmen nennen KI bei 28 % der Entlassungen im November (2 Min. Lesezeit)
+Challenger zählt 20.992 Stellenstreichungen mit KI als Grund, doch 59 % befragter Personalverantwortlicher bauschen die Rolle von KI nach eigener Aussage auf.
+https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver
+
+Bafin setzt Banken Fristen für Post-Quanten-Kryptografie (2 Min. Lesezeit)
+Die Bafin will bis Mitte 2027 eine vom Vorstand genehmigte Roadmap und kritische Systeme bis Ende 2030 umgestellt sehen – geprüft wird über Dora.
+https://t3n.de/news/quantencomputer-bedrohen-banken-bafin-fordert-schnelles-handeln-1777448
+
+HP verlagert KI-Agenten vom Notebook auf freie Rechner im Netz (3 Min. Lesezeit)
+Adaptive Compute verschiebt Agenten auf freie Geräte im Firmennetz oder in die Cloud; Admins setzen Token-Budgets – die EliteBooks kommen frühestens im März 2027.
+https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html
+
+Lokale KI-Modelle selbst betreiben: Hardware, Kosten, Sandbox (5 Min. Lesezeit)
+c’t-Redakteur Jan Mahn rechnet vor: GPU-Server bei Hetzner kostet 1.500–1.800 € im Monat, eigene Hardware lohnt sich nach knapp 24 Monaten.
+https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html
+
+--
+Fragen oder Hinweise? Antworte einfach auf diese Mail.
+Wurde dir Kontext weitergeleitet? Hier anmelden: https://pm-michalik.de/newsletter
+Gesammelt aus 30 Quellen mit 806 KI-Meldungen, ausgewählt und geschrieben mit KI, jede Zahl gegen den Artikeltext geprüft.
+Impressum: https://pm-michalik.de/imprint
+Abmelden: {{ unsubscribe }}

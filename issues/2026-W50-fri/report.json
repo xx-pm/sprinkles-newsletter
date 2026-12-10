@@ -1,0 +1,34 @@
+{
+  "dropped": [
+    "OpenAI's revenue growth reportedly slows sharply: German headline says revenue was '20 %' below expectations. The source says 'knapp 20 Prozent' (just under 20%), and the headline drops that qualifier. It also says 'Umsatz' where the source refers to annualized (hochgerechneter) revenue.",
+    "Microsoft activates Anthropic's Claude models in Copilot for EU tenants on 9 December: decide on access now: figure 2025 not found in sources",
+    "quick link AI attack tool Artex breaks into German companies in under 30 minutes: German line: 'Eye Security prüfte rund 1.200 Kunden mit KI-Agenten: 66 % hatten Lücken' conflates two figures. The source says about 1,200 customers were checked in total, about 30% of them in Germany. The 66% (two in three) applies only to the examined companies in Germany, not to all 1,200 customers."
+  ],
+  "notes": [],
+  "usage": {
+    "calls": 51,
+    "input_tokens": 339379,
+    "output_tokens": 73662,
+    "by_step": {
+      "score": 14,
+      "select": 1,
+      "write": 11,
+      "check": 17,
+      "quick": 6,
+      "number": 1,
+      "subjects": 1
+    },
+    "by_model": {
+      "claude-haiku-5-5": {
+        "calls": 14,
+        "input_tokens": 151690,
+        "output_tokens": 45768
+      },
+      "claude-opus-5-5": {
+        "calls": 37,
+        "input_tokens": 187689,
+        "output_tokens": 27894
+      }
+    }
+  }
+}

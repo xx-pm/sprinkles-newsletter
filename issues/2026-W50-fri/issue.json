@@ -1,0 +1,454 @@
+{
+  "key": "2026-W50-fri",
+  "edition": "friday",
+  "week": 50,
+  "send_date": "2026-12-11",
+  "period_start": "2026-12-03",
+  "period_end": "2026-12-10",
+  "subject_de": "KW 50: Nvidia drohen Exportstrafen 💸, Wechsel weg von VMware 🔒, EU-Chipprojekte 🇪🇺",
+  "subject_en": "CW 50: Nvidia export fines 💸, CIOs stuck with VMware 🔒, EU chip projects 🇪🇺",
+  "preheader_de": "Nvidia hat seinen verspäteten Quartalsbericht am Mittwoch knapp innerhalb der Nachfrist bei der SEC eingereicht.",
+  "preheader_en": "Nvidia filed its delayed quarterly report with the SEC on Wednesday, just inside the grace period.",
+  "take_de": "",
+  "take_en": "",
+  "stories": [
+    {
+      "section": "market",
+      "de": {
+        "headline": "Nvidia reicht Bericht nach und rechnet mit möglichen Exportstrafen",
+        "what": "Nvidia hat seinen verspäteten Quartalsbericht am Mittwoch knapp innerhalb der Nachfrist bei der SEC eingereicht. Die Zahlen bleiben: 115,8 Mrd. US-Dollar Umsatz und 65,3 Mrd. US-Dollar Nettogewinn. Die internen Finanzkontrollen gelten aber nicht mehr als verlässlich. Wegen Lieferungen an einen Kunden über Taiwan hält Nvidia erhebliche Strafen für möglich, und laut TechCrunch stehen im Bericht elf Risikofaktoren statt drei – darunter Garantien für Neoclouds und Rechenzentren bis 118 Mrd. US-Dollar.",
+        "meaning": "Wenn du GPU-Kapazität bei Neoclouds mietest oder planst, prüf die finanzielle Stabilität des Anbieters und die Ausstiegsklauseln im Vertrag – Nvidia nennt deren Finanzierungsprobleme jetzt offen als Risiko."
+      },
+      "en": {
+        "headline": "Nvidia files late 10-Q and warns of material export fines",
+        "what": "Nvidia filed its delayed quarterly report with the SEC on Wednesday, just inside the grace period. The numbers hold: $115.8B in revenue and $65.3B in net profit. But Nvidia says its internal financial controls can no longer be relied upon. It calls material fines over shipments to one customer via Taiwan reasonably possible, and TechCrunch counts 11 risk factors, up from three—including up to $118B in guarantees for neoclouds and data centers.",
+        "meaning": "If you rent or plan GPU capacity from neoclouds, check the provider’s financial footing and your exit terms—Nvidia now names their fundraising trouble as a live risk."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+          "lang": "en"
+        },
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html",
+          "lang": "de"
+        },
+        {
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/technik/ki/ki-nvidia-legt-quartalsbericht-vor-huangs-grundgehalt-sinkt-auf-einen-dollar/100276553.html",
+          "lang": "de"
+        },
+        {
+          "name": "t3n",
+          "url": "https://t3n.de/news/nvidia-chipkonzern-huang-gehalt-strafen-1777880",
+          "lang": "de"
+        }
+      ],
+      "minutes": 4,
+      "paywall": false
+    },
+    {
+      "section": "market",
+      "de": {
+        "headline": "VMware, SAP, Oracle: Viele wollen raus, kaum jemand wechselt",
+        "what": "Laut CIO.de setzen immer mehr IT-Leiter VMware, SAP-ERP und Oracles Java auf ihre Ablöseliste. Die Treiber sind steigende Lizenzkosten, auslaufender Support wie bei SAP ECC und günstigere Eigenentwicklung mit KI-Coding. Laut Gartner überdenken rund 22 % der IT-Leiter Kernsysteme wie ERP und CRM. Doch in einer CloudBolt-Umfrage wollten 86 % ihre VMware-Nutzung reduzieren – nur 2 % hatten drei Viertel ihrer Umgebung verlagert.",
+        "meaning": "Rechne vor der nächsten Kündigungsfrist durch, was ein Wechsel mit Integrationen, Parallelbetrieb und Ausfalltagen wirklich kostet – ein glaubwürdiger Exit-Plan stärkt deine Verhandlung, auch wenn du bleibst."
+      },
+      "en": {
+        "headline": "VMware, SAP, Oracle: many CIOs want out, few actually leave",
+        "what": "More IT leaders are putting VMware, SAP ERP, and Oracle Java on their replacement lists, CIO.de reports. The drivers: rising license costs, ending support such as SAP ECC, and cheaper in-house builds with AI coding. Gartner says about 22% of IT leaders are rethinking core systems like ERP and CRM. But in a CloudBolt survey, 86% said they're cutting VMware use—only 2% had moved three quarters of their environment.",
+        "meaning": "Before your next notice period, price a switch including integrations, parallel operation, and downtime—a credible exit plan is your strongest lever in negotiations, even if you stay."
+      },
+      "sources": [
+        {
+          "name": "CIO",
+          "url": "https://www.cio.de/article/4252085/vmware-sap-und-co-warum-cios-die-abloesung-so-schwer-fallt.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 6,
+      "paywall": false
+    },
+    {
+      "section": "sovereign",
+      "de": {
+        "headline": "EU und acht Konzerne starten Chip- und Industrie-KI-Projekte",
+        "what": "Die EU und acht europäische Konzerne unterstützen acht Projekte für Chips, Recheninfrastruktur und Industrie-KI. Laut Reuters stellten sich Ursula von der Leyen und die Chefs von ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP und Siemens am 2.12.2026 in Paris dahinter. Benannt ist bisher nur eine von der Industrie finanzierte Chip-Design-Firma, die bis 2028 erste Entwürfe liefern soll. Finanzierung und Geldgeber bleiben offen, die Konzerne erwarten bis zu 150 Mrd. € mehr Wirtschaftsleistung pro Jahr zwischen 2030 und 2035.",
+        "meaning": "Kurzfristig ändert das nichts an deinen Cloud- und KI-Verträgen – beobachte aber, ob SAP, Siemens oder Mistral daraus konkrete europäische Angebote ableiten, spätestens wenn die Kommission im März 2027 die nächsten Schritte prüft."
+      },
+      "en": {
+        "headline": "EU and eight companies back chip and industrial AI projects",
+        "what": "The EU and eight European companies are backing eight projects in chips, computing infrastructure, and industrial AI. Reuters reports that Ursula von der Leyen and the CEOs of ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP, and Siemens endorsed them on December 2 in Paris. The only named project is an industry-funded chip design firm, with first designs due by 2028. Funding and backers are undisclosed, but the companies estimate up to €150B a year in added economic output from 2030 to 2035.",
+        "meaning": "Nothing changes in your cloud or AI contracts yet—but watch whether SAP, Siemens, or Mistral turn this into concrete European offerings, especially once the Commission reviews next steps in March 2027."
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/eu-und-acht-konzerne-wollen-mit-chip-und-ki-offensive-zu-usa-und-china-aufschliessen",
+          "lang": "de"
+        }
+      ],
+      "minutes": 1,
+      "paywall": false
+    },
+    {
+      "section": "sovereign",
+      "de": {
+        "headline": "Telekom und Nutanix starten Hybrid Cloud für Behörden und KRITIS",
+        "what": "Telekom Deutschland verkauft „Hybrid IT Powered by Nutanix“ ab sofort regulär – nach einer Pilotphase seit dem Vorjahr. Neben dem Mittelstand zielt das Angebot auf Großunternehmen, KRITIS-Betreiber und Behörden. Daten und Anwendungen liegen wahlweise im eigenen Rechenzentrum, in der T Cloud, bei AWS oder Azure, und der Standort lässt sich wechseln. Preise nennt die Telekom nicht, sie setzt auf Mietmodelle aus Hardware, Nutanix-Lizenzen und Services.",
+        "meaning": "Wenn du Virtualisierung neu ausschreibst oder einen Betrieb nach europäischem Recht für Daten mit hohem Schutzbedarf suchst, hol ein Angebot ein und prüfe Mietpreis, Laufzeit und Exit-Bedingungen."
+      },
+      "en": {
+        "headline": "Telekom’s Nutanix hybrid cloud now targets agencies and KRITIS",
+        "what": "Telekom Deutschland has put “Hybrid IT Powered by Nutanix” on general sale after pilot customers tested it since last year. Beyond mid-sized firms, it targets large enterprises, critical infrastructure operators, and public agencies. Workloads can run on-prem, in T Cloud, on AWS, or on Azure—and move between them. Telekom gives no prices and leans on rental models that bundle hardware, Nutanix licenses, and services.",
+        "meaning": "If you’re re-tendering virtualization or need a European-law option for sensitive data, request a quote and check rental pricing, contract term, and exit terms."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/Telekom-und-Nutanix-Hybrid-Cloud-Angebot-jetzt-auch-fuer-Behoerden-und-KRITIS-11553277.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "section": "regulation",
+      "de": {
+        "headline": "Anthropic sperrt Claude für Angriffe auf gängige Verschlüsselung",
+        "what": "Anthropic verbietet, Claude für neue Methoden zum Brechen weitverbreiteter Kryptografie zu nutzen. Die Regel gilt für Opus 5.5, Fable 5.2 und Mythos 5.2 und für alle Kunden – auch für verifizierte Sicherheitsforscher. Hintergrund: Anthropic und OpenAI fanden mit unveröffentlichten Modellen Lücken in Kryptografie, laut New York Times in Elliptic-Curve-Verfahren. Beide sehen keine unmittelbare Gefahr, die Post-Quanten-Standards des NIST seien nicht betroffen.",
+        "meaning": "Lass dein Security-Team prüfen, wo eure Systeme auf Elliptic-Curve-Kryptografie setzen, und gib dem Umstieg auf Post-Quanten-Verfahren einen festen Platz in der Roadmap."
+      },
+      "en": {
+        "headline": "Anthropic bars Claude from research on breaking encryption",
+        "what": "Anthropic now prohibits using Claude to develop new ways to break widely used cryptography. The rule covers Opus 5.5, Fable 5.2, and Mythos 5.2 and applies to all users—including verified security researchers. It follows findings by Anthropic and OpenAI, whose unreleased models found flaws in cryptography; the New York Times says in elliptic curve cryptography. Both say there's no immediate public threat and NIST's post-quantum standards aren't affected.",
+        "meaning": "Have your security team map where your systems rely on elliptic curve cryptography and give the move to post-quantum algorithms a firm slot on the roadmap."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "lang": "en"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+          "lang": "en"
+        },
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "section": "regulation",
+      "de": {
+        "headline": "Microsoft fordert KI-Gesetze und Kundenprüfung bei Cloud-Anbietern",
+        "what": "Microsoft fordert gesetzliche Grenzen für die gefährlichsten KI-Fähigkeiten und staatliche Prüfungen von Frontier-Modellen. Präsident Brad Smith begründet den Fünf-Punkte-Plan drastisch: „Die Menschheit hat die Kontrolle über die KI verloren.“ Cloud-Anbieter sollen wie Banken prüfen, wer Rechenleistung im Frontier-Maßstab oder riskante Modellfähigkeiten nutzt. Kritische KI-Vorfälle sollen binnen 72 Stunden an Behörden gehen, die Gesetze soll der US-Kongress bis Sommer 2027 verabschieden.",
+        "meaning": "Der Vorschlag zielt auf die USA, doch du kannst schon jetzt klären, wer in deinem Haus einen KI-Vorfall erkennt und schnell meldet – im laufenden Betrieb sieht Microsoft die Meldepflicht beim Betreiber."
+      },
+      "en": {
+        "headline": "Microsoft calls for binding AI laws and cloud customer checks",
+        "what": "Microsoft wants legal limits on the most dangerous AI capabilities and government evaluations of frontier models. President Brad Smith framed the five-point plan bluntly: “Humanity has lost control, collectively, over the AI we have created.” Cloud providers should check, like banks, who accesses frontier-scale compute or high-risk model capabilities. Critical AI incidents should reach authorities within 72 hours, and Microsoft wants Congress to pass laws by summer 2027.",
+        "meaning": "The proposal targets the US, but it's worth clarifying now who in your company would spot and report an AI incident fast—Microsoft puts that duty on the operator once a system is live."
+      },
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+          "lang": "en"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "lang": "en"
+        },
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/KI-Sicherheit-Microsoft-fordert-Kundenpruefung-bei-Cloud-Anbietern-11554621.html",
+          "lang": "de"
+        },
+        {
+          "name": "t3n",
+          "url": "https://t3n.de/news/microsoft-warnt-ki-systeme-sprache-menschen-nicht-verstehen-1777635",
+          "lang": "de"
+        }
+      ],
+      "minutes": 3,
+      "paywall": false
+    },
+    {
+      "section": "tech",
+      "de": {
+        "headline": "Google öffnet Gemini-Agenten für Firmen – mit Claude und OpenAI",
+        "what": "Google schaltet seinen Gemini-Agenten für Unternehmen seit Mittwoch schrittweise weltweit frei. Der Agent arbeitet in Workspace, greift auf Firmendaten zu und verbindet sich mit Microsoft 365, Jira, Salesforce, ServiceNow und Slack. Administratoren können Anthropics Claude freischalten, OpenAI-Modelle sollen in Kürze folgen. Neue „Minis“ erledigen Routinearbeit wie Kundenbriefings – Team-Minis bekommen eigene Workspace-Konten.",
+        "meaning": "Wenn dein Unternehmen Workspace nutzt, leg vor dem Rollout fest, wer Claude- oder OpenAI-Modelle freischalten darf und auf welche Daten Agent und Team-Minis zugreifen – jedes weitere Modell bringt einen weiteren Anbieter in deinen Datenfluss."
+      },
+      "en": {
+        "headline": "Google rolls out Gemini business agent with Claude and OpenAI models",
+        "what": "Google started a phased global rollout of its Gemini agent for businesses on Wednesday. The agent works inside Workspace, pulls from company data, and connects to Microsoft 365, Jira, Salesforce, ServiceNow, and Slack. Admins can switch on Anthropic's Claude models, and OpenAI models are set to follow soon. New “Minis” agents handle routine work like client briefings and expense tracking—team Minis get their own Workspace accounts.",
+        "meaning": "If your company runs Workspace, decide before the rollout who may enable Claude or OpenAI models and which data the agent and team Minis can reach—each added model brings another provider into your data flow."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html",
+          "lang": "de"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein",
+          "lang": "de"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "lang": "en"
+        }
+      ],
+      "minutes": 3,
+      "paywall": false
+    },
+    {
+      "section": "tech",
+      "de": {
+        "headline": "OpenAI, Microsoft, Nvidia und Notion wollen Agenten-Kontext teilen",
+        "what": "OpenAI, Microsoft, Nvidia und Notion haben sich in einem offenen Brief zu „Interoperable Context“-Standards bekannt. KI-Agenten sollen Skills, Plug-ins, Anweisungen und Wissen untereinander austauschen können. Bestehende Ansätze wie Model Context Protocol und AGENTS.md wollen sie ausbauen, fehlende Standards gemeinsam entwickeln. Gesprächsverläufe, Memories und interne Daten sollen laut Brief privat bleiben können.",
+        "meaning": "Achte bei der Auswahl von Agenten-Plattformen darauf, ob Skills und Anweisungen in offenen Formaten wie MCP oder AGENTS.md vorliegen – das senkt die Bindung an einen Anbieter, und du prüfst zugleich, wo geteilter Kontext gespeichert wird."
+      },
+      "en": {
+        "headline": "OpenAI, Microsoft, Nvidia and Notion back shared agent context",
+        "what": "OpenAI, Microsoft, Nvidia, and Notion committed in an open letter to “Interoperable Context” standards. The goal: AI agents share skills, plugins, instructions, and knowledge across platforms, so users can switch agents without re-teaching them. They’ll extend existing efforts like the Model Context Protocol and AGENTS.md and build new standards where none exist. Conversation history, memories, and internal data can stay private, the letter says.",
+        "meaning": "When you pick agent platforms, check whether skills and instructions live in open formats like MCP or AGENTS.md—that lowers vendor lock-in—and check where shared context would be stored."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "lang": "en"
+        },
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 1,
+      "paywall": false
+    },
+    {
+      "section": "leadership",
+      "de": {
+        "headline": "Anthropic-Leitfaden: Erst prüfen, ob einfacher Code statt Agent reicht",
+        "what": "Anthropic hat einen Leitfaden veröffentlicht, wie Unternehmen KI-Agenten in den Live-Betrieb bringen. Ein Prototyp steht laut Anthropic in wenigen Tagen. Der Weg in die Produktion dauert deutlich länger, besonders in regulierten Branchen. Zeit kosten vor allem Systemzugriffe, Sicherheitsprüfungen und Freigaben durch Fachexperten.",
+        "meaning": "Bevor dein Team den nächsten Agenten baut, kläre die erste Frage des Leitfadens: Reicht einfacher Code? Lege außerdem Abnahmekriterien, Sicherheitsprüfung und einen festen Verantwortlichen für den Betrieb vorab fest."
+      },
+      "en": {
+        "headline": "Anthropic guide: check if simple code works before building an agent",
+        "what": "Anthropic published a guide on taking AI agents from idea to production, based on its customer work. Teams can build a prototype in a few days, but production takes much longer, especially in regulated industries. The biggest delays come from system access, security reviews, and expert testing and sign-off. Anthropic proposes five phases and recommends testing with real production data alongside the live system.",
+        "meaning": "Before your team builds its next agent, ask the guide's first question—would simple code do the job? Also set acceptance criteria, a security review, and a named operations owner up front."
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht",
+          "lang": "de"
+        }
+      ],
+      "minutes": 1,
+      "paywall": false
+    }
+  ],
+  "quick_links": [
+    {
+      "de": {
+        "headline": "Österreich: VÖSI legt Framework für digitale Souveränität vor",
+        "line": "Eine „Sovereignty Bill of Materials“ und ein Scoring-Modell zeigen Abhängigkeiten von IT-Produkten schon vor der Beschaffung – mit Fragenkatalog für Ausschreibungen."
+      },
+      "en": {
+        "headline": "Austria’s VÖSI publishes a digital sovereignty framework for procurement",
+        "line": "A “Sovereignty Bill of Materials” and scoring model help you assess IT product dependencies before buying, with a standard question set for tenders."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/Oesterreich-Framework-fuer-digitale-Souveraenitaet-11553851.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "US-Firmen nennen KI bei 28 % der Entlassungen im November",
+        "line": "Challenger zählt 20.992 Stellenstreichungen mit KI als Grund, doch 59 % befragter Personalverantwortlicher bauschen die Rolle von KI nach eigener Aussage auf."
+      },
+      "en": {
+        "headline": "US firms blamed AI for 28% of November job cuts",
+        "line": "Challenger counted 20,992 AI-attributed cuts in November, but 59% of surveyed HR leaders admit they exaggerate AI’s role—useful context when your board asks."
+      },
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver",
+          "lang": "en"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "Bafin setzt Banken Fristen für Post-Quanten-Kryptografie",
+        "line": "Die Bafin will bis Mitte 2027 eine vom Vorstand genehmigte Roadmap und kritische Systeme bis Ende 2030 umgestellt sehen – geprüft wird über Dora."
+      },
+      "en": {
+        "headline": "BaFin sets post-quantum crypto deadlines for banks",
+        "line": "BaFin wants a board-approved roadmap by mid-2027 and critical systems migrated by end of 2030—enforced through DORA audits, with crypto agility required."
+      },
+      "sources": [
+        {
+          "name": "t3n",
+          "url": "https://t3n.de/news/quantencomputer-bedrohen-banken-bafin-fordert-schnelles-handeln-1777448",
+          "lang": "de"
+        }
+      ],
+      "minutes": 2,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "HP verlagert KI-Agenten vom Notebook auf freie Rechner im Netz",
+        "line": "Adaptive Compute verschiebt Agenten auf freie Geräte im Firmennetz oder in die Cloud; Admins setzen Token-Budgets – die EliteBooks kommen frühestens im März 2027."
+      },
+      "en": {
+        "headline": "HP's new EliteBooks offload AI agents to idle PCs on your network",
+        "line": "Adaptive Compute shifts agent workloads to free nodes or the cloud under admin token budgets—but the EliteBook X G3 ships March 2027 at the earliest."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 3,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "Lokale KI-Modelle selbst betreiben: Hardware, Kosten, Sandbox",
+        "line": "c’t-Redakteur Jan Mahn rechnet vor: GPU-Server bei Hetzner kostet 1.500–1.800 € im Monat, eigene Hardware lohnt sich nach knapp 24 Monaten."
+      },
+      "en": {
+        "headline": "Running local AI models yourself: hardware, costs, sandboxing",
+        "line": "c’t editor Jan Mahn breaks it down: a rented Hetzner GPU server costs €1,500–1,800 a month, so owning pays off after roughly 24 months."
+      },
+      "sources": [
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 5,
+      "paywall": false
+    }
+  ],
+  "calendar": [],
+  "number": {
+    "figure_de": "39 %",
+    "figure_en": "39%",
+    "text_de": "der befragten DSAG-Mitglieder setzen täglich KI-Tools bei SAP-Aufgaben ein, weitere 29 % mehrmals pro Woche. Das zeigt eine gemeinsame Umfrage der SAP-Anwendergruppen DSAG, ASUG, UKISUG und JSUG, an der 453 DSAG-Mitglieder teilnahmen. Gut oder sehr gut vorbereitet auf die künftige Arbeit mit SAP fühlen sich nur 16 %.",
+    "text_en": "of DSAG members surveyed use AI tools daily for SAP work, and another 29% do so several times a week. That's from a joint survey by the SAP user groups DSAG, ASUG, UKISUG, and JSUG, with 453 DSAG respondents. Only 16% feel well or very well prepared for future work with SAP.",
+    "sources": [
+      {
+        "name": "Computerwoche",
+        "url": "https://www.computerwoche.de/article/4256915/sap-teams-nutzen-ki-und-fuhlen-sich-kaum-vorbereitet.html",
+        "lang": "de"
+      }
+    ]
+  },
+  "used_ids": [
+    "05cea067717200d7",
+    "11edfc5e842d7df5",
+    "1313549e70c257c8",
+    "198c09b5063c67cf",
+    "1ac483e3c1778c78",
+    "1df613d9bd9b396b",
+    "20823c2897b6b61c",
+    "243a9fec7a6ef46b",
+    "2b8605b8a4e85814",
+    "2d2cd7e2c7e5e690",
+    "31333bd81bd680c6",
+    "34861449e4ba2484",
+    "39d9c1d136eddfe9",
+    "3f1b15fb070afa67",
+    "3fab619845aad878",
+    "4904b6c2b0b1d710",
+    "4f159910029fc02a",
+    "4f90366eba342077",
+    "5a4488c587a7d587",
+    "6259731c508110fb",
+    "6b18eef8edd06ce1",
+    "7a26ac7d1694e0f1",
+    "7c3adad5ff0f31d2",
+    "7cc4dbe59d7505c6",
+    "845830466a13d187",
+    "94f9263b6128fbe7",
+    "976af4a619a13e5b",
+    "9b70238f39e0699f",
+    "9f5e5e077c4e301f",
+    "a05fdcb076a8a77f",
+    "a60ac911e7b4b36d",
+    "b5f16c7a444b032e",
+    "b680b685605afddb",
+    "c06e0feab8be9a53",
+    "ce0985f7d3627adf",
+    "d9a001803e72d3ce",
+    "db7c44500d757de6",
+    "e3d927e8c121ae8c",
+    "e7159b4cc3544355",
+    "e94cbfe696748877"
+  ],
+  "stats": {
+    "items": 806,
+    "sources": 30,
+    "scored": 806,
+    "models": {
+      "score": "claude-haiku-5-5",
+      "select": "claude-opus-5-5",
+      "write": "claude-opus-5-5",
+      "quick": "claude-opus-5-5",
+      "number": "claude-opus-5-5",
+      "check": "claude-opus-5-5",
+      "subjects": "claude-opus-5-5"
+    },
+    "llm_calls": 51,
+    "input_tokens": 339379,
+    "output_tokens": 73662
+  }
+}
