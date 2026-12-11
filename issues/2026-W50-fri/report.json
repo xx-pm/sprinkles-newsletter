@@ -1,19 +1,20 @@
 {
   "dropped": [
-    "OpenAI's revenue growth reportedly slows sharply: German headline says revenue was '20 %' below expectations. The source says 'knapp 20 Prozent' (just under 20%), and the headline drops that qualifier. It also says 'Umsatz' where the source refers to annualized (hochgerechneter) revenue.",
-    "Microsoft activates Anthropic's Claude models in Copilot for EU tenants on 9 December: decide on access now: figure 2025 not found in sources",
-    "quick link AI attack tool Artex breaks into German companies in under 30 minutes: German line: 'Eye Security prüfte rund 1.200 Kunden mit KI-Agenten: 66 % hatten Lücken' conflates two figures. The source says about 1,200 customers were checked in total, about 30% of them in Germany. The 66% (two in three) applies only to the examined companies in Germany, not to all 1,200 customers."
+    "Microsoft turns on Claude models in Copilot for EU tenants on 9 December: set access now: DE 'Damit stehen in Copilot neben den bisherigen Modellen weitere zur Wahl' / EN 'Users get more model choices inside Copilot': The source contains only the article title plus consent boilerplate. Nothing describes additional model choices alongside existing models; this is an inference, not a reported fact.; DE 'jetzt auch in der EU': 'auch' implies Claude models were already available in Copilot outside the EU. The source title only says Copilot activates Claude models in the EU.; DE 'Der Bericht rät Unternehmen' / EN 'The report says companies should decide on access now': The title only says 'Zugriff jetzt festlegen'. No article text names companies as the addressees or confirms this is the report's recommendation.",
+    "EU and eight corporations including SAP, Siemens, ASML and Mistral launch chip and industrial AI push: German 'what': '150 Mrd. € mehr Wirtschaftsleistung pro Jahr ab 2030' drops the end of the period. The sources give the estimate for 2030 to 2035 ('zwischen 2030 und 2035'), not an open-ended period starting in 2030.; 'meaning' (DE and EN): it says the Commission will decide ('beschließt' / 'decides') in March 2027. The sources only say the Commission will review or consider next steps then ('prüft die nächsten Schritte' / 'will consider next steps'), not that a decision is scheduled.",
+    "DSAG and other SAP user groups: SAP teams use AI but feel barely prepared: Headline 'SAP-Teams nutzen KI täglich' / 'SAP teams use AI daily' overgeneralizes: the source says only 39% of DSAG respondents use AI tools daily, with another 29% using them several times a week.; The survey is attributed to DSAG alone. The source describes a joint survey by ASUG, DSAG, UKISUG and JSUG; the 453 respondents are the DSAG members who took part, not a separate DSAG survey.",
+    "quick link AI attack tool Artex breaks into German companies in under 30 minutes: English line: 'Eye Security's AI agents found critical holes in under 30 minutes' drops the source's qualifier. The source says that where a critical gap was found, the first hit came 'meist' (usually) in under half an hour. It does not say critical holes were found in under 30 minutes in general, and critical findings were only about 26% of findings."
   ],
   "notes": [],
   "usage": {
-    "calls": 51,
-    "input_tokens": 339379,
-    "output_tokens": 73662,
+    "calls": 54,
+    "input_tokens": 367572,
+    "output_tokens": 77099,
     "by_step": {
       "score": 14,
       "select": 1,
-      "write": 11,
-      "check": 17,
+      "write": 12,
+      "check": 19,
       "quick": 6,
       "number": 1,
       "subjects": 1
@@ -21,13 +22,13 @@
     "by_model": {
       "claude-haiku-5-5": {
         "calls": 14,
-        "input_tokens": 151690,
-        "output_tokens": 45768
+        "input_tokens": 156408,
+        "output_tokens": 49992
       },
       "claude-opus-5-5": {
-        "calls": 37,
-        "input_tokens": 187689,
-        "output_tokens": 27894
+        "calls": 40,
+        "input_tokens": 211164,
+        "output_tokens": 27107
       }
     }
   }
