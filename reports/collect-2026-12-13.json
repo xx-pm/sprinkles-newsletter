@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-13T16:23:02.700351+00:00",
-  "new_items": 0,
+  "run": "2026-12-13T19:58:54.591985+00:00",
+  "new_items": 10,
   "sources": {
-    "the-decoder-de": 0,
-    "the-decoder-en": 0,
-    "heise": 0,
+    "the-decoder-de": 1,
+    "the-decoder-en": 1,
+    "heise": 2,
     "heise-ix": 0,
-    "t3n-ki": 0,
+    "t3n-ki": 1,
     "golem": 0,
     "computerwoche": 0,
     "cio-de": 0,
@@ -30,15 +30,15 @@
     "importai": "error: Client error '403 Forbidden' for url 'https://importai.substack.com/feed'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "latentspace": 0,
     "gnews-ki-mittelstand": 0,
-    "gnews-ki-unternehmen": 0,
+    "gnews-ki-unternehmen": 1,
     "verge-ai": 0,
-    "techcrunch-ai": 0,
+    "techcrunch-ai": 2,
     "cloudcomputing-insider": 0,
     "datacenter-insider": 0,
-    "bsi": 0,
+    "bsi": "error: [Errno 104] Connection reset by peer",
     "gaia-x": 0,
     "deepl": 0,
     "gnews-souveraene-cloud": 0,
-    "gnews-sovereign-cloud": 0
+    "gnews-sovereign-cloud": 2
   }
 }
