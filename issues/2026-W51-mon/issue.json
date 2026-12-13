@@ -1,0 +1,191 @@
+{
+  "key": "2026-W51-mon",
+  "edition": "monday",
+  "week": 51,
+  "send_date": "2026-12-14",
+  "period_start": "2026-12-09",
+  "period_end": "2026-12-13",
+  "subject_de": "KW 51: OpenAI GPT-6.3 Astra 🤖, Claude Agents auf Bedrock ☁️",
+  "subject_en": "CW 51: OpenAI GPT-6.3 Astra 🤖, Claude agents on Bedrock ☁️, Germany automates decisions ⚖️",
+  "preheader_de": "OpenAI hat GPT-6.3 Astra veröffentlicht – weniger als einen Monat nach GPT-6.2 Astra.",
+  "preheader_en": "OpenAI has released GPT-6.3 Astra, less than a month after GPT-6.2 Astra.",
+  "take_de": "",
+  "take_en": "",
+  "stories": [
+    {
+      "section": "tech",
+      "de": {
+        "headline": "GPT-6.3 Astra: OpenAI verspricht niedrigere Kosten pro Aufgabe",
+        "what": "OpenAI hat GPT-6.3 Astra veröffentlicht – weniger als einen Monat nach GPT-6.2 Astra. Die API-Preise bleiben bei 8 US-Dollar pro Million Eingabe- und 40 US-Dollar pro Million Ausgabe-Token, laut OpenAI braucht das Modell aber weniger Token: 4,40 US-Dollar pro Aufgabe im Terminal-Bench 4.1, Claude Fable 5.2 kostet dort 49,98 US-Dollar. Eigene Tests von Vals AI schrumpfen den Abstand auf gut das Zweieinhalbfache, Artificial Analysis misst eine höhere Halluzinationsrate von 64 %. Neu sind direkte Audio- und Videoverarbeitung sowie ein persistenter Modus in Codex, der stundenlang selbstständig arbeitet.",
+        "meaning": "Bevor du Coding- oder Agenten-Workloads umstellst, miss die Kosten pro gelöster Aufgabe mit deinen eigenen Aufgaben – und prüf den doppelten Eingabepreis ab 272.000 Eingabe-Token."
+      },
+      "en": {
+        "headline": "OpenAI's GPT-6.3 Astra: same prices, lower cost per task claimed",
+        "what": "OpenAI has released GPT-6.3 Astra, less than a month after GPT-6.2 Astra. API prices stay at $8 per million input and $40 per million output tokens, but OpenAI says the model needs fewer tokens: $4.40 per task on Terminal-Bench 4.1 versus $49.98 for Claude Fable 5.2. Independent tests by Vals AI shrink that gap to about 2.5x, and Artificial Analysis measures a higher hallucination rate of 64%. New features include native audio and video input and a persistent mode in Codex that works on its own for hours.",
+        "meaning": "Before you move coding or agent workloads, measure cost per solved task on your own tasks—and check the doubled input rate that kicks in above 272,000 input tokens."
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode",
+          "lang": "en"
+        },
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten",
+          "lang": "de"
+        },
+        {
+          "name": "heise",
+          "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 7,
+      "paywall": false
+    }
+  ],
+  "quick_links": [
+    {
+      "de": {
+        "headline": "AWS startet Claude Managed Agents für Bedrock als Preview",
+        "line": "AWS betreibt Agent-Loop, Sessions und Memory für Claude-Agents – Tools laufen in deiner Umgebung, gesteuert über IAM, PrivateLink und CloudTrail."
+      },
+      "en": {
+        "headline": "AWS previews Claude Managed Agents on Amazon Bedrock",
+        "line": "AWS runs the agent loop, sessions, and memory for Claude agents while tools stay in your environment, governed by IAM, PrivateLink, and CloudTrail."
+      },
+      "sources": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+          "lang": "en"
+        }
+      ],
+      "minutes": 14,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "Bund lockert Verbot vollautomatisierter Ermessensentscheidungen",
+        "line": "Ein Kabinettsentwurf zu § 35a VwVfG erlaubt Behörden, begünstigende Bescheide mit Ermessen vollautomatisch zu erlassen – Fachleute warnen vor LLMs ohne klare Kontrolle."
+      },
+      "en": {
+        "headline": "Germany moves to allow fully automated discretionary decisions",
+        "line": "A cabinet draft amending §35a of the Administrative Procedure Act lets agencies fully automate favorable discretionary rulings—experts warn about LLMs and weak oversight."
+      },
+      "sources": [
+        {
+          "name": "netzpolitik.org",
+          "url": "https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf",
+          "lang": "de"
+        }
+      ],
+      "minutes": 5,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "Nvidia behält Eigentum an KI-Systemen regionaler Cloud-Anbieter",
+        "line": "Regionale Cloud-Anbieter bekommen Vera Rubin nur noch als Nvidia-Eigentum, mit Inspektionen und Pflicht zur Offenlegung ihrer Endkunden – wichtig, wenn du dort GPUs mietest."
+      },
+      "en": {
+        "headline": "Nvidia will keep ownership of AI systems at regional cloud providers",
+        "line": "Regional clouds get Vera Rubin only as Nvidia-owned systems, with inspections and mandatory end-user disclosure—worth checking if you rent GPUs there."
+      },
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "lang": "en"
+        }
+      ],
+      "minutes": 5,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "DSAG-Umfrage: SAP-Teams nutzen KI, nur 16 % fühlen sich vorbereitet",
+        "line": "39 % der 453 befragten DSAG-Mitglieder nutzen KI täglich, 63 % halten ihr Team für unterbesetzt – Zahlen für deine Personal- und Skill-Planung."
+      },
+      "en": {
+        "headline": "DSAG survey: SAP teams use AI, but only 16% feel prepared",
+        "line": "39% of 453 DSAG members use AI daily for SAP work, and 63% call their teams understaffed—useful data for your skills and staffing plans."
+      },
+      "sources": [
+        {
+          "name": "CIO",
+          "url": "https://www.cio.de/article/3677351/sap-teams-nutzen-ki-und-fuehlen-sich-kaum-vorbereitet.html",
+          "lang": "de"
+        }
+      ],
+      "minutes": 4,
+      "paywall": false
+    },
+    {
+      "de": {
+        "headline": "Studie: 55 % bevorzugen eigenes Rechenzentrum statt Colocation",
+        "line": "Die Omdia-Umfrage im Auftrag von Schneider Electric zeigt: Fehlendes Fachwissen bremst KI-Projekte am stärksten – eine Cloud-Option gab es offenbar nicht."
+      },
+      "en": {
+        "headline": "Survey: 55% of leaders prefer their own data center over colocation",
+        "line": "Omdia’s survey for Schneider Electric finds missing in-house skills block AI pilots most—though respondents apparently couldn’t choose cloud."
+      },
+      "sources": [
+        {
+          "name": "DataCenter-Insider",
+          "url": "https://www.datacenter-insider.de/55-prozent-der-fuehrungskraefte-setzen-auf-eigenes-datacenter-a-cd45d1a69f15a865296e05ed186e3d8e",
+          "lang": "de"
+        }
+      ],
+      "minutes": 4,
+      "paywall": false
+    }
+  ],
+  "calendar": [],
+  "number": null,
+  "used_ids": [
+    "034d249c0836a239",
+    "098fb6f7736bce2d",
+    "2222387ea585a431",
+    "23976076e7eb459b",
+    "2428f0133924e16a",
+    "34f7565b11b811c5",
+    "4763bfe7d1fae129",
+    "50c528ef6a4395ea",
+    "53690b787e475808",
+    "65d9fa73708de2a0",
+    "6a006fa3d9d2af70",
+    "81558f0d65648e36",
+    "97d7001bfe03ca2d",
+    "a0beaac744c1327e",
+    "aa91687093817bc6",
+    "b4ac807f8d771cff",
+    "b8b7420a99e0a601",
+    "b981da76d36a5bc0",
+    "d73d47f7c99fd072",
+    "f66aea56ad16e751"
+  ],
+  "stats": {
+    "items": 415,
+    "sources": 27,
+    "scored": 412,
+    "models": {
+      "score": "claude-haiku-5-5",
+      "select": "claude-opus-5-5",
+      "write": "claude-opus-5-5",
+      "quick": "claude-opus-5-5",
+      "number": "claude-opus-5-5",
+      "check": "claude-opus-5-5",
+      "subjects": "claude-opus-5-5"
+    },
+    "llm_calls": 25,
+    "input_tokens": 208530,
+    "output_tokens": 35589
+  }
+}

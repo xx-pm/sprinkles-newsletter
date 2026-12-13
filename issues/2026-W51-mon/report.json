@@ -1,0 +1,35 @@
+{
+  "dropped": [
+    "quick link OpenAI misses nearly all November targets, enterprise business 42 percent short, but sticks to 2027 IPO: German line: 'der Firmenumsatz wuchs im November nur um 1 %' most naturally reads as OpenAI's total company revenue. Per the sources, total revenue grew 3% from October (the-decoder); the 1% month-over-month figure applies only to sales to corporate/enterprise customers (TechCrunch citing WSJ). The wording should specify Geschäftskunden or Firmenkunden.",
+    "quick link AI attack tool Artex breaks into German companies in under 30 minutes: English line says the holes were 'usually a missing login'. Kerkhofs said 'often' ('Oft fehlt einfach ein Login oder eine Berechtigungsprüfung'), and he named a missing permission check alongside a missing login. 'Usually' overstates how frequent this was and leaves out the permission check.",
+    "EU Quality Jobs Act: algorithms may no longer dismiss employees on their own: no readable source"
+  ],
+  "notes": [
+    "calendar: no entries for this week in config/calendar.yaml"
+  ],
+  "usage": {
+    "calls": 25,
+    "input_tokens": 208530,
+    "output_tokens": 35589,
+    "by_step": {
+      "score": 7,
+      "select": 1,
+      "write": 1,
+      "check": 8,
+      "quick": 7,
+      "subjects": 1
+    },
+    "by_model": {
+      "claude-haiku-5-5": {
+        "calls": 7,
+        "input_tokens": 77888,
+        "output_tokens": 23236
+      },
+      "claude-opus-5-5": {
+        "calls": 18,
+        "input_tokens": 130642,
+        "output_tokens": 12353
+      }
+    }
+  }
+}

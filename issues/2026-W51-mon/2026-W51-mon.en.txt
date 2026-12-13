@@ -1,0 +1,41 @@
+Kontext · CW 51 · Week start
+December 14, 2026 · 2-minute read
+
+🔭 TOP STORY
+
+OpenAI's GPT-6.3 Astra: same prices, lower cost per task claimed (7 minute read)
+OpenAI has released GPT-6.3 Astra, less than a month after GPT-6.2 Astra. API prices stay at $8 per million input and $40 per million output tokens, but OpenAI says the model needs fewer tokens: $4.40 per task on Terminal-Bench 4.1 versus $49.98 for Claude Fable 5.2. Independent tests by Vals AI shrink that gap to about 2.5x, and Artificial Analysis measures a higher hallucination rate of 64%. New features include native audio and video input and a persistent mode in Codex that works on its own for hours.
+→ For you: Before you move coding or agent workloads, measure cost per solved task on your own tasks—and check the doubled input rate that kicks in above 272,000 input tokens.
+- OpenAI: https://openai.com/index/introducing-gpt-6-3-astra
+- The Decoder: https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode
+- The Decoder: https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten
+- heise: https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html
+
+⚡ QUICK LINKS
+
+AWS previews Claude Managed Agents on Amazon Bedrock (14 minute read)
+AWS runs the agent loop, sessions, and memory for Claude agents while tools stay in your environment, governed by IAM, PrivateLink, and CloudTrail.
+https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview
+
+Germany moves to allow fully automated discretionary decisions (5 minute read)
+A cabinet draft amending §35a of the Administrative Procedure Act lets agencies fully automate favorable discretionary rulings—experts warn about LLMs and weak oversight.
+https://netzpolitik.org/2026/oeffentliche-verwaltung-bund-weicht-rechtliche-huerden-fuer-ki-einsatz-auf
+
+Nvidia will keep ownership of AI systems at regional cloud providers (5 minute read)
+Regional clouds get Vera Rubin only as Nvidia-owned systems, with inspections and mandatory end-user disclosure—worth checking if you rent GPUs there.
+https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
+
+DSAG survey: SAP teams use AI, but only 16% feel prepared (4 minute read)
+39% of 453 DSAG members use AI daily for SAP work, and 63% call their teams understaffed—useful data for your skills and staffing plans.
+https://www.cio.de/article/3677351/sap-teams-nutzen-ki-und-fuehlen-sich-kaum-vorbereitet.html
+
+Survey: 55% of leaders prefer their own data center over colocation (4 minute read)
+Omdia’s survey for Schneider Electric finds missing in-house skills block AI pilots most—though respondents apparently couldn’t choose cloud.
+https://www.datacenter-insider.de/55-prozent-der-fuehrungskraefte-setzen-auf-eigenes-datacenter-a-cd45d1a69f15a865296e05ed186e3d8e
+
+--
+Questions or tips? Just reply to this email.
+Was Kontext forwarded to you? Sign up here: https://pm-michalik.de/newsletter
+Collected from 27 sources with 415 AI news items, selected and written with AI, every figure checked against the article text.
+Imprint: https://pm-michalik.de/imprint
+Unsubscribe: {{ unsubscribe }}
